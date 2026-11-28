@@ -10,7 +10,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Taranite",
-      "fingerprint": "8caf9055478220b62f6ffb71a786eb86b75babd2773a8ced0ced9aa5fbba6bcd",
+      "fingerprint": "5cf786a871ce2f9cd886729bf0627faa8cf5cd88ba9a2c9b8370529b640c0217",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -59,7 +59,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Titanium",
-      "fingerprint": "115a8bc2f42021cbf1ed90682b8210402181d622977f0d5b76f93d4d91682046",
+      "fingerprint": "686ed1cb993cbf09e77dcbe9271fa3e1ae12d259a6d27297dbbbda0769159a74",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -108,7 +108,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tin",
-      "fingerprint": "c37549ec9bf7e3c6fd907805be7d82a6f86f91fe3793f4403f8ff9e6adc127bc",
+      "fingerprint": "e2c909ffdda24196351612d6d07d44b5f05fe7635c23339d5bcfd1b744ea75d4",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -157,7 +157,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Gold",
-      "fingerprint": "d49f649f112baafe9c9d3a5eb5189a91fc16b75671103e67f7faa632d6297954",
+      "fingerprint": "5ad92ef73e46b6072ba372ece49b746bb16e1e0365d787370fdade0f1a600db2",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -206,7 +206,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Ore_1H_JacliumOre",
-      "fingerprint": "0079f4094a6188a3dec76840a56c7437963113fd0667b589261e92917138b683",
+      "fingerprint": "96dedcaeea982d83b1441cb31e4756a264cb5484c4bcf582cb55204e379b6bc9",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -239,13 +239,13 @@
         "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/2db6f0fd7f2a56f6d997a404787be05b1145d707d6522d497b5ebf9c6e61ce24.webp",
-        "sha256": "2db6f0fd7f2a56f6d997a404787be05b1145d707d6522d497b5ebf9c6e61ce24",
+        "path": "img/58fa85850e0196701561b430dd66315efe3bf2f38a5b4f7c8222b9dda1b695e3.webp",
+        "sha256": "58fa85850e0196701561b430dd66315efe3bf2f38a5b4f7c8222b9dda1b695e3",
         "size": 512
       },
       "thumb": {
-        "path": "img/e7f96590df1c6b7e678156531c52529ab11809398cea17025a153f03d5e7712a.webp",
-        "sha256": "e7f96590df1c6b7e678156531c52529ab11809398cea17025a153f03d5e7712a",
+        "path": "img/db19aea1617f32dc81751afbae3e89b807e7afe2c5cc6103d3691146973a8c19.webp",
+        "sha256": "db19aea1617f32dc81751afbae3e89b807e7afe2c5cc6103d3691146973a8c19",
         "size": 128
       }
     },
@@ -257,7 +257,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Stileron",
-      "fingerprint": "8c7f2a5599aea8d64ec43b93fcdbaa3a120e3b3faee472744f622b7a1e69a15f",
+      "fingerprint": "42507e9b70765e531e6300eb2af5a37015e9a13c54eb90540004a3582455fc62",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -306,7 +306,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Iron",
-      "fingerprint": "843e9189055eb5fbd2935e635c5cef17f2f71c09ad1dbd0d09e05ec152e0755e",
+      "fingerprint": "0c5dd941437aa119621249af39e7e74fce47a7efb3cd99a72785a78471d971c6",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -355,7 +355,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Borase",
-      "fingerprint": "75150ef5815b460195b8a5c4f78a941f9a2251f06e94ab72504f418f73dbbc8f",
+      "fingerprint": "244a7c98748161af43d3902295cce65b6a0519f5ec5f08546d53e5280b52628a",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -390,7 +390,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Quartz",
-      "fingerprint": "a76a618c3c5534b3ff00879ce68b091141bfb7a0ca5ebff3fbdea9e19e684ca1",
+      "fingerprint": "2a8135ec8cc4c7c195b19c1c0298881b7a387b4f3473aa6f3f75818e3b9f1bf7",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -437,7 +437,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Bexalite",
-      "fingerprint": "d17e2d12fff77f99bc958081e3e33dde428d820b016186c96de04ca670597408",
+      "fingerprint": "014055d3421596bf950131db9828e0acd0077281cbe29ec608f026e5cbec6f4c",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -486,7 +486,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Hadanite",
-      "fingerprint": "8ed32a6bc59ce2a4fabce09714f4ae9cf900ad25632bb77992bea7f577cddd6f",
+      "fingerprint": "110b93856058215826ed9add754e6e5e7e4c3b2c313c00a60137932bdfa863d4",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -537,7 +537,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Corundum",
-      "fingerprint": "b5fe009c3d643e6e63ba659aad03a6e18872ed7dd42fb3c9d0f02f35d6c7c651",
+      "fingerprint": "7d4bb7f71d1f0fa0acd320f943eb3f164cc19f16eb2a06cfc824291339d9034c",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [
         {
@@ -600,7 +600,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Torite",
-      "fingerprint": "2d4defe3d672f21995078f728197939f4e5f4b1bf742833b26958e7e05816d08",
+      "fingerprint": "fa390542870fd86cf1d9e3e50a1438b8c2341627e5b435facb613391c7b2158b",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -649,7 +649,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aluminum",
-      "fingerprint": "44692fce62bbee0ccbd466b22114d86ebe6a7528a53352e28886ce9a6785afce",
+      "fingerprint": "025eb603c633e25554be80834448b7301b6509abdc80d9184b2528cb32cd542c",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -700,7 +700,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Savrilium",
-      "fingerprint": "ee950ff1f85d5cdd8f266d0359dfc6ce0f247c2dfbbf7342602e2e15f9db12b7",
+      "fingerprint": "f914982d3b843ca0549d2c3e88f952ce18af231882d7c1ea879aff6b070c159f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -749,7 +749,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Corundum",
-      "fingerprint": "b5fe009c3d643e6e63ba659aad03a6e18872ed7dd42fb3c9d0f02f35d6c7c651",
+      "fingerprint": "7d4bb7f71d1f0fa0acd320f943eb3f164cc19f16eb2a06cfc824291339d9034c",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [
         {
@@ -812,7 +812,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Quantainium",
-      "fingerprint": "4ae0750ce413827e5e59c0315a402c43384d39e83ae7d0400e30277142aadcdf",
+      "fingerprint": "78e45f87dc7a1583968f3d547cd23c8b385b184446cdb857838fe378bb7f7309",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -861,7 +861,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tin",
-      "fingerprint": "c37549ec9bf7e3c6fd907805be7d82a6f86f91fe3793f4403f8ff9e6adc127bc",
+      "fingerprint": "e2c909ffdda24196351612d6d07d44b5f05fe7635c23339d5bcfd1b744ea75d4",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -910,7 +910,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Gold",
-      "fingerprint": "d49f649f112baafe9c9d3a5eb5189a91fc16b75671103e67f7faa632d6297954",
+      "fingerprint": "5ad92ef73e46b6072ba372ece49b746bb16e1e0365d787370fdade0f1a600db2",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -959,7 +959,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Ore_1H_SaldyniumOre",
-      "fingerprint": "a2bb1e92da7a56ad4fcf841ba7f738926422d4ea3942a004d0c714ac2b8ec875",
+      "fingerprint": "cd12c70e342a42bf38cd0331b1196d976e20e582dec4a9b6927b62b02236aa55",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -992,13 +992,13 @@
         "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/b7933512d7774d5459ca2ad41f895ebec2c5c05b27fe6e18282582428d415512.webp",
-        "sha256": "b7933512d7774d5459ca2ad41f895ebec2c5c05b27fe6e18282582428d415512",
+        "path": "img/f0902a8dd133e45b5165c24bfccbd3f7801675cbf3da4953874aa68ba6aa3a76.webp",
+        "sha256": "f0902a8dd133e45b5165c24bfccbd3f7801675cbf3da4953874aa68ba6aa3a76",
         "size": 512
       },
       "thumb": {
-        "path": "img/ae2589d690baca30c32d6ae87e3659e69a01cda5d19e67e7b91bbb46d7dc624f.webp",
-        "sha256": "ae2589d690baca30c32d6ae87e3659e69a01cda5d19e67e7b91bbb46d7dc624f",
+        "path": "img/af70de8b7ceb5c2e4ba7dcaf278d71548b1105c54f674dfb578db0d7d2c6e2c7.webp",
+        "sha256": "af70de8b7ceb5c2e4ba7dcaf278d71548b1105c54f674dfb578db0d7d2c6e2c7",
         "size": 128
       }
     },
@@ -1010,7 +1010,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tungsten",
-      "fingerprint": "e6a4be1bc411f93b54dff36d4f4ca5f1df235306c5c5a17dd61f80d8dc782dd6",
+      "fingerprint": "62c592253e96ebd81f109ac85ff7957cbf69354d089e1413bec9401b9b18aa46",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1059,7 +1059,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Hephaestanite",
-      "fingerprint": "74c9e2898d0e3e9aeb02d8664d4ca99898235a2a81dc642a95ab85b9e66673fb",
+      "fingerprint": "bc5d19212bd4c0e881093ba23f9366568623a3175cc371e97d919f771d5eefef",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1108,7 +1108,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Titanium",
-      "fingerprint": "115a8bc2f42021cbf1ed90682b8210402181d622977f0d5b76f93d4d91682046",
+      "fingerprint": "686ed1cb993cbf09e77dcbe9271fa3e1ae12d259a6d27297dbbbda0769159a74",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1157,7 +1157,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Borase",
-      "fingerprint": "75150ef5815b460195b8a5c4f78a941f9a2251f06e94ab72504f418f73dbbc8f",
+      "fingerprint": "244a7c98748161af43d3902295cce65b6a0519f5ec5f08546d53e5280b52628a",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1192,7 +1192,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Feynmaline",
-      "fingerprint": "0719fb51fdd3834fd0ca668f80a94e22141f2d0bfdb2bf3cc26b2cc8e63060c4",
+      "fingerprint": "b3d28e4343381b7ce0a1c5531e1424923b5fd4bee7fb3b7e6c921005bff6eff2",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1243,7 +1243,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Torite",
-      "fingerprint": "2d4defe3d672f21995078f728197939f4e5f4b1bf742833b26958e7e05816d08",
+      "fingerprint": "fa390542870fd86cf1d9e3e50a1438b8c2341627e5b435facb613391c7b2158b",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1292,7 +1292,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Laranite",
-      "fingerprint": "4a422a2ac1e877a52c6860e34dd13190e9e91160270b9a2ce2a39fcb01492a46",
+      "fingerprint": "9bbf026d3dd48f20f24be66e4c327478b7fb1ea841932670d6108d9d7736b6eb",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1339,7 +1339,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Silicon",
-      "fingerprint": "988044e96d318e6cef61e6445979f4705ce3972512a2ce01bcccbd01d645dae4",
+      "fingerprint": "14589bb631a8120afae45fde554ea699c44bc6cfc82a40bff8f9719639ab46be",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1388,7 +1388,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Dolivine",
-      "fingerprint": "25dd71cd4dae699882d7fcf91c184bfff5f8972a028ae6dddb63509314bce11d",
+      "fingerprint": "af2869a670f9f7b813f03c3131ba628473cd78a57f105a66d33ead6bae11892f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1439,7 +1439,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Laranite",
-      "fingerprint": "4a422a2ac1e877a52c6860e34dd13190e9e91160270b9a2ce2a39fcb01492a46",
+      "fingerprint": "9bbf026d3dd48f20f24be66e4c327478b7fb1ea841932670d6108d9d7736b6eb",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1486,7 +1486,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_CarinitePure",
-      "fingerprint": "59d189aaf766492ff44b2718f31624a9f7ad1763bc2b9c9e3c851ab12fa3acdf",
+      "fingerprint": "bb514465a4948dae97e8cb0dbba33d410e9dc9fa545d0c6cf55a85d57995db97",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1537,7 +1537,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Quartz",
-      "fingerprint": "a76a618c3c5534b3ff00879ce68b091141bfb7a0ca5ebff3fbdea9e19e684ca1",
+      "fingerprint": "2a8135ec8cc4c7c195b19c1c0298881b7a387b4f3473aa6f3f75818e3b9f1bf7",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1584,7 +1584,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Riccite",
-      "fingerprint": "3b75103f24b08608796cd4e023fe1a574f37e6a68afd81fb5919bc78f1a6860b",
+      "fingerprint": "dddfb91585b56aa1adf56089b99cd685d489eb41c84310bf08fea9747fcd621d",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1633,7 +1633,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Stileron",
-      "fingerprint": "8c7f2a5599aea8d64ec43b93fcdbaa3a120e3b3faee472744f622b7a1e69a15f",
+      "fingerprint": "42507e9b70765e531e6300eb2af5a37015e9a13c54eb90540004a3582455fc62",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1682,7 +1682,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Beryl",
-      "fingerprint": "fe557268ee38a1a5b85e6709ef8f8866d87c5741052af121638662351b9506d5",
+      "fingerprint": "9bb9c8a7687be6834cc0b640248b051fc2e0a23f8a4bff5a34fd5961bc3a1f34",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1729,7 +1729,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Sadaryx",
-      "fingerprint": "5656e3a2845ef7f52646e32088d78ebdf4cbd9b4419df76fbb3dda890ab71da6",
+      "fingerprint": "8fb3e4228eb2244392b27d76538b23ca862e50d46bf434847251fabf0ede4bd4",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1777,7 +1777,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Glacosite",
-      "fingerprint": "31cdaaf7f385187bb7f8e4808d608163d3dcb558dd37184a10a76d2123aa6f90",
+      "fingerprint": "5a056c42d1d5a03ce1e232b199d3a2d0a073ec02a23e09ce172feb5f0a1a095b",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1825,7 +1825,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Ouratite",
-      "fingerprint": "f59e888976b6abac7d6f172feb367c5cf71904174c4436c7ad9125578e51b369",
+      "fingerprint": "6b4e154cccfa74adf8fbf02782811aaa3cf1bd0a9db211a904d0b5ddb2941c3e",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1874,7 +1874,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Bexalite",
-      "fingerprint": "d17e2d12fff77f99bc958081e3e33dde428d820b016186c96de04ca670597408",
+      "fingerprint": "014055d3421596bf950131db9828e0acd0077281cbe29ec608f026e5cbec6f4c",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1923,7 +1923,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Aphorite",
-      "fingerprint": "6a141092f4f11bba54b80b125ad6b3eaacccc860fda5ac687d8d5642ba4f953d",
+      "fingerprint": "c2a1750bb0eb030950123f9e8914a1a5d910ab6fe65f2e58dfe08d9e88ed6e23",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1974,7 +1974,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Copper",
-      "fingerprint": "2a75c7c2d2e291a25fd1ace89aae12023f7a01e1ab51977fbb12d5322830adf3",
+      "fingerprint": "f7d0b9ea57bdca545e5083cef3fb8e96ac520aa52ef1c4c9a0fb30dc0cfd36ef",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2023,7 +2023,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tungsten",
-      "fingerprint": "e6a4be1bc411f93b54dff36d4f4ca5f1df235306c5c5a17dd61f80d8dc782dd6",
+      "fingerprint": "62c592253e96ebd81f109ac85ff7957cbf69354d089e1413bec9401b9b18aa46",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2072,7 +2072,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Taranite",
-      "fingerprint": "8caf9055478220b62f6ffb71a786eb86b75babd2773a8ced0ced9aa5fbba6bcd",
+      "fingerprint": "5cf786a871ce2f9cd886729bf0627faa8cf5cd88ba9a2c9b8370529b640c0217",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2121,7 +2121,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Quantainium",
-      "fingerprint": "4ae0750ce413827e5e59c0315a402c43384d39e83ae7d0400e30277142aadcdf",
+      "fingerprint": "78e45f87dc7a1583968f3d547cd23c8b385b184446cdb857838fe378bb7f7309",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2170,7 +2170,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Beradom",
-      "fingerprint": "b88beaa20bb6bae126377f39fd44e20db665762c3b15ca7500488acea87b412d",
+      "fingerprint": "e923678d4bdf0c9a85f93800ebc91b142ffd0ab20fb23e0261e1f474b800eb99",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2200,13 +2200,13 @@
         "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/208ffd6ebbecc3fd843c132ea88faa703a50b5d124d5a2603eb4f9730d84498b.webp",
-        "sha256": "208ffd6ebbecc3fd843c132ea88faa703a50b5d124d5a2603eb4f9730d84498b",
+        "path": "img/efe524fd82dbdf5a42c050804cc3e9236cd0e2a69d7469abf2142776d6998e95.webp",
+        "sha256": "efe524fd82dbdf5a42c050804cc3e9236cd0e2a69d7469abf2142776d6998e95",
         "size": 512
       },
       "thumb": {
-        "path": "img/a59d7d95a424b4959cc4029a0ca08cea81856d09baaec3a5a6ee7233fc12d91e.webp",
-        "sha256": "a59d7d95a424b4959cc4029a0ca08cea81856d09baaec3a5a6ee7233fc12d91e",
+        "path": "img/3bc91f4626bd896d5979463cd392b0b511d822119a7eeb3cf4fc4a1f35179ce0.webp",
+        "sha256": "3bc91f4626bd896d5979463cd392b0b511d822119a7eeb3cf4fc4a1f35179ce0",
         "size": 128
       }
     },
@@ -2218,7 +2218,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Riccite",
-      "fingerprint": "3b75103f24b08608796cd4e023fe1a574f37e6a68afd81fb5919bc78f1a6860b",
+      "fingerprint": "dddfb91585b56aa1adf56089b99cd685d489eb41c84310bf08fea9747fcd621d",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2267,7 +2267,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Ouratite",
-      "fingerprint": "f59e888976b6abac7d6f172feb367c5cf71904174c4436c7ad9125578e51b369",
+      "fingerprint": "6b4e154cccfa74adf8fbf02782811aaa3cf1bd0a9db211a904d0b5ddb2941c3e",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2316,7 +2316,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Hephaestanite",
-      "fingerprint": "74c9e2898d0e3e9aeb02d8664d4ca99898235a2a81dc642a95ab85b9e66673fb",
+      "fingerprint": "bc5d19212bd4c0e881093ba23f9366568623a3175cc371e97d919f771d5eefef",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2365,7 +2365,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Silicon",
-      "fingerprint": "988044e96d318e6cef61e6445979f4705ce3972512a2ce01bcccbd01d645dae4",
+      "fingerprint": "14589bb631a8120afae45fde554ea699c44bc6cfc82a40bff8f9719639ab46be",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2414,7 +2414,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Copper",
-      "fingerprint": "2a75c7c2d2e291a25fd1ace89aae12023f7a01e1ab51977fbb12d5322830adf3",
+      "fingerprint": "f7d0b9ea57bdca545e5083cef3fb8e96ac520aa52ef1c4c9a0fb30dc0cfd36ef",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2463,7 +2463,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Savrilium",
-      "fingerprint": "ee950ff1f85d5cdd8f266d0359dfc6ce0f247c2dfbbf7342602e2e15f9db12b7",
+      "fingerprint": "f914982d3b843ca0549d2c3e88f952ce18af231882d7c1ea879aff6b070c159f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2512,7 +2512,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Carinite",
-      "fingerprint": "61e3e786802530c91365d133dbaf75622cf1cd57e8ff13e292feff9d37356de9",
+      "fingerprint": "3b170f28afc4ed52b66021e457951809ea7eae89a76262d830e5f28a7939ce02",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2563,7 +2563,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "refined-thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_RawIce",
-      "fingerprint": "60928a915c99fc01e4f37e6f19870dee6842735ba462d3a90733b5b8c2f08960",
+      "fingerprint": "0e09420e9ed401ae80a8b4a88b0e8cc8433a34db75a6feff0312500fb9754e63",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2598,7 +2598,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Agricium",
-      "fingerprint": "32ea65e6e35fa295753728833a23c829bb8112f6618da1759520c786c7821c59",
+      "fingerprint": "a6d046c26bd3bcdda2358f0aa5e77827148a3f8d7cb7ebaee77a7ddcb52829d7",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2647,7 +2647,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aluminum",
-      "fingerprint": "44692fce62bbee0ccbd466b22114d86ebe6a7528a53352e28886ce9a6785afce",
+      "fingerprint": "025eb603c633e25554be80834448b7301b6509abdc80d9184b2528cb32cd542c",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2698,7 +2698,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Beryl",
-      "fingerprint": "fe557268ee38a1a5b85e6709ef8f8866d87c5741052af121638662351b9506d5",
+      "fingerprint": "9bb9c8a7687be6834cc0b640248b051fc2e0a23f8a4bff5a34fd5961bc3a1f34",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2745,7 +2745,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aslarite",
-      "fingerprint": "405f210669593a2f1cb67c2cedab67500fd19c4107e264f581896af9ee4da5da",
+      "fingerprint": "d8762a47a656ecd505158b2125301ecdc0d13c53850da693495fa3e41977af26",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2794,7 +2794,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Janalite",
-      "fingerprint": "9504f24c1645d965f3a1bf36a66cac1c8ac0382cd1d8cf157dad324f6a467f45",
+      "fingerprint": "2505103b46bfa372c6c932fa65e557472f80503a819f6cdcee6dca46f73f80a5",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2845,7 +2845,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Iron",
-      "fingerprint": "843e9189055eb5fbd2935e635c5cef17f2f71c09ad1dbd0d09e05ec152e0755e",
+      "fingerprint": "0c5dd941437aa119621249af39e7e74fce47a7efb3cd99a72785a78471d971c6",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2894,7 +2894,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_RawIce",
-      "fingerprint": "62f795b9a32edfb937b287aa0b5136df856327ab6b05eb2282312e84eac56c5a",
+      "fingerprint": "f811ef04dace2e74e2eff5c8596e7b15d51dd9a54e0613e5dd12513ce520dfb2",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2929,7 +2929,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Agricium",
-      "fingerprint": "32ea65e6e35fa295753728833a23c829bb8112f6618da1759520c786c7821c59",
+      "fingerprint": "a6d046c26bd3bcdda2358f0aa5e77827148a3f8d7cb7ebaee77a7ddcb52829d7",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2978,7 +2978,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aslarite",
-      "fingerprint": "405f210669593a2f1cb67c2cedab67500fd19c4107e264f581896af9ee4da5da",
+      "fingerprint": "d8762a47a656ecd505158b2125301ecdc0d13c53850da693495fa3e41977af26",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
