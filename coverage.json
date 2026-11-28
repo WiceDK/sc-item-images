@@ -1,0 +1,127 @@
+{
+  "totalItems": 11251,
+  "categories": {
+    "armor-clothing": {
+      "candidates": 4397,
+      "resolved": 4364,
+      "unresolved": 33,
+      "unresolvedReasons": {
+        "entity has no main geometry path": 29,
+        "1 referenced file(s) not in the archive": 2,
+        "entity has no SGeometryResourceParams component": 2
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 4362,
+      "failures": []
+    },
+    "decorations": {
+      "candidates": 98,
+      "resolved": 81,
+      "unresolved": 17,
+      "unresolvedReasons": {
+        "entity has no SGeometryResourceParams component": 17
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 81,
+      "failures": []
+    },
+    "ores": {
+      "candidates": 49,
+      "resolved": 49,
+      "unresolved": 0,
+      "unresolvedReasons": {},
+      "rendered": 49,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 0,
+      "failures": []
+    },
+    "paints": {
+      "candidates": 1042,
+      "resolved": 0,
+      "unresolved": 1042,
+      "unresolvedReasons": {
+        "entity has no main geometry path": 1042
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 0,
+      "failures": []
+    },
+    "personal-weapons": {
+      "candidates": 617,
+      "resolved": 610,
+      "unresolved": 7,
+      "unresolvedReasons": {
+        "1 referenced file(s) not in the archive": 2,
+        "entity has no main geometry path": 5
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 607,
+      "failures": []
+    },
+    "resources-packaged": {
+      "candidates": 119,
+      "resolved": 119,
+      "unresolved": 0,
+      "unresolvedReasons": {},
+      "rendered": 119,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 0,
+      "failures": []
+    },
+    "ship-components": {
+      "candidates": 3245,
+      "resolved": 2805,
+      "unresolved": 440,
+      "unresolvedReasons": {
+        "entity has no SGeometryResourceParams component": 339,
+        "1 referenced file(s) not in the archive": 40,
+        "entity has no main geometry path": 61
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 2803,
+      "failures": []
+    },
+    "tools-consumables": {
+      "candidates": 1021,
+      "resolved": 993,
+      "unresolved": 28,
+      "unresolvedReasons": {
+        "entity has no main geometry path": 12,
+        "entity has no SGeometryResourceParams component": 8,
+        "2 referenced file(s) not in the archive": 1,
+        "1 referenced file(s) not in the archive": 7
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 992,
+      "failures": []
+    },
+    "unassigned": {
+      "candidates": 663,
+      "resolved": 334,
+      "unresolved": 329,
+      "unresolvedReasons": {
+        "entity has no SGeometryResourceParams component": 294,
+        "resource record has neither rttThumbnailEntityClass nor defaultThumbnailPath": 35
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 334,
+      "failures": []
+    }
+  }
+}
