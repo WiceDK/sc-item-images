@@ -1,79 +1,7 @@
 {
   "schemaVersion": 1,
-  "totalItems": 168,
+  "totalItems": 62,
   "items": [
-    {
-      "uuid": "00686389-dfb8-49e4-9eea-66a4ebf24db2",
-      "name": "Helium",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "00f23f09-a8ae-4ccb-845f-accd63dd7906",
-      "name": "Party Favors",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "03a947b5-8cb9-412e-908e-19ff41df4504",
-      "name": "RS1 Odysey Spacesuits",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
     {
       "uuid": "06cafea0-49fe-4dce-b0f0-dc583316c66d",
       "name": "Taranite",
@@ -82,7 +10,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Taranite",
-      "fingerprint": "13ab7c26bfef61cfc202a06ae049bfcdc032b808f6f3d6dabad9111197e44ce8",
+      "fingerprint": "8caf9055478220b62f6ffb71a786eb86b75babd2773a8ced0ced9aa5fbba6bcd",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -131,7 +59,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Titanium",
-      "fingerprint": "1862514995483ddf3bcdcc45631ab8b8ea40ffe57dd0aebb3ab96dbace4069dd",
+      "fingerprint": "115a8bc2f42021cbf1ed90682b8210402181d622977f0d5b76f93d4d91682046",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -173,318 +101,6 @@
       }
     },
     {
-      "uuid": "096618a0-1f7d-48db-9c6a-9ac459386527",
-      "name": "Fresh Food",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "0d41371c-3cde-4939-8583-cd718f5edd60",
-      "name": "Argon",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "0e49f648-a7d0-4e5c-80e6-9636bd9a8ed6",
-      "name": "Fluorine",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Default.tif",
-      "fingerprint": "f272bd34a003731da8b23e7026e908ef969dc27b295994f112a62f187e8c9b8f",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6.webp",
-        "sha256": "88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d.webp",
-        "sha256": "a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "0e6aa9fc-00ba-4767-8727-33b6009e9933",
-      "name": "Lunes (Spiral Fruit)",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "12181a14-034b-4deb-92b7-2faf2cfd182b",
-      "name": "EVA Fuel",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "12b3419e-8300-4a4e-9dc9-4c2d4469fc11",
-      "name": "Ship Ammunition - Size 2",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "1396faad-eb0c-4ed1-be34-571ca7ca159e",
-      "name": "Zeta-Prolanide",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "1447fd18-aaac-4788-ae2f-55055dcc31cf",
-      "name": "Silnex",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "14b738eb-fe9f-4822-953d-c00329bd7141",
-      "name": "Organs",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "15fe1d6a-8e3e-41ad-b4b0-8a5960d75f2d",
-      "name": "Oxygen",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "16314a82-085d-415f-a4ae-f0a0c077022f",
-      "name": "Lastaprene",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "167d6564-7325-49de-bc0a-406dbb54f5dc",
-      "name": "Luminalia Gift",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "18671657-8b11-4407-b190-10c9f73661fe",
-      "name": "Souvenirs",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "1b4c4042-5fdc-4b52-bec4-07085cb3520a",
       "name": "Tin",
       "category": "ores",
@@ -492,7 +108,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tin",
-      "fingerprint": "0d970bda129e13f2dc6845d48f41b37ff220e8bd8380c750b7538bed28c4577c",
+      "fingerprint": "c37549ec9bf7e3c6fd907805be7d82a6f86f91fe3793f4403f8ff9e6adc127bc",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -534,54 +150,6 @@
       }
     },
     {
-      "uuid": "1e4ca7fc-bb70-4080-b94f-7ad24ba4f520",
-      "name": "Pitambu",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Pitambu.tif",
-      "fingerprint": "e4b519f26abfafb22c939f9187ac91b1d24656acf2ae7dc726f5a4432ce0a352",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5f2da1a4111261f6901ff727f4d9c74eb92bdc2f79609bd3e498b69b755d8d7.webp",
-        "sha256": "f5f2da1a4111261f6901ff727f4d9c74eb92bdc2f79609bd3e498b69b755d8d7",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/83bc40978746f90b677b579c693e07eef95d8945fa797a90866da15687d26f31.webp",
-        "sha256": "83bc40978746f90b677b579c693e07eef95d8945fa797a90866da15687d26f31",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "1fdb2e84-1622-4685-8194-2d108498d90f",
-      "name": "Ship Ammunition - Size 1",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "21825507-7923-4683-9bf3-9cfe316940e3",
       "name": "Gold",
       "category": "ores",
@@ -589,7 +157,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Gold",
-      "fingerprint": "884476528ffaec8230ef879d3bd49d3fdb783a091dbcb4bb4f0203bb657e847f",
+      "fingerprint": "d49f649f112baafe9c9d3a5eb5189a91fc16b75671103e67f7faa632d6297954",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -631,194 +199,53 @@
       }
     },
     {
-      "uuid": "28611d12-4140-4488-9722-b61091cc2f7c",
-      "name": "Mercury",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/metal_256_diff.tif",
-      "fingerprint": "def064912f4738be00b3d22fd905fccffddae79fb8bc2a4181125af6134b6866",
+      "uuid": "2c1e1693-4d19-446c-8224-ebad36feb618",
+      "name": "Jaclium (Ore)",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Ore_1H_JacliumOre",
+      "fingerprint": "0079f4094a6188a3dec76840a56c7437963113fd0667b589261e92917138b683",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/jaclium/jaclium_fps.cgf",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps.cgfm",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps.mtl",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds.1",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds.2",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds.3",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds.4",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds.5",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds.6",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_blend.dds.7",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f.webp",
-        "sha256": "b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f",
-        "size": 256
+        "path": "img/2db6f0fd7f2a56f6d997a404787be05b1145d707d6522d497b5ebf9c6e61ce24.webp",
+        "sha256": "2db6f0fd7f2a56f6d997a404787be05b1145d707d6522d497b5ebf9c6e61ce24",
+        "size": 512
       },
       "thumb": {
-        "path": "img/4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be.webp",
-        "sha256": "4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "293cbddc-9515-456e-8090-bdc94f746619",
-      "name": "Heart of the Woods",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/HeartOfTheWoods_256.tif",
-      "fingerprint": "52811f8448038c8eb439221ae306c9d21195b18912a6f99a6d0ca4878130f004",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2d18ff90c77ef495caaddca0144592f61716e7a24ebd55ded08a0be0c8d238f0.webp",
-        "sha256": "2d18ff90c77ef495caaddca0144592f61716e7a24ebd55ded08a0be0c8d238f0",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/02a7f5e4ffc8478d2a62c595cbcc471d3ba605fcb308a182184fd5c2bd35e484.webp",
-        "sha256": "02a7f5e4ffc8478d2a62c595cbcc471d3ba605fcb308a182184fd5c2bd35e484",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "2ed08e8e-7d46-4056-b877-42809af9905b",
-      "name": "CK13-GID Seed Blend",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Agricultural_256.tif",
-      "fingerprint": "3b02c2960d8dd01afd7fdd021a28eb8ae5ff9317d6036e25e1dabdce3d2de582",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133.webp",
-        "sha256": "ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c.webp",
-        "sha256": "bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "2eebe444-03ed-4d17-b9e7-037482b9dbc6",
-      "name": "Ship Ammunition - Size 9",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "2fdf6809-4eba-4bed-b75c-09c9207fbc37",
-      "name": "Tritium",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "306f93e6-a500-415b-b71b-631e8c93721c",
-      "name": "Sunset Berries",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/SunsetBerry_256.tif",
-      "fingerprint": "580d5a00f8c97ccb11c035e55c0cef774e842c53f6d13229fce4d8906145589b",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/7dd58681f644b0919d0e06647ca6fe7660bea4d15f55cef4f66f27d864325699.webp",
-        "sha256": "7dd58681f644b0919d0e06647ca6fe7660bea4d15f55cef4f66f27d864325699",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/02a085fc09769b489829af79e099ef97dbef631343f74099892bcc920bb34f40.webp",
-        "sha256": "02a085fc09769b489829af79e099ef97dbef631343f74099892bcc920bb34f40",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "313b4437-fde2-4eab-af35-aae4421b9d2e",
-      "name": "Ship Ammunition - Size 5",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "3274fabb-2dde-4291-b17f-c58a44090218",
-      "name": "Omnapoxy",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
+        "path": "img/e7f96590df1c6b7e678156531c52529ab11809398cea17025a153f03d5e7712a.webp",
+        "sha256": "e7f96590df1c6b7e678156531c52529ab11809398cea17025a153f03d5e7712a",
         "size": 128
       }
     },
@@ -830,7 +257,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Stileron",
-      "fingerprint": "bbade9f41c3a41d36c13a0915d3cb76196ae623d55d67e23d391636eadfea5d0",
+      "fingerprint": "8c7f2a5599aea8d64ec43b93fcdbaa3a120e3b3faee472744f622b7a1e69a15f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -879,7 +306,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Iron",
-      "fingerprint": "6ad815e26cd2c265df5da81f053531a87216367aa90004e5e0b13fa2d22c657b",
+      "fingerprint": "843e9189055eb5fbd2935e635c5cef17f2f71c09ad1dbd0d09e05ec152e0755e",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -928,7 +355,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Borase",
-      "fingerprint": "2cde4495a82179de1566414e3292c1ebac1b02a46376c435e03e97d46c62fa16",
+      "fingerprint": "75150ef5815b460195b8a5c4f78a941f9a2251f06e94ab72504f418f73dbbc8f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -963,7 +390,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Quartz",
-      "fingerprint": "38923a4821a48af541df8185b9674701334d9dcf2293b33c82eadb52d173a03b",
+      "fingerprint": "a76a618c3c5534b3ff00879ce68b091141bfb7a0ca5ebff3fbdea9e19e684ca1",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1003,30 +430,6 @@
       }
     },
     {
-      "uuid": "3702ad47-7681-452d-b92f-9372bc1e6a4e",
-      "name": "HexaPolyMesh Coating",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "3848c27d-49cc-4fdb-9a18-e93770bc8bc2",
       "name": "Bexalite (Raw)",
       "category": "ores",
@@ -1034,7 +437,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Bexalite",
-      "fingerprint": "49bbddcd33755405e72bf4d2a0643226d50db3f8ebe5d257f8fead94be0a6563",
+      "fingerprint": "d17e2d12fff77f99bc958081e3e33dde428d820b016186c96de04ca670597408",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1076,98 +479,53 @@
       }
     },
     {
-      "uuid": "3871740a-f82f-445d-a2e5-8163d1405733",
-      "name": "Gasping Weevil Eggs",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "393c2115-5ba5-4748-9664-3f5a7998a816",
-      "name": "Ship Ammunition - Size 3",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "3dc64c8c-8784-43e0-a003-3230b3ae680e",
-      "name": "Uncut SLAM",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Slam.tif",
-      "fingerprint": "a7f8f09f4915224d4744a16381cfb8d7543dcb16f9511a1a6f4fa1b121d310ca",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/91d2d0dcb0bd9ce93882b5e89551f1b390b089e2a39417226b1aa6743000e682.webp",
-        "sha256": "91d2d0dcb0bd9ce93882b5e89551f1b390b089e2a39417226b1aa6743000e682",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b1ae2b81f68f8d94208c7e093c9c961ba2534c3a4857ed4c11807318c978d2c4.webp",
-        "sha256": "b1ae2b81f68f8d94208c7e093c9c961ba2534c3a4857ed4c11807318c978d2c4",
-        "size": 128
-      }
-    },
-    {
       "uuid": "3e5fdc37-cb59-4fd3-8168-e3c538ab9722",
       "name": "Hadanite",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Hadanite.tif",
-      "fingerprint": "dc297f1804f2bdb6c2b2da1b6f31ac192e3f33a5de2087d8fa3ad08ed271ec9b",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Hadanite",
+      "fingerprint": "8ed32a6bc59ce2a4fabce09714f4ae9cf900ad25632bb77992bea7f577cddd6f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/glacosite/glacosite_fps.cgf",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps.cgfm",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps.mtl",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds.1",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds.2",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds.3",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds.4",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds.5",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds.6",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_blend.dds.7",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/a2c08ef1fa3d3b7a91e161a1312f111d4ea3edc1330d587ecc4e1b3ce3b77de3.webp",
-        "sha256": "a2c08ef1fa3d3b7a91e161a1312f111d4ea3edc1330d587ecc4e1b3ce3b77de3",
-        "size": 256
+        "path": "img/0bbb364896e677d55a62506c00d51938cf2b72f5befc75c60e138778f2da2ecb.webp",
+        "sha256": "0bbb364896e677d55a62506c00d51938cf2b72f5befc75c60e138778f2da2ecb",
+        "size": 512
       },
       "thumb": {
-        "path": "img/d3602fffa656b32ee591071db4b5c4581a5c71744accdd0a7689481c3d6f4247.webp",
-        "sha256": "d3602fffa656b32ee591071db4b5c4581a5c71744accdd0a7689481c3d6f4247",
+        "path": "img/defd1dc03d53c98d486c212e51d4a99608b84582092360c17f851ea6e60932b6.webp",
+        "sha256": "defd1dc03d53c98d486c212e51d4a99608b84582092360c17f851ea6e60932b6",
         "size": 128
       }
     },
@@ -1179,7 +537,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Corundum",
-      "fingerprint": "87345ccd8fb77d85470c21856ed677db883b5b3191b02f5967218129ea46041d",
+      "fingerprint": "b5fe009c3d643e6e63ba659aad03a6e18872ed7dd42fb3c9d0f02f35d6c7c651",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [
         {
@@ -1235,102 +593,6 @@
       }
     },
     {
-      "uuid": "42a961ba-0039-41d3-a020-989410a2958c",
-      "name": "Ship Ammunition - Size 4",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "460e7516-8162-4d02-bcbb-09deec89df1f",
-      "name": "mobyGlass Personal Computers",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "469a34fe-2e37-4269-82eb-490eaed361a1",
-      "name": "Decari Pod",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "47b8b3dc-5ad0-4780-8049-ad33f6a7d10b",
-      "name": "Diluthermex",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "48b9b7ba-cd5e-458b-bb91-9b43eb46c568",
       "name": "Torite (Ore)",
       "category": "ores",
@@ -1338,7 +600,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Torite",
-      "fingerprint": "bdf24bc8b985580dbea94b981d07e5726dffbae55916a71f731c80095b1637f6",
+      "fingerprint": "2d4defe3d672f21995078f728197939f4e5f4b1bf742833b26958e7e05816d08",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1387,7 +649,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aluminum",
-      "fingerprint": "6f3a611aaafff554e6ef11796b5fd87986865b16257d2f206463c2c27ca91056",
+      "fingerprint": "44692fce62bbee0ccbd466b22114d86ebe6a7528a53352e28886ce9a6785afce",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1438,7 +700,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Savrilium",
-      "fingerprint": "b56e8dd626792b783074bffe869e271854a2e6e8bae8f49f959d491bff7a7aaf",
+      "fingerprint": "ee950ff1f85d5cdd8f266d0359dfc6ce0f247c2dfbbf7342602e2e15f9db12b7",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1480,54 +742,6 @@
       }
     },
     {
-      "uuid": "4ad4350f-d61a-47c0-809b-78ecba2e4f6b",
-      "name": "LifeCure Medsticks",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "4b904eb5-7e6b-4c18-914e-7735a4e8ed67",
-      "name": "Thrust",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Vice_256.tif",
-      "fingerprint": "d3eaacf14baaa2d98c8844b53511d2343042a238c2030f49957696641f2ffb9b",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd.webp",
-        "sha256": "4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d.webp",
-        "sha256": "be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d",
-        "size": 128
-      }
-    },
-    {
       "uuid": "4ceb21c5-48f8-418a-8188-0b0196c33505",
       "name": "Corundum (Raw)",
       "category": "ores",
@@ -1535,7 +749,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Corundum",
-      "fingerprint": "87345ccd8fb77d85470c21856ed677db883b5b3191b02f5967218129ea46041d",
+      "fingerprint": "b5fe009c3d643e6e63ba659aad03a6e18872ed7dd42fb3c9d0f02f35d6c7c651",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [
         {
@@ -1598,7 +812,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Quantainium",
-      "fingerprint": "9d497a7140df4aa1579cc72d9fd20c0593c16f9531943f65bb5d86c54a5e0055",
+      "fingerprint": "4ae0750ce413827e5e59c0315a402c43384d39e83ae7d0400e30277142aadcdf",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1640,78 +854,6 @@
       }
     },
     {
-      "uuid": "50ec433d-37a8-4123-a803-73a4b09a5e39",
-      "name": "Cadmium Allinide",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "530da47b-c6bb-4d95-a1ee-23a1e4e27b45",
-      "name": "Hydrogen",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "53513e3d-93cc-4079-b87b-cf20a4692661",
-      "name": "Dymantium",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Dymantium.tif",
-      "fingerprint": "4729dda2d92c12b1086f54ba12650d130329d7bfb4c5fb9a5e6e64c703f5caf2",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/619445ab39127acd2c9114c15cf84f3b0cd035e18f8f88e27191d09dc5be667a.webp",
-        "sha256": "619445ab39127acd2c9114c15cf84f3b0cd035e18f8f88e27191d09dc5be667a",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/7dcfc71afd85e67c27bb509647141b89d1b7e7a14659a99820e4afa6e47818e8.webp",
-        "sha256": "7dcfc71afd85e67c27bb509647141b89d1b7e7a14659a99820e4afa6e47818e8",
-        "size": 128
-      }
-    },
-    {
       "uuid": "551cf88d-c09f-46e3-99b3-66c60bb65af1",
       "name": "Tin (Ore)",
       "category": "ores",
@@ -1719,7 +861,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tin",
-      "fingerprint": "0d970bda129e13f2dc6845d48f41b37ff220e8bd8380c750b7538bed28c4577c",
+      "fingerprint": "c37549ec9bf7e3c6fd907805be7d82a6f86f91fe3793f4403f8ff9e6adc127bc",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1768,7 +910,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Gold",
-      "fingerprint": "884476528ffaec8230ef879d3bd49d3fdb783a091dbcb4bb4f0203bb657e847f",
+      "fingerprint": "d49f649f112baafe9c9d3a5eb5189a91fc16b75671103e67f7faa632d6297954",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1810,74 +952,53 @@
       }
     },
     {
-      "uuid": "5cc98bf3-8edd-4184-9e47-2ff40e4c556b",
-      "name": "Ranta Dung",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_RantaDung.tif",
-      "fingerprint": "93f943021b1f1832cede8da02823b53754337ce662140c123453153f9f54e015",
+      "uuid": "5fdfdea8-3d75-4287-85c7-f29a722ee351",
+      "name": "Saldynium (Ore)",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Ore_1H_SaldyniumOre",
+      "fingerprint": "a2bb1e92da7a56ad4fcf841ba7f738926422d4ea3942a004d0c714ac2b8ec875",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/saldynium/saldynium_fps.cgf",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps.cgfm",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps.mtl",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds.1",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds.2",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds.3",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds.4",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds.5",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds.6",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_blend.dds.7",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/2bfdcb2669be1a0c489b5c4b5de47ff4c25d430ea74dd3b278833a3e96ca94b1.webp",
-        "sha256": "2bfdcb2669be1a0c489b5c4b5de47ff4c25d430ea74dd3b278833a3e96ca94b1",
-        "size": 256
+        "path": "img/b7933512d7774d5459ca2ad41f895ebec2c5c05b27fe6e18282582428d415512.webp",
+        "sha256": "b7933512d7774d5459ca2ad41f895ebec2c5c05b27fe6e18282582428d415512",
+        "size": 512
       },
       "thumb": {
-        "path": "img/2eac71ed2256b89750f3004a5d5aaf3f44f565f5e6006550bdea51189368a767.webp",
-        "sha256": "2eac71ed2256b89750f3004a5d5aaf3f44f565f5e6006550bdea51189368a767",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "5e079d07-630a-41d5-a314-16381f07e2c3",
-      "name": "HLX99 Hyperprocessors",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "5f2d394d-6e69-4cb8-afb2-81a96544936e",
-      "name": "Audio-Visual Equipment",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
+        "path": "img/ae2589d690baca30c32d6ae87e3659e69a01cda5d19e67e7b91bbb46d7dc624f.webp",
+        "sha256": "ae2589d690baca30c32d6ae87e3659e69a01cda5d19e67e7b91bbb46d7dc624f",
         "size": 128
       }
     },
@@ -1889,7 +1010,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tungsten",
-      "fingerprint": "c1cba919615b8960fe0891ffa7bce2ee53687eeb3577ad3df5242c0a8b2875e4",
+      "fingerprint": "e6a4be1bc411f93b54dff36d4f4ca5f1df235306c5c5a17dd61f80d8dc782dd6",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1938,7 +1059,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Hephaestanite",
-      "fingerprint": "9bb3d9083c2dc639e37a88ba2dd440736947c14a12161120e6f59b2430ddaef9",
+      "fingerprint": "74c9e2898d0e3e9aeb02d8664d4ca99898235a2a81dc642a95ab85b9e66673fb",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -1987,7 +1108,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Titanium",
-      "fingerprint": "1862514995483ddf3bcdcc45631ab8b8ea40ffe57dd0aebb3ab96dbace4069dd",
+      "fingerprint": "115a8bc2f42021cbf1ed90682b8210402181d622977f0d5b76f93d4d91682046",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2029,150 +1150,6 @@
       }
     },
     {
-      "uuid": "65fa8e9f-0413-46a6-a9cd-3fce91194f18",
-      "name": "Chlorine",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Default.tif",
-      "fingerprint": "f272bd34a003731da8b23e7026e908ef969dc27b295994f112a62f187e8c9b8f",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6.webp",
-        "sha256": "88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d.webp",
-        "sha256": "a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "6c45b24e-bb2d-45f1-9622-f7ef9359dc77",
-      "name": "Amioshi Plague",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_AmioshiPlague.tif",
-      "fingerprint": "9a804bd6c7f042cdf498773101ea81adb51be9054ac937fa52370808b1f33a90",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f2e49b6c7dbc403b656e9c6b9d17e831d38b2e4987e332a474be5f11a93d9da2.webp",
-        "sha256": "f2e49b6c7dbc403b656e9c6b9d17e831d38b2e4987e332a474be5f11a93d9da2",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/955028bb2ebd0029ffe65b449d3891744210bb24b057c0f7914c91c1eac1d51d.webp",
-        "sha256": "955028bb2ebd0029ffe65b449d3891744210bb24b057c0f7914c91c1eac1d51d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "6e0cd1d0-80ad-47c8-8692-461eebf24bc2",
-      "name": "Blue Bilva",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "6e8c18c9-f6cd-4311-805e-6daeaef4a26d",
-      "name": "ThermalFoam",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "6fc6df10-0267-4097-8233-67983e594669",
-      "name": "Altruciatoxin",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Altruciatoxin.tif",
-      "fingerprint": "b68f63eaa3b164e362d4afc6dc7ba648d5737355ffd75838dd3993a757989eb1",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/1967e175ec7a42bdde95981849aea55fba42a5227ab49f8c9c206f059500ba2f.webp",
-        "sha256": "1967e175ec7a42bdde95981849aea55fba42a5227ab49f8c9c206f059500ba2f",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/c0ca5eecde0e7a7258378482105bedc49eab155acaaa9df330e59f13caf2d793.webp",
-        "sha256": "c0ca5eecde0e7a7258378482105bedc49eab155acaaa9df330e59f13caf2d793",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "70684af3-55f1-43db-8aca-eae33cfac445",
-      "name": "Prota",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Prota.tif",
-      "fingerprint": "e51f297b1f616e0960eb92d1d52a2355a28f9dde4fe041082424bbe0a198fbb6",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/97472673bd318018169dc301bf880c2d9a8456de66cc0ecc102067c1472c1357.webp",
-        "sha256": "97472673bd318018169dc301bf880c2d9a8456de66cc0ecc102067c1472c1357",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/37ca9a479be642472e9b5f3b3b3acb52d330bfab3cf36956544600fc50273c2e.webp",
-        "sha256": "37ca9a479be642472e9b5f3b3b3acb52d330bfab3cf36956544600fc50273c2e",
-        "size": 128
-      }
-    },
-    {
       "uuid": "728a3d7e-9567-4e1c-87fd-2bd45b458aa6",
       "name": "Borase (Ore)",
       "category": "ores",
@@ -2180,7 +1157,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Borase",
-      "fingerprint": "2cde4495a82179de1566414e3292c1ebac1b02a46376c435e03e97d46c62fa16",
+      "fingerprint": "75150ef5815b460195b8a5c4f78a941f9a2251f06e94ab72504f418f73dbbc8f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2208,26 +1185,53 @@
       }
     },
     {
-      "uuid": "75982fed-2b4b-4433-be1f-5657fb783918",
-      "name": "Revenant Pod",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_RevenantPods.tif",
-      "fingerprint": "96a7a0a3a8abeca164973d31ad92d13e0b596bd5f7f1f595acf738dfbf4ac00f",
+      "uuid": "7310c15d-359c-42b4-b61e-7da3d0da3384",
+      "name": "Feynmaline",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Feynmaline",
+      "fingerprint": "0719fb51fdd3834fd0ca668f80a94e22141f2d0bfdb2bf3cc26b2cc8e63060c4",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps.cgf",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps.cgfm",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps.mtl",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds.1",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds.2",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds.3",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds.4",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds.5",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds.6",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_blend.dds.7",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/386d56d183327ca0f4749aa709baebfdb89d20903be653bb89ec931839cbde5b.webp",
-        "sha256": "386d56d183327ca0f4749aa709baebfdb89d20903be653bb89ec931839cbde5b",
-        "size": 256
+        "path": "img/856085a3ba791fc0d294d0e9a1a13f43bfabd3ba8fbd8503a9c3a1f4e32a571f.webp",
+        "sha256": "856085a3ba791fc0d294d0e9a1a13f43bfabd3ba8fbd8503a9c3a1f4e32a571f",
+        "size": 512
       },
       "thumb": {
-        "path": "img/564715a02480b5e91ac2b9044b1b56218c12e5559fbf3816fa38c80ba41f7069.webp",
-        "sha256": "564715a02480b5e91ac2b9044b1b56218c12e5559fbf3816fa38c80ba41f7069",
+        "path": "img/8b55384c06034c85f03430ca6f32d8a75636f6ee340ebe6b916fdb9790cfeed8.webp",
+        "sha256": "8b55384c06034c85f03430ca6f32d8a75636f6ee340ebe6b916fdb9790cfeed8",
         "size": 128
       }
     },
@@ -2239,7 +1243,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Torite",
-      "fingerprint": "bdf24bc8b985580dbea94b981d07e5726dffbae55916a71f731c80095b1637f6",
+      "fingerprint": "2d4defe3d672f21995078f728197939f4e5f4b1bf742833b26958e7e05816d08",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2288,7 +1292,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Laranite",
-      "fingerprint": "8be26c841af957a7483c7d91f3251e13541cc5112169313f34d324c7c0309070",
+      "fingerprint": "4a422a2ac1e877a52c6860e34dd13190e9e91160270b9a2ce2a39fcb01492a46",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2335,7 +1339,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Silicon",
-      "fingerprint": "abd4cb260f40663a5f0be7407d163f9e6a4abeab1387a12a8310fc3debc402a3",
+      "fingerprint": "988044e96d318e6cef61e6445979f4705ce3972512a2ce01bcccbd01d645dae4",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2377,50 +1381,53 @@
       }
     },
     {
-      "uuid": "7df4bf83-34e8-451b-bfb6-e17149daf57e",
-      "name": "Carbon-Silk",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Default.tif",
-      "fingerprint": "f272bd34a003731da8b23e7026e908ef969dc27b295994f112a62f187e8c9b8f",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6.webp",
-        "sha256": "88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d.webp",
-        "sha256": "a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d",
-        "size": 128
-      }
-    },
-    {
       "uuid": "7e86e2f4-6c31-41f8-9438-0fd8ad037426",
       "name": "Dolivine",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Dolivine.tif",
-      "fingerprint": "d0dff622dad20005fc3b173ee136935fd1ca9a1f7a6d6e1fe55471ba047064ac",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Dolivine",
+      "fingerprint": "25dd71cd4dae699882d7fcf91c184bfff5f8972a028ae6dddb63509314bce11d",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/dolivine/dolivine_fps.mtl",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds.1",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds.2",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds.3",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds.4",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds.5",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds.6",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_blend.dds.7",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/dolivine/dolivine_fps_ddna.dds.a",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps.cgf",
+        "data/objects/gameplay/mining/jaclium/jaclium_fps.cgfm"
+      ],
       "detail": {
-        "path": "img/9871928b357d955735b33f2e01b8f48583918ae46ef588be8ed973680ae03d0c.webp",
-        "sha256": "9871928b357d955735b33f2e01b8f48583918ae46ef588be8ed973680ae03d0c",
-        "size": 256
+        "path": "img/8c69f0e07bbf32bc915bf633454630466a6391840915f7657efc0b5e0369e842.webp",
+        "sha256": "8c69f0e07bbf32bc915bf633454630466a6391840915f7657efc0b5e0369e842",
+        "size": 512
       },
       "thumb": {
-        "path": "img/72543eebde39a46ffe56873d516c8052620c2f7b8ca587f40b7b84870b1e9e70.webp",
-        "sha256": "72543eebde39a46ffe56873d516c8052620c2f7b8ca587f40b7b84870b1e9e70",
+        "path": "img/2f7e0633694ed151c31323d7eac0862ecfefcb89c2e5a957c5f949147edd6653.webp",
+        "sha256": "2f7e0633694ed151c31323d7eac0862ecfefcb89c2e5a957c5f949147edd6653",
         "size": 128
       }
     },
@@ -2432,7 +1439,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Laranite",
-      "fingerprint": "8be26c841af957a7483c7d91f3251e13541cc5112169313f34d324c7c0309070",
+      "fingerprint": "4a422a2ac1e877a52c6860e34dd13190e9e91160270b9a2ce2a39fcb01492a46",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2472,50 +1479,53 @@
       }
     },
     {
-      "uuid": "801ba093-ccce-4514-9fff-212fdcce9397",
-      "name": "Mala",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Vice_256.tif",
-      "fingerprint": "d3eaacf14baaa2d98c8844b53511d2343042a238c2030f49957696641f2ffb9b",
+      "uuid": "80dd9dd7-1a4e-41b9-9b3b-4f385b87396c",
+      "name": "Carinite (Pure)",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_CarinitePure",
+      "fingerprint": "59d189aaf766492ff44b2718f31624a9f7ad1763bc2b9c9e3c851ab12fa3acdf",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/carinite/carinite_fps.cgf",
+        "data/objects/gameplay/mining/carinite/carinite_fps.cgfm",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.1",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.2",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.3",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.4",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.5",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.6",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.7",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_pure.mtl"
+      ],
       "detail": {
-        "path": "img/4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd.webp",
-        "sha256": "4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd",
-        "size": 256
+        "path": "img/c173e04fff0184ad2d8289d37aac3ce3533a68420452399593035b8eb3ad2c56.webp",
+        "sha256": "c173e04fff0184ad2d8289d37aac3ce3533a68420452399593035b8eb3ad2c56",
+        "size": 512
       },
       "thumb": {
-        "path": "img/be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d.webp",
-        "sha256": "be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "83101c4a-baea-429f-b5db-2a439dabe963",
-      "name": "MedGel",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
+        "path": "img/a511821cd31a1b883290ad822541233550b2a9e65e4c91b2fe930b78dd3f714d.webp",
+        "sha256": "a511821cd31a1b883290ad822541233550b2a9e65e4c91b2fe930b78dd3f714d",
         "size": 128
       }
     },
@@ -2527,7 +1537,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Quartz",
-      "fingerprint": "38923a4821a48af541df8185b9674701334d9dcf2293b33c82eadb52d173a03b",
+      "fingerprint": "a76a618c3c5534b3ff00879ce68b091141bfb7a0ca5ebff3fbdea9e19e684ca1",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2574,7 +1584,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Riccite",
-      "fingerprint": "45561f060ab325df687a3dc08fa2f69df5d0e6e36bad7c9a13878347a29deee6",
+      "fingerprint": "3b75103f24b08608796cd4e023fe1a574f37e6a68afd81fb5919bc78f1a6860b",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2616,30 +1626,6 @@
       }
     },
     {
-      "uuid": "8950d9c5-8a54-4e2c-87a2-c56c1b9edd3c",
-      "name": "SLAM",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Slam.tif",
-      "fingerprint": "a7f8f09f4915224d4744a16381cfb8d7543dcb16f9511a1a6f4fa1b121d310ca",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/91d2d0dcb0bd9ce93882b5e89551f1b390b089e2a39417226b1aa6743000e682.webp",
-        "sha256": "91d2d0dcb0bd9ce93882b5e89551f1b390b089e2a39417226b1aa6743000e682",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b1ae2b81f68f8d94208c7e093c9c961ba2534c3a4857ed4c11807318c978d2c4.webp",
-        "sha256": "b1ae2b81f68f8d94208c7e093c9c961ba2534c3a4857ed4c11807318c978d2c4",
-        "size": 128
-      }
-    },
-    {
       "uuid": "8cd317a3-df9b-4315-8ac3-0f1fca42dfd4",
       "name": "Stileron",
       "category": "ores",
@@ -2647,7 +1633,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Stileron",
-      "fingerprint": "bbade9f41c3a41d36c13a0915d3cb76196ae623d55d67e23d391636eadfea5d0",
+      "fingerprint": "8c7f2a5599aea8d64ec43b93fcdbaa3a120e3b3faee472744f622b7a1e69a15f",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2689,150 +1675,6 @@
       }
     },
     {
-      "uuid": "8dda1cf4-dc6c-4b31-93f2-8ca28ef6ec55",
-      "name": "Potassium",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/metal_256_diff.tif",
-      "fingerprint": "def064912f4738be00b3d22fd905fccffddae79fb8bc2a4181125af6134b6866",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f.webp",
-        "sha256": "b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be.webp",
-        "sha256": "4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "8ee121cc-aabb-4394-87dd-02552d228d0b",
-      "name": "Nitrogen",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "910562b9-93d9-4e46-af2d-ba0858f231d0",
-      "name": "Zip",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Vice_256.tif",
-      "fingerprint": "d3eaacf14baaa2d98c8844b53511d2343042a238c2030f49957696641f2ffb9b",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd.webp",
-        "sha256": "4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d.webp",
-        "sha256": "be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "9177e3bb-6714-49f5-8beb-46a981226ff6",
-      "name": "Compboard",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Compboard.tif",
-      "fingerprint": "9bd99d404ce8568fa6c0bbdb40a40c8b03d3028d0f6e31fc7e40c3a2f6fd545a",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/6628b0960907c61de51ad2049d1f2674906925443b7661fb022faa7b08dfeb22.webp",
-        "sha256": "6628b0960907c61de51ad2049d1f2674906925443b7661fb022faa7b08dfeb22",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/e3ece460c490eade35592177db566d006dfa55b6ee02652f8ec2dd13315611d3.webp",
-        "sha256": "e3ece460c490eade35592177db566d006dfa55b6ee02652f8ec2dd13315611d3",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "91e0d004-ecd2-48b5-af06-5dbeed33460d",
-      "name": "Xa'Pyen",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/metal_256_diff.tif",
-      "fingerprint": "def064912f4738be00b3d22fd905fccffddae79fb8bc2a4181125af6134b6866",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f.webp",
-        "sha256": "b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be.webp",
-        "sha256": "4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "935255d1-2eda-414b-bdd7-207e57c26e36",
-      "name": "Diamond",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Diamond.tif",
-      "fingerprint": "0f703a2064f63169331e4791b1fab35589e9ccf7a53f1798f2c20868d6140ad5",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2c1258f4b6fd2c0c154c675c4610d36a5fd906cc566df4f36a744701d0ae1b04.webp",
-        "sha256": "2c1258f4b6fd2c0c154c675c4610d36a5fd906cc566df4f36a744701d0ae1b04",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/8b9aef367b4fff06f358defca99fe3b37fd7d1ae9bcba7a8f87b538966a8366c.webp",
-        "sha256": "8b9aef367b4fff06f358defca99fe3b37fd7d1ae9bcba7a8f87b538966a8366c",
-        "size": 128
-      }
-    },
-    {
       "uuid": "93c8b7df-d6ac-4b4f-a115-b0e3afc238b8",
       "name": "Beryl",
       "category": "ores",
@@ -2840,7 +1682,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Beryl",
-      "fingerprint": "76f51dff4ea43117804bf2072743bc81fb66c073cdb5736b5221ad302f51ad26",
+      "fingerprint": "fe557268ee38a1a5b85e6709ef8f8866d87c5741052af121638662351b9506d5",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -2880,122 +1722,98 @@
       }
     },
     {
-      "uuid": "93d40906-a95a-4df5-9ac0-0a47c0d782b1",
-      "name": "Dopple",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Vice_256.tif",
-      "fingerprint": "d3eaacf14baaa2d98c8844b53511d2343042a238c2030f49957696641f2ffb9b",
+      "uuid": "93feeedc-6d17-4b86-b8ae-8e0f4ba56cbf",
+      "name": "Sadaryx",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Sadaryx",
+      "fingerprint": "5656e3a2845ef7f52646e32088d78ebdf4cbd9b4419df76fbb3dda890ab71da6",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/glacosite/glacosite_fps.cgf",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps.cgfm",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.1",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.2",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.3",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.4",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.5",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.6",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.a",
+        "data/objects/gameplay/mining/sadaryx/sadaryx_fps.mtl"
+      ],
       "detail": {
-        "path": "img/4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd.webp",
-        "sha256": "4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd",
-        "size": 256
+        "path": "img/fe99d64905c39eceab0a0451ead892ace5376fb090fce92357671202cad4d8e7.webp",
+        "sha256": "fe99d64905c39eceab0a0451ead892ace5376fb090fce92357671202cad4d8e7",
+        "size": 512
       },
       "thumb": {
-        "path": "img/be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d.webp",
-        "sha256": "be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d",
+        "path": "img/9613b3dd040e8bb38236dc282aeae3be93893f2b51322961df0cc67216c7252e.webp",
+        "sha256": "9613b3dd040e8bb38236dc282aeae3be93893f2b51322961df0cc67216c7252e",
         "size": 128
       }
     },
     {
-      "uuid": "9491a4b4-7887-49fc-af04-e7f132078d0f",
-      "name": "Diamond (Raw)",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/mineral_256_diff.tif",
-      "fingerprint": "c471ad7504d45d69be24449f74855a66cf8c1dfcf1102ca5044764b1c26dca8d",
+      "uuid": "960eda23-d77c-425e-8cbd-89d94ca6e2aa",
+      "name": "Glacosite",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Glacosite",
+      "fingerprint": "31cdaaf7f385187bb7f8e4808d608163d3dcb558dd37184a10a76d2123aa6f90",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/glacosite/glacosite_fps.cgf",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps.cgfm",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps.mtl",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.1",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.2",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.3",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.4",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.5",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_blend.dds.6",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/3ffaee9dbeaf31a423e3260f0391689ae314d02140d244a09ead432479c88a8d.webp",
-        "sha256": "3ffaee9dbeaf31a423e3260f0391689ae314d02140d244a09ead432479c88a8d",
-        "size": 256
+        "path": "img/bf0589057654bb2860c02d3eb3c0a12b59218e82362cf956a965c44e66cd0f88.webp",
+        "sha256": "bf0589057654bb2860c02d3eb3c0a12b59218e82362cf956a965c44e66cd0f88",
+        "size": 512
       },
       "thumb": {
-        "path": "img/1c7b33f7e340f366bbf2fe190963c34cf922605e29f2c7856f0148e45b2a283c.webp",
-        "sha256": "1c7b33f7e340f366bbf2fe190963c34cf922605e29f2c7856f0148e45b2a283c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "97f623df-e359-4d51-b819-91644b31ead2",
-      "name": "Steel",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/metal_256_diff.tif",
-      "fingerprint": "def064912f4738be00b3d22fd905fccffddae79fb8bc2a4181125af6134b6866",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f.webp",
-        "sha256": "b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be.webp",
-        "sha256": "4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "984c2ac5-70dc-43be-85a2-15b8db95dcd2",
-      "name": "Ship Ammunition",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "9890f3ac-8b41-4821-a1bd-2d64ab507c2b",
-      "name": "DCSR2",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Agricultural_256.tif",
-      "fingerprint": "3b02c2960d8dd01afd7fdd021a28eb8ae5ff9317d6036e25e1dabdce3d2de582",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133.webp",
-        "sha256": "ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c.webp",
-        "sha256": "bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c",
+        "path": "img/e839c5c979626f46f951f2aed42377129745677a161a037b1266d01ce9ad2081.webp",
+        "sha256": "e839c5c979626f46f951f2aed42377129745677a161a037b1266d01ce9ad2081",
         "size": 128
       }
     },
@@ -3007,7 +1825,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Ouratite",
-      "fingerprint": "dac5f279f3d363dbbc137d02018c6e52279c226fc11662224a1544d883d217ea",
+      "fingerprint": "f59e888976b6abac7d6f172feb367c5cf71904174c4436c7ad9125578e51b369",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -3049,30 +1867,6 @@
       }
     },
     {
-      "uuid": "98aa6a70-80e7-41d7-9128-9692053d57a2",
-      "name": "Construction Materials",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "999e3149-fd10-49ac-914f-8911e61c6122",
       "name": "Bexalite",
       "category": "ores",
@@ -3080,7 +1874,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Bexalite",
-      "fingerprint": "49bbddcd33755405e72bf4d2a0643226d50db3f8ebe5d257f8fead94be0a6563",
+      "fingerprint": "d17e2d12fff77f99bc958081e3e33dde428d820b016186c96de04ca670597408",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -3124,312 +1918,51 @@
     {
       "uuid": "9b47bacf-8efa-42e2-8d84-dee64983a00a",
       "name": "Aphorite",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Aphorite.tif",
-      "fingerprint": "a9ac80969a51afa5d48041a65bcd56bb37c35285c5c7b8d54724fca49b07da22",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Aphorite",
+      "fingerprint": "6a141092f4f11bba54b80b125ad6b3eaacccc860fda5ac687d8d5642ba4f953d",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/aphorite/aphorite_fps.mtl",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds.1",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds.2",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds.3",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds.4",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds.5",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds.6",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_blend.dds.7",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/aphorite/aphorite_fps_ddna.dds.a",
+        "data/objects/gameplay/mining/carinite/carinite_fps.cgf",
+        "data/objects/gameplay/mining/carinite/carinite_fps.cgfm"
+      ],
       "detail": {
-        "path": "img/99b3dae2253bb9475a5e344be5eb7e3eadd21729ed71a094ddf6963e6b9c5dd2.webp",
-        "sha256": "99b3dae2253bb9475a5e344be5eb7e3eadd21729ed71a094ddf6963e6b9c5dd2",
-        "size": 256
+        "path": "img/bc3320e54ac42636f32cbb819c87aa88b9ddadf6e41e8c43ebeff18101989843.webp",
+        "sha256": "bc3320e54ac42636f32cbb819c87aa88b9ddadf6e41e8c43ebeff18101989843",
+        "size": 512
       },
       "thumb": {
-        "path": "img/16c60905dcfb6e39ad3202f62e4b1230f3dba0ae8d16eb208850333547a89354.webp",
-        "sha256": "16c60905dcfb6e39ad3202f62e4b1230f3dba0ae8d16eb208850333547a89354",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "9c09556c-a9c7-4af8-893d-7a3cd6152746",
-      "name": "Agricultural Supplies",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Agricultural_256.tif",
-      "fingerprint": "3b02c2960d8dd01afd7fdd021a28eb8ae5ff9317d6036e25e1dabdce3d2de582",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133.webp",
-        "sha256": "ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c.webp",
-        "sha256": "bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "9c9b1fde-10ee-4707-a391-5ea8f03e8178",
-      "name": "Bioplastic",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "9dc16af8-bfb9-4119-9e54-6db11b0a7ed2",
-      "name": "Carbon",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Default.tif",
-      "fingerprint": "f272bd34a003731da8b23e7026e908ef969dc27b295994f112a62f187e8c9b8f",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6.webp",
-        "sha256": "88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d.webp",
-        "sha256": "a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "9e65a7bd-adcf-4129-9ef5-26f4fe13f85b",
-      "name": "Methane",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a0046f6f-ce84-4ca2-b5d1-d6598a9aad39",
-      "name": "Degnous Root",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Default.tif",
-      "fingerprint": "f272bd34a003731da8b23e7026e908ef969dc27b295994f112a62f187e8c9b8f",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6.webp",
-        "sha256": "88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d.webp",
-        "sha256": "a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a0db59ab-1497-47e4-b0cd-d205c0a4d2f5",
-      "name": "Iodine",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Default.tif",
-      "fingerprint": "f272bd34a003731da8b23e7026e908ef969dc27b295994f112a62f187e8c9b8f",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6.webp",
-        "sha256": "88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d.webp",
-        "sha256": "a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a0e6c4cf-face-4f52-a020-dfa869607901",
-      "name": "Recycled Material Composite",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a11394c9-ad7c-404d-9209-3a5e57bb4aa4",
-      "name": "Ammonia",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a1aac2a9-048d-43da-ba8e-5b090901e845",
-      "name": "Redfin Energy Modulators",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a3bff629-d9fb-4999-a5f8-410137e76324",
-      "name": "Sarilus",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a69c19f9-f33e-4c87-bfd2-09663585d158",
-      "name": "WiDoW",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Widow.tif",
-      "fingerprint": "448aad826dffba4392ce2169fe2ece9598a4abea24eb4e5b90a61f862b0527b4",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/70c9a1e8b19f8bcceae26ec626d2e997d95d054a646037321f552ae29c44baef.webp",
-        "sha256": "70c9a1e8b19f8bcceae26ec626d2e997d95d054a646037321f552ae29c44baef",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/7944d879d61b7125e976eb778acde1b00a98b1c77ee21881b48926012a7ea85a.webp",
-        "sha256": "7944d879d61b7125e976eb778acde1b00a98b1c77ee21881b48926012a7ea85a",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a6e40cd4-c10e-403c-aaa0-79a8f112cf6c",
-      "name": "Ship Ammunition - Size 6",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
+        "path": "img/fc07f1fe32eeb586fab2a99ac83d6674beb0eb162d2c54757b96f09c799ea49a.webp",
+        "sha256": "fc07f1fe32eeb586fab2a99ac83d6674beb0eb162d2c54757b96f09c799ea49a",
         "size": 128
       }
     },
@@ -3441,7 +1974,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Copper",
-      "fingerprint": "07d446a9e9a2b1d280a10fb1ce0ec7af41a6c9ab9fe37f03450bbcc4babdbe4e",
+      "fingerprint": "2a75c7c2d2e291a25fd1ace89aae12023f7a01e1ab51977fbb12d5322830adf3",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -3483,150 +2016,6 @@
       }
     },
     {
-      "uuid": "a790133a-b77b-4699-9ae5-264b61fe9ffc",
-      "name": "Ship Ammunition - Size 7",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "a8d60f68-349e-4755-98fc-9a0a8dc349a5",
-      "name": "DynaFlex",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "aaf46f4c-f8d8-4808-a39b-2b47de9b78fa",
-      "name": "Jumping Limes",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "ac0c8daa-05d6-4000-a12d-5e0451da4aea",
-      "name": "Lycara",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "accacd33-3a1a-4ec7-8b4a-14b9f028047c",
-      "name": "Processed Food",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "ad752f96-3a1c-4ce7-9bde-fa847b7b2e48",
-      "name": "Atlasium",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Atlasium.tif",
-      "fingerprint": "bc8d1192c2a6c9587a696d35b7047c8eda92fb00c8c81141b098bff03ee9005b",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/425ad3f9bd776db946f053d036e3e000179dc90b0acd858e7146a8b41f00823b.webp",
-        "sha256": "425ad3f9bd776db946f053d036e3e000179dc90b0acd858e7146a8b41f00823b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/787fd548a26e987926dcce27258599ed751671b467f9a981f39f1a7854f9a5c8.webp",
-        "sha256": "787fd548a26e987926dcce27258599ed751671b467f9a981f39f1a7854f9a5c8",
-        "size": 128
-      }
-    },
-    {
       "uuid": "addc9aa4-5d2d-4c0d-b01b-ad2b2e50a5d6",
       "name": "Tungsten (Ore)",
       "category": "ores",
@@ -3634,7 +2023,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tungsten",
-      "fingerprint": "c1cba919615b8960fe0891ffa7bce2ee53687eeb3577ad3df5242c0a8b2875e4",
+      "fingerprint": "e6a4be1bc411f93b54dff36d4f4ca5f1df235306c5c5a17dd61f80d8dc782dd6",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -3676,78 +2065,6 @@
       }
     },
     {
-      "uuid": "b2f14f8c-3780-4706-8bc3-7792fc0b00de",
-      "name": "Ship Decoy Countermeasures",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "b442105e-6eeb-46b7-b50b-15cb39918d09",
-      "name": "Pingala Seeds",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Agricultural_256.tif",
-      "fingerprint": "3b02c2960d8dd01afd7fdd021a28eb8ae5ff9317d6036e25e1dabdce3d2de582",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133.webp",
-        "sha256": "ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c.webp",
-        "sha256": "bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "b5d360d2-0ebe-472d-afa9-69c4dff908bb",
-      "name": "Ship Ammunition - Size 8",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "b6175879-fc61-4600-b4a9-1e15f2c2ddd5",
       "name": "Taranite (Raw)",
       "category": "ores",
@@ -3755,7 +2072,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Taranite",
-      "fingerprint": "13ab7c26bfef61cfc202a06ae049bfcdc032b808f6f3d6dabad9111197e44ce8",
+      "fingerprint": "8caf9055478220b62f6ffb71a786eb86b75babd2773a8ced0ced9aa5fbba6bcd",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -3797,78 +2114,6 @@
       }
     },
     {
-      "uuid": "b8029480-f171-4a88-a44d-4323e021f82a",
-      "name": "Inert Materials",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/mineral_256_diff.tif",
-      "fingerprint": "c471ad7504d45d69be24449f74855a66cf8c1dfcf1102ca5044764b1c26dca8d",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/3ffaee9dbeaf31a423e3260f0391689ae314d02140d244a09ead432479c88a8d.webp",
-        "sha256": "3ffaee9dbeaf31a423e3260f0391689ae314d02140d244a09ead432479c88a8d",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/1c7b33f7e340f366bbf2fe190963c34cf922605e29f2c7856f0148e45b2a283c.webp",
-        "sha256": "1c7b33f7e340f366bbf2fe190963c34cf922605e29f2c7856f0148e45b2a283c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "b999ef65-35be-45bf-908a-5eac6e06ba12",
-      "name": "Waste",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Waste.tif",
-      "fingerprint": "fbf096c2b9a483f8400a3c1e3f4f49bcc6ff0c43d8962ea379f85f3ffcc9a2b2",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/65f8535ec4d47df3995d72760e51e1cf8e1adbbef6f5088606b86d42c27e7f1f.webp",
-        "sha256": "65f8535ec4d47df3995d72760e51e1cf8e1adbbef6f5088606b86d42c27e7f1f",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/4d6356fb89321f20478f37d96708c72098f1ec97c203694c05cb6da297389bd4.webp",
-        "sha256": "4d6356fb89321f20478f37d96708c72098f1ec97c203694c05cb6da297389bd4",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "ba11589f-a278-44e9-9bd9-79552832fc94",
-      "name": "E'tam",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Etam.tif",
-      "fingerprint": "53d1c57fffc7904e5bad091faf47cc5084d226e07dd45f226882529a9fbe56d7",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2102ec8c67ef4b3cdfaf0d565ec58aeb2b20c3ea65dd748dea2b78ec81984bc6.webp",
-        "sha256": "2102ec8c67ef4b3cdfaf0d565ec58aeb2b20c3ea65dd748dea2b78ec81984bc6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/dd4a89856991c256bcb6dfb41631e184e7f5e0cac9bb2be40cde5651c91f694a.webp",
-        "sha256": "dd4a89856991c256bcb6dfb41631e184e7f5e0cac9bb2be40cde5651c91f694a",
-        "size": 128
-      }
-    },
-    {
       "uuid": "bde5a2c8-2ef4-46ac-9403-2fcb79e4016c",
       "name": "Quantainium",
       "category": "ores",
@@ -3876,7 +2121,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Quantainium",
-      "fingerprint": "9d497a7140df4aa1579cc72d9fd20c0593c16f9531943f65bb5d86c54a5e0055",
+      "fingerprint": "4ae0750ce413827e5e59c0315a402c43384d39e83ae7d0400e30277142aadcdf",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -3918,50 +2163,50 @@
       }
     },
     {
-      "uuid": "bdeef09b-a4da-4b51-a7fa-54147871525e",
-      "name": "Glow",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Vice_256.tif",
-      "fingerprint": "d3eaacf14baaa2d98c8844b53511d2343042a238c2030f49957696641f2ffb9b",
+      "uuid": "c339897c-d682-48ad-a16f-daf145bc0f4d",
+      "name": "Beradom",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Beradom",
+      "fingerprint": "b88beaa20bb6bae126377f39fd44e20db665762c3b15ca7500488acea87b412d",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/beradom/beradom_fps.cgf",
+        "data/objects/gameplay/mining/beradom/beradom_fps.cgfm",
+        "data/objects/gameplay/mining/beradom/beradom_fps.mtl",
+        "data/objects/gameplay/mining/beradom/beradom_fps_blend.dds",
+        "data/objects/gameplay/mining/beradom/beradom_fps_blend.dds.1",
+        "data/objects/gameplay/mining/beradom/beradom_fps_blend.dds.2",
+        "data/objects/gameplay/mining/beradom/beradom_fps_blend.dds.3",
+        "data/objects/gameplay/mining/beradom/beradom_fps_blend.dds.4",
+        "data/objects/gameplay/mining/beradom/beradom_fps_blend.dds.5",
+        "data/objects/gameplay/mining/beradom/beradom_fps_blend.dds.6",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd.webp",
-        "sha256": "4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd",
-        "size": 256
+        "path": "img/208ffd6ebbecc3fd843c132ea88faa703a50b5d124d5a2603eb4f9730d84498b.webp",
+        "sha256": "208ffd6ebbecc3fd843c132ea88faa703a50b5d124d5a2603eb4f9730d84498b",
+        "size": 512
       },
       "thumb": {
-        "path": "img/be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d.webp",
-        "sha256": "be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "c184c595-78c9-4e19-8e27-5ae16e166f20",
-      "name": "Neograph",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
+        "path": "img/a59d7d95a424b4959cc4029a0ca08cea81856d09baaec3a5a6ee7233fc12d91e.webp",
+        "sha256": "a59d7d95a424b4959cc4029a0ca08cea81856d09baaec3a5a6ee7233fc12d91e",
         "size": 128
       }
     },
@@ -3973,7 +2218,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Riccite",
-      "fingerprint": "45561f060ab325df687a3dc08fa2f69df5d0e6e36bad7c9a13878347a29deee6",
+      "fingerprint": "3b75103f24b08608796cd4e023fe1a574f37e6a68afd81fb5919bc78f1a6860b",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4015,78 +2260,6 @@
       }
     },
     {
-      "uuid": "c473310f-6284-4ab8-a6f7-1604ac5d634a",
-      "name": "Ship Noise Countermeasures",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "c6b26962-9a6c-4ee8-b8cd-494828e0876f",
-      "name": "Cobalt",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/metal_256_diff.tif",
-      "fingerprint": "def064912f4738be00b3d22fd905fccffddae79fb8bc2a4181125af6134b6866",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f.webp",
-        "sha256": "b81f8c67764c02c750c8b4ecd69908e961736810bb164edffaf3d1e887df7d8f",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be.webp",
-        "sha256": "4cf32f39d712ad59e535024597353037b02ee98b537953bfbc437619cc0616be",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "c93a256a-66eb-41ef-a4eb-f14972976694",
-      "name": "Osoian Hides",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "ca3ae4c1-3483-4985-ba61-50412994dc83",
       "name": "Raw Ouratite",
       "category": "ores",
@@ -4094,7 +2267,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Ouratite",
-      "fingerprint": "dac5f279f3d363dbbc137d02018c6e52279c226fc11662224a1544d883d217ea",
+      "fingerprint": "f59e888976b6abac7d6f172feb367c5cf71904174c4436c7ad9125578e51b369",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4136,54 +2309,6 @@
       }
     },
     {
-      "uuid": "ca524406-0e3e-4d5e-baad-8a6c7b42054b",
-      "name": "Elespo",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "ca8dcc9f-35d9-4652-b270-7db91ccd25a8",
-      "name": "Maze",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Maze.tif",
-      "fingerprint": "4ce1ea044d5da08ced0a39257254090c6af8b28a42c0364b299cdc72f36f4ec2",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/a8f6c853ca1e47036c19c0ebf1d44d698a531bc656848a9c24b195338e3c783c.webp",
-        "sha256": "a8f6c853ca1e47036c19c0ebf1d44d698a531bc656848a9c24b195338e3c783c",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/cefd94604ad12e9a1ac1a451f947e07d8b04e035e9e9d27b99af3828168a0160.webp",
-        "sha256": "cefd94604ad12e9a1ac1a451f947e07d8b04e035e9e9d27b99af3828168a0160",
-        "size": 128
-      }
-    },
-    {
       "uuid": "cad319d9-e0e5-420d-bbfd-dd62a0362d05",
       "name": "Hephaestanite (R)",
       "category": "ores",
@@ -4191,7 +2316,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Hephaestanite",
-      "fingerprint": "9bb3d9083c2dc639e37a88ba2dd440736947c14a12161120e6f59b2430ddaef9",
+      "fingerprint": "74c9e2898d0e3e9aeb02d8664d4ca99898235a2a81dc642a95ab85b9e66673fb",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4240,7 +2365,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Silicon",
-      "fingerprint": "abd4cb260f40663a5f0be7407d163f9e6a4abeab1387a12a8310fc3debc402a3",
+      "fingerprint": "988044e96d318e6cef61e6445979f4705ce3972512a2ce01bcccbd01d645dae4",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4282,78 +2407,6 @@
       }
     },
     {
-      "uuid": "d24d3982-aba6-4e0e-803e-4839ceeef328",
-      "name": "Partillium",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/gas_256_diff.tif",
-      "fingerprint": "43a66fd159fc7cb4d780fe18aeda8ace3089f538063ea99f2738586ea282dbec",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca.webp",
-        "sha256": "01a3ee16f923cf377cdb5ba8b9cd3f89f59299d05e7c2e253ee5cb667d9afaca",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca.webp",
-        "sha256": "88a6b56d929333a2e8c78608c24d44b65fc688295b4e63eb8e7c03f8aa2c8dca",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "d32df14b-43f3-44dc-a39c-124217fac045",
-      "name": "AcryliPlex Composite",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "d3c3ec68-b4ac-4504-85b3-e860a70eb9a5",
-      "name": "Neon",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Neon.tif",
-      "fingerprint": "0b9f0b3e9516c75d6eb0631085fcee3a48ddfd8ebdd6befcc62b309b72e77efc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/9662a282317383cd30aef6d00a3b47a289f3b526e232b3672ead599dcf82d44f.webp",
-        "sha256": "9662a282317383cd30aef6d00a3b47a289f3b526e232b3672ead599dcf82d44f",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a6e6ce5c32442858f213b8262daacbdfdeeea11293baee7b972303d3471b199c.webp",
-        "sha256": "a6e6ce5c32442858f213b8262daacbdfdeeea11293baee7b972303d3471b199c",
-        "size": 128
-      }
-    },
-    {
       "uuid": "d4ba4af8-80f1-4a8a-b8cd-5ba7e37c005c",
       "name": "Copper (Ore)",
       "category": "ores",
@@ -4361,7 +2414,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Copper",
-      "fingerprint": "07d446a9e9a2b1d280a10fb1ce0ec7af41a6c9ab9fe37f03450bbcc4babdbe4e",
+      "fingerprint": "2a75c7c2d2e291a25fd1ace89aae12023f7a01e1ab51977fbb12d5322830adf3",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4403,30 +2456,6 @@
       }
     },
     {
-      "uuid": "d5506a24-5729-4354-81fb-0959173357c4",
-      "name": "Medical Supplies",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "d76ea7ef-5116-488c-93d3-71e02bada13d",
       "name": "Savrilium (Ore)",
       "category": "ores",
@@ -4434,7 +2463,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Savrilium",
-      "fingerprint": "b56e8dd626792b783074bffe869e271854a2e6e8bae8f49f959d491bff7a7aaf",
+      "fingerprint": "ee950ff1f85d5cdd8f266d0359dfc6ce0f247c2dfbbf7342602e2e15f9db12b7",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4476,50 +2505,88 @@
       }
     },
     {
-      "uuid": "d99498e8-1464-4ff7-8177-afd05d75c3d8",
-      "name": "Golden Medmon",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_GoldenMedmons.tif",
-      "fingerprint": "d9b64b16208f4fe2a50e2d51c1bdad85f6c4480b99dc235076214bc1f965560d",
+      "uuid": "d7d39082-ba27-470c-bc9a-d9e82ce838ae",
+      "name": "Carinite",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Carinite",
+      "fingerprint": "61e3e786802530c91365d133dbaf75622cf1cd57e8ff13e292feff9d37356de9",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/carinite/carinite_fps.cgf",
+        "data/objects/gameplay/mining/carinite/carinite_fps.cgfm",
+        "data/objects/gameplay/mining/carinite/carinite_fps.mtl",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.1",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.2",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.3",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.4",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.5",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.6",
+        "data/objects/gameplay/mining/carinite/carinite_fps_blend.dds.7",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/905d358c0bbde44953983f9216bb86498814f9c2286ba8ece08113f34a5bd469.webp",
-        "sha256": "905d358c0bbde44953983f9216bb86498814f9c2286ba8ece08113f34a5bd469",
-        "size": 256
+        "path": "img/4ecc7cf701461f26da575f72306315e6d269d7ec9cddd2a9b2db3aa92c9851ae.webp",
+        "sha256": "4ecc7cf701461f26da575f72306315e6d269d7ec9cddd2a9b2db3aa92c9851ae",
+        "size": 512
       },
       "thumb": {
-        "path": "img/ffc0487615aba9432a558db6fb6e1af1b0966968ddb7d5fadcb20610bc6a0da5.webp",
-        "sha256": "ffc0487615aba9432a558db6fb6e1af1b0966968ddb7d5fadcb20610bc6a0da5",
+        "path": "img/9ad810efa4eb1f2b057cdfb7d3750c6dd90db703205f3e279886884b29ec9130.webp",
+        "sha256": "9ad810efa4eb1f2b057cdfb7d3750c6dd90db703205f3e279886884b29ec9130",
         "size": 128
       }
     },
     {
-      "uuid": "dae3efcb-f82e-4c2a-b24b-81f2be8daa51",
-      "name": "Scrap",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Scrap.tif",
-      "fingerprint": "1677d3788f120c5b12d0d0d2c7ad9053b2e9691563cc666d5e4cf86419bab03d",
+      "uuid": "d9653427-af7f-4fea-bbd6-ae89393524b7",
+      "name": "Raw Ice",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "refined-thumbnail-entity",
+      "sourceRecord": "ThumbnailEntity_Resource_Rock_RawIce",
+      "fingerprint": "60928a915c99fc01e4f37e6f19870dee6842735ba462d3a90733b5b8c2f08960",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/materials/planets/layers/geology/minables/crystal_janalite.mtl",
+        "data/objects/ui/crafting/icons/textures/ore_raw_1_a_ddn.dds",
+        "data/objects/ui/crafting/icons/textures/ore_raw_1_a_ddn.dds.1",
+        "data/objects/ui/crafting/icons/textures/ore_raw_1_a_ddn.dds.2",
+        "data/objects/ui/crafting/icons/textures/ore_raw_1_a_ddn.dds.3",
+        "data/objects/ui/crafting/icons/textures/ore_raw_1_a_ddn.dds.4",
+        "data/objects/ui/crafting/icons/textures/ore_raw_1_a_ddn.dds.5",
+        "data/objects/ui/crafting/icons/textures/ore_raw_1_a_ddn.dds.6",
+        "data/objects/ui/crafting/icons/ui_ore_raw_1_a.cgf",
+        "data/objects/ui/crafting/icons/ui_ore_raw_1_a.cgfm",
+        "data/objects/ui/crafting/icons/ui_raw_ice_1_a.mtl"
+      ],
       "detail": {
-        "path": "img/ec316366b4236940cd0b654a2304e446943e08279d75e617e2627d2b56e9adc2.webp",
-        "sha256": "ec316366b4236940cd0b654a2304e446943e08279d75e617e2627d2b56e9adc2",
-        "size": 256
+        "path": "img/506e74187d58f8804a2e92d81a394e55ce9628056f2aa56fc6266591376afbda.webp",
+        "sha256": "506e74187d58f8804a2e92d81a394e55ce9628056f2aa56fc6266591376afbda",
+        "size": 512
       },
       "thumb": {
-        "path": "img/b2c320715aea546a249fbfa5c0acfd7c869ff56af3a3d1dbacb1dcf097a697b1.webp",
-        "sha256": "b2c320715aea546a249fbfa5c0acfd7c869ff56af3a3d1dbacb1dcf097a697b1",
+        "path": "img/2fb33b2c3e891e78654e273b77fc88755a7e480f0567881321a9402d236bfa9f.webp",
+        "sha256": "2fb33b2c3e891e78654e273b77fc88755a7e480f0567881321a9402d236bfa9f",
         "size": 128
       }
     },
@@ -4531,7 +2598,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Agricium",
-      "fingerprint": "067214f30179a743ffbaef14248cbd0c6deb85a62e4bf6dc30752010637cdd4f",
+      "fingerprint": "32ea65e6e35fa295753728833a23c829bb8112f6618da1759520c786c7821c59",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4573,102 +2640,6 @@
       }
     },
     {
-      "uuid": "de9f4d03-6b60-429d-9b26-9f2308bae973",
-      "name": "Hydrogen Fuel",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "def044a7-a56a-4f99-a497-ef6022113922",
-      "name": "Fotia Seedpod",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Agricultural_256.tif",
-      "fingerprint": "3b02c2960d8dd01afd7fdd021a28eb8ae5ff9317d6036e25e1dabdce3d2de582",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133.webp",
-        "sha256": "ac480bbee7a26ebfa0d65fed700105d952a08e29cf421a954ae0bdd622e19133",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c.webp",
-        "sha256": "bb2a804cd74238f4e1c4de11531e62e6a4466b34b54c0533077bca586d031f3c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "df2ef5ee-dbb1-404b-a1c9-fb9877ed1eba",
-      "name": "Mixed Mining",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "ui/sharedassets/commoditylogos/mineral_256_diff.tif",
-      "fingerprint": "c471ad7504d45d69be24449f74855a66cf8c1dfcf1102ca5044764b1c26dca8d",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/3ffaee9dbeaf31a423e3260f0391689ae314d02140d244a09ead432479c88a8d.webp",
-        "sha256": "3ffaee9dbeaf31a423e3260f0391689ae314d02140d244a09ead432479c88a8d",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/1c7b33f7e340f366bbf2fe190963c34cf922605e29f2c7856f0148e45b2a283c.webp",
-        "sha256": "1c7b33f7e340f366bbf2fe190963c34cf922605e29f2c7856f0148e45b2a283c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "e25b7a4c-e642-44bb-8941-552ad9b9a875",
-      "name": "Diamond Laminate",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
       "uuid": "e30bdd32-8fd5-44b8-9994-5fd253a16c37",
       "name": "Aluminum (Ore)",
       "category": "ores",
@@ -4676,7 +2647,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aluminum",
-      "fingerprint": "6f3a611aaafff554e6ef11796b5fd87986865b16257d2f206463c2c27ca91056",
+      "fingerprint": "44692fce62bbee0ccbd466b22114d86ebe6a7528a53352e28886ce9a6785afce",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4720,78 +2691,6 @@
       }
     },
     {
-      "uuid": "e821252d-9d3f-479d-aea3-6ac6cb835784",
-      "name": "Astatine",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Default.tif",
-      "fingerprint": "f272bd34a003731da8b23e7026e908ef969dc27b295994f112a62f187e8c9b8f",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6.webp",
-        "sha256": "88e9f2ffdb75e14371e8cd6823765710fa054379821cefc9c4ff2b2d880078b6",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d.webp",
-        "sha256": "a60d06b08c7bec1f5eee3cfe9e15037e0d0132e74ce59747b8c162d6af4dc18d",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "e938ab24-2af8-48b5-9af7-8e82fb26dcb3",
-      "name": "Distilled Spirits",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_DistilledSpirits.tif",
-      "fingerprint": "eb71bfd2b99e5f87740b7990ca3331a211921280e50c13b42d3755fb6b5f6ee4",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/a603dfd7b03d292791ec8aca08a0fc00e31c600467daa93c51688aaf7db49759.webp",
-        "sha256": "a603dfd7b03d292791ec8aca08a0fc00e31c600467daa93c51688aaf7db49759",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/bc2d92ade6a95e248a4778eb399f48ff5fc30a15f7731a377cac9c79374d3a9c.webp",
-        "sha256": "bc2d92ade6a95e248a4778eb399f48ff5fc30a15f7731a377cac9c79374d3a9c",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "ea78052a-11b2-484e-a7ee-d19ed906a037",
-      "name": "Human Food Bars",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
       "uuid": "eb503701-389a-48a1-af28-eb7374009d5d",
       "name": "Beryl (Raw)",
       "category": "ores",
@@ -4799,7 +2698,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Beryl",
-      "fingerprint": "76f51dff4ea43117804bf2072743bc81fb66c073cdb5736b5221ad302f51ad26",
+      "fingerprint": "fe557268ee38a1a5b85e6709ef8f8866d87c5741052af121638662351b9506d5",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4839,30 +2738,6 @@
       }
     },
     {
-      "uuid": "ee845b46-a156-47f7-a58a-22f9b77b9c2b",
-      "name": "Revenant Tree Pollen",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_AltruciatoxinUnprocessed.tif",
-      "fingerprint": "111aa51f2ecf8114672f94d7956d7320390e42c0289dc94cbdb8a26be2a0c258",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/b7e5acdf690d73bf8ed56dd3ca7e8b41a95f0bd63e68ba121997681c8e1f6dd1.webp",
-        "sha256": "b7e5acdf690d73bf8ed56dd3ca7e8b41a95f0bd63e68ba121997681c8e1f6dd1",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/148c2d878dc74117ec362a2c40f13aaa60d3a7cf93538497f094d2615c828bde.webp",
-        "sha256": "148c2d878dc74117ec362a2c40f13aaa60d3a7cf93538497f094d2615c828bde",
-        "size": 128
-      }
-    },
-    {
       "uuid": "f0c1f30b-001c-4a80-ac20-27df27183056",
       "name": "Aslarite (Raw)",
       "category": "ores",
@@ -4870,7 +2745,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aslarite",
-      "fingerprint": "663426d22e912cfbed221645deb060089854c0231dfa810894c12b87f3d5d0ad",
+      "fingerprint": "405f210669593a2f1cb67c2cedab67500fd19c4107e264f581896af9ee4da5da",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -4912,50 +2787,53 @@
       }
     },
     {
-      "uuid": "f1604838-e521-49e6-87d0-3ef4d02db4c0",
-      "name": "Freeze",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Vice_256.tif",
-      "fingerprint": "d3eaacf14baaa2d98c8844b53511d2343042a238c2030f49957696641f2ffb9b",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd.webp",
-        "sha256": "4323a073a4fc472180ac39062c7011e210030b3dfd2cf6c590d906d384253fbd",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d.webp",
-        "sha256": "be04f9465acab023b270bc3f938dabfd1ce930af138038f172af4b9af6703e8d",
-        "size": 128
-      }
-    },
-    {
       "uuid": "f3379bda-0520-4c75-920a-c29a50eb6b50",
       "name": "Janalite",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Hadanite.tif",
-      "fingerprint": "dc297f1804f2bdb6c2b2da1b6f31ac192e3f33a5de2087d8fa3ad08ed271ec9b",
+      "category": "ores",
+      "fidelity": "approximate",
+      "profile": "warehouse-ore",
+      "sourceKind": "resource-entity",
+      "sourceRecord": "Harvestable_Mineral_1H_Janalite",
+      "fingerprint": "9504f24c1645d965f3a1bf36a66cac1c8ac0382cd1d8cf157dad324f6a467f45",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
-      "exportFiles": [],
+      "exportFiles": [
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps.cgf",
+        "data/objects/gameplay/mining/feynmaline/feynmaline_fps.cgfm",
+        "data/objects/gameplay/mining/janalite/janalite_fps.mtl",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds.1",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds.2",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds.3",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds.4",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds.5",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds.6",
+        "data/objects/gameplay/mining/janalite/janalite_fps_blend.dds.7",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.1",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.1a",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.2",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.2a",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.3",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.3a",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.4",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.4a",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.5",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.5a",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.6",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.6a",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.7",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.7a",
+        "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.a"
+      ],
       "detail": {
-        "path": "img/a2c08ef1fa3d3b7a91e161a1312f111d4ea3edc1330d587ecc4e1b3ce3b77de3.webp",
-        "sha256": "a2c08ef1fa3d3b7a91e161a1312f111d4ea3edc1330d587ecc4e1b3ce3b77de3",
-        "size": 256
+        "path": "img/0941b784d2593f8aa7cbbcd5c082d0ca7fa62221c14c779f29cc1f3456b7d3c0.webp",
+        "sha256": "0941b784d2593f8aa7cbbcd5c082d0ca7fa62221c14c779f29cc1f3456b7d3c0",
+        "size": 512
       },
       "thumb": {
-        "path": "img/d3602fffa656b32ee591071db4b5c4581a5c71744accdd0a7689481c3d6f4247.webp",
-        "sha256": "d3602fffa656b32ee591071db4b5c4581a5c71744accdd0a7689481c3d6f4247",
+        "path": "img/8c67977d3222f62750e836de8c17b694aabc4cfc8be4911ffb2587c1dc2cb145.webp",
+        "sha256": "8c67977d3222f62750e836de8c17b694aabc4cfc8be4911ffb2587c1dc2cb145",
         "size": 128
       }
     },
@@ -4967,7 +2845,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Iron",
-      "fingerprint": "6ad815e26cd2c265df5da81f053531a87216367aa90004e5e0b13fa2d22c657b",
+      "fingerprint": "843e9189055eb5fbd2935e635c5cef17f2f71c09ad1dbd0d09e05ec152e0755e",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -5009,54 +2887,6 @@
       }
     },
     {
-      "uuid": "f4846780-182f-49d1-a711-f08c0172735e",
-      "name": "Quantum Fuel",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "f4c68747-fa77-4c42-aff5-c3d72b8c8388",
-      "name": "Stims",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Inv_Icon_Stims.tif",
-      "fingerprint": "5ca2949e8907d8e54e1efa36941a47c49a3f9b59d51b08d9ce6d5e907e9bfbab",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/6808a759c57fa19a9ff8f130da3974f4afce30f62d0a339315d0d1822f164312.webp",
-        "sha256": "6808a759c57fa19a9ff8f130da3974f4afce30f62d0a339315d0d1822f164312",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b08e64a7734b9861d2483705821a35a0421d4108274620e1f9bffe6a9a565513.webp",
-        "sha256": "b08e64a7734b9861d2483705821a35a0421d4108274620e1f9bffe6a9a565513",
-        "size": 128
-      }
-    },
-    {
       "uuid": "f9f3251a-8e48-408a-b957-f1e3d5d3e213",
       "name": "Pressurized Ice",
       "category": "ores",
@@ -5064,7 +2894,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_RawIce",
-      "fingerprint": "6bb4719c86c82586e82dd0fa77675a4303c73d1ce5c76c49ca4757d7505ed064",
+      "fingerprint": "62f795b9a32edfb937b287aa0b5136df856327ab6b05eb2282312e84eac56c5a",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -5092,30 +2922,6 @@
       }
     },
     {
-      "uuid": "fc107c3a-6776-4b7d-bac2-f9ab869391a9",
-      "name": "Oza",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Food_256.tif",
-      "fingerprint": "c238a30b3d229acae116ee87f61e7e0034059a25186c8c62fb8987ad622f0cbc",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b.webp",
-        "sha256": "2b9a13d19b00f3a7e28b1f34f8837c1f38296a5f77b204013db3a98f71082d5b",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7.webp",
-        "sha256": "6bb8b7b6c23f8b8d1ccafbb187066c52d57f207ba7a51cd2697310fa5a1563c7",
-        "size": 128
-      }
-    },
-    {
       "uuid": "fc1ec740-3047-48d8-81f0-396f4c9a90ef",
       "name": "Agricium (Ore)",
       "category": "ores",
@@ -5123,7 +2929,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Agricium",
-      "fingerprint": "067214f30179a743ffbaef14248cbd0c6deb85a62e4bf6dc30752010637cdd4f",
+      "fingerprint": "32ea65e6e35fa295753728833a23c829bb8112f6618da1759520c786c7821c59",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -5172,7 +2978,7 @@
       "profile": "warehouse-ore",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aslarite",
-      "fingerprint": "663426d22e912cfbed221645deb060089854c0231dfa810894c12b87f3d5d0ad",
+      "fingerprint": "405f210669593a2f1cb67c2cedab67500fd19c4107e264f581896af9ee4da5da",
       "renderedOnBuild": "4.10.3",
       "textureFallbacks": [],
       "exportFiles": [
@@ -5210,30 +3016,6 @@
       "thumb": {
         "path": "img/1cf1fe564d53e68d056a0bde70da19aef4ab78d3614702652a2ad93d21943125.webp",
         "sha256": "1cf1fe564d53e68d056a0bde70da19aef4ab78d3614702652a2ad93d21943125",
-        "size": 128
-      }
-    },
-    {
-      "uuid": "ff8c1dbd-5ced-4f0a-8c47-0cf3b751722f",
-      "name": "Year of the Rat Envelope",
-      "category": "resources-packaged",
-      "fidelity": "game-image",
-      "profile": "packaged-2d",
-      "sourceKind": "packaged-image",
-      "sourceRecord": null,
-      "sourceImage": "UI/SharedAssets/commodityLogos/Consumer_256.tif",
-      "fingerprint": "2fbf5048cb101d13e35932a049721f9a8b9f1009f87c93beb31a45b1fe2ebc9e",
-      "renderedOnBuild": "4.10.3",
-      "textureFallbacks": [],
-      "exportFiles": [],
-      "detail": {
-        "path": "img/f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710.webp",
-        "sha256": "f5e3eb7e5a567b0379b50a5423cd7ce2d57a21fb1942c9a46f84ebfe09b87710",
-        "size": 256
-      },
-      "thumb": {
-        "path": "img/b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1.webp",
-        "sha256": "b637817ef291a86c216acfc19bf3539ffc90d5644dbddff3eff18c0731caf6c1",
         "size": 128
       }
     }
