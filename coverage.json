@@ -1,25 +1,23 @@
 {
-  "totalItems": 66,
+  "totalItems": 64,
   "categories": {
     "ores": {
       "candidates": 62,
       "resolved": 62,
       "unresolved": 0,
       "unresolvedReasons": {},
-      "rendered": 62,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 62,
       "failed": 0,
       "notRendered": 0,
       "failures": []
     },
-    "unassigned": {
-      "candidates": 4,
-      "resolved": 0,
-      "unresolved": 4,
-      "unresolvedReasons": {
-        "no 3D model: no rttThumbnailEntityClass on the resource or its refinedVersion, and no Misc/Harvestable item in Game2.dcb holds it": 4
-      },
-      "rendered": 0,
+    "resource-cargo": {
+      "candidates": 2,
+      "resolved": 2,
+      "unresolved": 0,
+      "unresolvedReasons": {},
+      "rendered": 2,
       "reused": 0,
       "failed": 0,
       "notRendered": 0,
