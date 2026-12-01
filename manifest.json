@@ -6,12 +6,12 @@
       "uuid": "06cafea0-49fe-4dce-b0f0-dc583316c66d",
       "name": "Taranite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Taranite",
-      "fingerprint": "5cf786a871ce2f9cd886729bf0627faa8cf5cd88ba9a2c9b8370529b640c0217",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "49064090059cb89b79844b8b539fa29f64ab6e0d77881901e7d85b4d33786a14",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -41,13 +41,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/274bc6e05b7b1b13fd420b31f6670a6ae7009e2a5e919a8a2e00ab4e14524762.webp",
-        "sha256": "274bc6e05b7b1b13fd420b31f6670a6ae7009e2a5e919a8a2e00ab4e14524762",
+        "path": "img/f44d3675e54a298c036ee2d364c1a5fd7d7b5bc73e68447d5463ee370daa33b5.webp",
+        "sha256": "f44d3675e54a298c036ee2d364c1a5fd7d7b5bc73e68447d5463ee370daa33b5",
         "size": 512
       },
       "thumb": {
-        "path": "img/d08ac548c31b5adc300dd2f7d1d410d4002656906b183b738f7b7625790843e6.webp",
-        "sha256": "d08ac548c31b5adc300dd2f7d1d410d4002656906b183b738f7b7625790843e6",
+        "path": "img/26079c64b95b8d875fdaee9c7b5581642f932e744a06b560fb2e3f4333ef56f4.webp",
+        "sha256": "26079c64b95b8d875fdaee9c7b5581642f932e744a06b560fb2e3f4333ef56f4",
         "size": 128
       }
     },
@@ -55,12 +55,12 @@
       "uuid": "07570c9f-fdf6-4bca-a56b-c42809ec0e01",
       "name": "Titanium",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Titanium",
-      "fingerprint": "686ed1cb993cbf09e77dcbe9271fa3e1ae12d259a6d27297dbbbda0769159a74",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "11a195b5553166d751f8a716bd61e6cf4590a945a34bf34cfcc5a4c9813f77e8",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -90,13 +90,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/e3eaf5dd827032ccec756624c163b0ec0d9ca22f85b480286e51070a87dab5d3.webp",
-        "sha256": "e3eaf5dd827032ccec756624c163b0ec0d9ca22f85b480286e51070a87dab5d3",
+        "path": "img/cc6be2920f272a69d39ea62903a837e913f466a2a06b9c161fb249fb833eb6ea.webp",
+        "sha256": "cc6be2920f272a69d39ea62903a837e913f466a2a06b9c161fb249fb833eb6ea",
         "size": 512
       },
       "thumb": {
-        "path": "img/f1ca8fd7b51a82fae026f30b2a439e72a214289a28ec3d3eb5cdfc6dd34334bc.webp",
-        "sha256": "f1ca8fd7b51a82fae026f30b2a439e72a214289a28ec3d3eb5cdfc6dd34334bc",
+        "path": "img/efad9552b299752cfb6e7132dc5f18e8c94fe11cdb1deb91a57b18985fd82b28.webp",
+        "sha256": "efad9552b299752cfb6e7132dc5f18e8c94fe11cdb1deb91a57b18985fd82b28",
         "size": 128
       }
     },
@@ -104,12 +104,12 @@
       "uuid": "1b4c4042-5fdc-4b52-bec4-07085cb3520a",
       "name": "Tin",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tin",
-      "fingerprint": "e2c909ffdda24196351612d6d07d44b5f05fe7635c23339d5bcfd1b744ea75d4",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "6e47fd6fa131ef650b58fc8c816a9e52269f12bd3e7ea993b0b55214c594b8f9",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -139,13 +139,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/0ac80586e4a195e7a517857e9a65a6b61b3173bd627464568e29be1996609998.webp",
-        "sha256": "0ac80586e4a195e7a517857e9a65a6b61b3173bd627464568e29be1996609998",
+        "path": "img/4a663d6c777a18acc3bc65757fe1a8ae4f5aee4e541f77afb3d507a07237fa8b.webp",
+        "sha256": "4a663d6c777a18acc3bc65757fe1a8ae4f5aee4e541f77afb3d507a07237fa8b",
         "size": 512
       },
       "thumb": {
-        "path": "img/9d8087be198d5e128c52f1e8056ebdee1dfe7c4b92b2b3472c8f2903480ec997.webp",
-        "sha256": "9d8087be198d5e128c52f1e8056ebdee1dfe7c4b92b2b3472c8f2903480ec997",
+        "path": "img/fbf626b5a4fc880434e42f38ab9ed64c38a03d65222fb89d16c71c088bdd84cc.webp",
+        "sha256": "fbf626b5a4fc880434e42f38ab9ed64c38a03d65222fb89d16c71c088bdd84cc",
         "size": 128
       }
     },
@@ -153,12 +153,12 @@
       "uuid": "21825507-7923-4683-9bf3-9cfe316940e3",
       "name": "Gold",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Gold",
-      "fingerprint": "5ad92ef73e46b6072ba372ece49b746bb16e1e0365d787370fdade0f1a600db2",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "9a492ef56ec6b6559f2f9b01ee13283cc74d0fde0683f335e7b73d5756b469ce",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -188,13 +188,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/6d866131206da7ae2b50f9884aaebb85bac6d634e160571c797bf57e26bd045d.webp",
-        "sha256": "6d866131206da7ae2b50f9884aaebb85bac6d634e160571c797bf57e26bd045d",
+        "path": "img/24cdc5c132b49b14e1af58918f42ba25e6f14a00e89628154d360485bf905c27.webp",
+        "sha256": "24cdc5c132b49b14e1af58918f42ba25e6f14a00e89628154d360485bf905c27",
         "size": 512
       },
       "thumb": {
-        "path": "img/cce764f0e18917ba3bcc43e935791cc6c1fdeca5589aa9e1b07669cd46efe804.webp",
-        "sha256": "cce764f0e18917ba3bcc43e935791cc6c1fdeca5589aa9e1b07669cd46efe804",
+        "path": "img/88a95e77c6b105e9227eb8238e5d50e43ee0c64f042478d3750a20eeceb5ce03.webp",
+        "sha256": "88a95e77c6b105e9227eb8238e5d50e43ee0c64f042478d3750a20eeceb5ce03",
         "size": 128
       }
     },
@@ -202,12 +202,12 @@
       "uuid": "2c1e1693-4d19-446c-8224-ebad36feb618",
       "name": "Jaclium (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Ore_1H_JacliumOre",
-      "fingerprint": "96dedcaeea982d83b1441cb31e4756a264cb5484c4bcf582cb55204e379b6bc9",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "5d1c0a0cf9cc45cff4a9542b2378f4a844c251f17655854fa9a78a3a20dcc165",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/jaclium/jaclium_fps.cgf",
@@ -239,13 +239,13 @@
         "data/objects/gameplay/mining/jaclium/jaclium_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/58fa85850e0196701561b430dd66315efe3bf2f38a5b4f7c8222b9dda1b695e3.webp",
-        "sha256": "58fa85850e0196701561b430dd66315efe3bf2f38a5b4f7c8222b9dda1b695e3",
+        "path": "img/bb3eda8768ac06938898274cf3e2ea371d29f9dce62b319129ec9730634a674c.webp",
+        "sha256": "bb3eda8768ac06938898274cf3e2ea371d29f9dce62b319129ec9730634a674c",
         "size": 512
       },
       "thumb": {
-        "path": "img/db19aea1617f32dc81751afbae3e89b807e7afe2c5cc6103d3691146973a8c19.webp",
-        "sha256": "db19aea1617f32dc81751afbae3e89b807e7afe2c5cc6103d3691146973a8c19",
+        "path": "img/200510b91da2521954c5cf61cb2dd1ad52d4ae5464f1940d1eff19b85ef04bd5.webp",
+        "sha256": "200510b91da2521954c5cf61cb2dd1ad52d4ae5464f1940d1eff19b85ef04bd5",
         "size": 128
       }
     },
@@ -253,12 +253,12 @@
       "uuid": "32bafbd4-c52a-476d-b31c-97c4b3102471",
       "name": "Stileron (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Stileron",
-      "fingerprint": "42507e9b70765e531e6300eb2af5a37015e9a13c54eb90540004a3582455fc62",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "bc926fe34dc1f54845934c0a6f4335ff3f1f5b14ece33b7f40317e41c6a09367",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -288,13 +288,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/ef5c8c3b6daedf6b51250ed4eb02792bfd919a14ee6a0bae1c625a67ce54c2a4.webp",
-        "sha256": "ef5c8c3b6daedf6b51250ed4eb02792bfd919a14ee6a0bae1c625a67ce54c2a4",
+        "path": "img/5aebc8f407afdcb65745d724d472915c698754788c7757934c320e3f617d9d83.webp",
+        "sha256": "5aebc8f407afdcb65745d724d472915c698754788c7757934c320e3f617d9d83",
         "size": 512
       },
       "thumb": {
-        "path": "img/deca088b65b744017172287c3aafa6ba85a6dc1f383feeb706d8ad7602252070.webp",
-        "sha256": "deca088b65b744017172287c3aafa6ba85a6dc1f383feeb706d8ad7602252070",
+        "path": "img/50991c637720df0ef287e04b8dd089469aec1a0f57a6857aadd21faeff68279b.webp",
+        "sha256": "50991c637720df0ef287e04b8dd089469aec1a0f57a6857aadd21faeff68279b",
         "size": 128
       }
     },
@@ -302,12 +302,12 @@
       "uuid": "32c57a12-5de5-49b1-827a-9fd80278fbc4",
       "name": "Iron (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Iron",
-      "fingerprint": "0c5dd941437aa119621249af39e7e74fce47a7efb3cd99a72785a78471d971c6",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "5fe54a2384776975108e20a6e18b09dfef3a4f32367a31e294e1b2d31014c22b",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -337,13 +337,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/7c63ac0c693922b96f66cc5a55dcc7de7be6d4ef668600b1614bb16832e51d26.webp",
-        "sha256": "7c63ac0c693922b96f66cc5a55dcc7de7be6d4ef668600b1614bb16832e51d26",
+        "path": "img/daf1931bb3da4005bc2721d1c7eed3d12eee8a0d426b7f36de6715f0d99070b8.webp",
+        "sha256": "daf1931bb3da4005bc2721d1c7eed3d12eee8a0d426b7f36de6715f0d99070b8",
         "size": 512
       },
       "thumb": {
-        "path": "img/3db8b0eb7e05fe09b8be98ef95e6676af75c87162b8760f11fe6c281d1bbcc3c.webp",
-        "sha256": "3db8b0eb7e05fe09b8be98ef95e6676af75c87162b8760f11fe6c281d1bbcc3c",
+        "path": "img/da7526686396a5cf3d8029b8ec5a9b7c4db9f4acc9338d507c5b624287a85889.webp",
+        "sha256": "da7526686396a5cf3d8029b8ec5a9b7c4db9f4acc9338d507c5b624287a85889",
         "size": 128
       }
     },
@@ -351,12 +351,12 @@
       "uuid": "33bff393-42f1-4f70-85a1-71e695ed2a5a",
       "name": "Borase",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Borase",
-      "fingerprint": "244a7c98748161af43d3902295cce65b6a0519f5ec5f08546d53e5280b52628a",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "315766e0396ef8322c4bb9692d478b6a54940b967f0a04291be815a33e51cb47",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/minables/crystal_aphorite.mtl",
@@ -372,13 +372,13 @@
         "data/objects/ui/crafting/icons/ui_ore_raw_1_a.cgfm"
       ],
       "detail": {
-        "path": "img/2d0002ef3a1721befe73626a2575cb6b06a09dd2438d8be4c5eee5cfea2e49f3.webp",
-        "sha256": "2d0002ef3a1721befe73626a2575cb6b06a09dd2438d8be4c5eee5cfea2e49f3",
+        "path": "img/c6c2d5a0cbe9859eeab800b5592c0c80c65b94fefffa64cdcf0a6e08652e8925.webp",
+        "sha256": "c6c2d5a0cbe9859eeab800b5592c0c80c65b94fefffa64cdcf0a6e08652e8925",
         "size": 512
       },
       "thumb": {
-        "path": "img/dc7b2d662272e258d715c76611f73817c6b4a5e9f91e6b0cc3c9e7585eba449c.webp",
-        "sha256": "dc7b2d662272e258d715c76611f73817c6b4a5e9f91e6b0cc3c9e7585eba449c",
+        "path": "img/aa362452da970c8ba48accd0aa4350f580bb2a8bf819286bee2c08c3aa54ea95.webp",
+        "sha256": "aa362452da970c8ba48accd0aa4350f580bb2a8bf819286bee2c08c3aa54ea95",
         "size": 128
       }
     },
@@ -386,12 +386,12 @@
       "uuid": "35121003-f1af-481a-b16f-7f48d8af0efb",
       "name": "Quartz",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Quartz",
-      "fingerprint": "2a8135ec8cc4c7c195b19c1c0298881b7a387b4f3473aa6f3f75818e3b9f1bf7",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "3291e38724e5dab5ec392019f63957c177a6d3f1ccaba3a36abc053d0b538c19",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_rough_06.mtl",
@@ -419,13 +419,13 @@
         "data/textures/planets/layers/geology/rock_rough_06/rock_rough_06_diff.dds.6"
       ],
       "detail": {
-        "path": "img/8fd4d0e97112c8cec7b6fb866b61ff9ec90fa5fe4da4fa5e61673c5eacf9da69.webp",
-        "sha256": "8fd4d0e97112c8cec7b6fb866b61ff9ec90fa5fe4da4fa5e61673c5eacf9da69",
+        "path": "img/668adbec63bc6b1e2533335b33e28d935ace5aada698a14c3286e4a9ba9dbf63.webp",
+        "sha256": "668adbec63bc6b1e2533335b33e28d935ace5aada698a14c3286e4a9ba9dbf63",
         "size": 512
       },
       "thumb": {
-        "path": "img/3a167f988a9d2488099f563994351ee5014092f28e797494b6bcca285335d178.webp",
-        "sha256": "3a167f988a9d2488099f563994351ee5014092f28e797494b6bcca285335d178",
+        "path": "img/c9024d20df3fccf6f46c636e1109226b22b300007689399b46c0706586d31445.webp",
+        "sha256": "c9024d20df3fccf6f46c636e1109226b22b300007689399b46c0706586d31445",
         "size": 128
       }
     },
@@ -433,12 +433,12 @@
       "uuid": "3848c27d-49cc-4fdb-9a18-e93770bc8bc2",
       "name": "Bexalite (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Bexalite",
-      "fingerprint": "014055d3421596bf950131db9828e0acd0077281cbe29ec608f026e5cbec6f4c",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "3a0ec61d9d2370d824dc728ad2ea84a5cec358761669198cd4a1d5a5465bdcf4",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -468,13 +468,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/4643e166d6343dadaf2aabf52cea334c4a850e74233d963d319e40b57ed8be43.webp",
-        "sha256": "4643e166d6343dadaf2aabf52cea334c4a850e74233d963d319e40b57ed8be43",
+        "path": "img/76e77a5bb980d6460f8471addd96fed3fdd6e37154f30ecac5fd785d1a1859dd.webp",
+        "sha256": "76e77a5bb980d6460f8471addd96fed3fdd6e37154f30ecac5fd785d1a1859dd",
         "size": 512
       },
       "thumb": {
-        "path": "img/ebec2e4fd46395d6925a0c48ef15090397b77ccab3e8ff744c81875b4a2d94ba.webp",
-        "sha256": "ebec2e4fd46395d6925a0c48ef15090397b77ccab3e8ff744c81875b4a2d94ba",
+        "path": "img/cfc75920be966f60b096d00c29e4c1bf0357e78337740b602884bedc6d3147bb.webp",
+        "sha256": "cfc75920be966f60b096d00c29e4c1bf0357e78337740b602884bedc6d3147bb",
         "size": 128
       }
     },
@@ -483,11 +483,11 @@
       "name": "Lindinium",
       "category": "resource-cargo",
       "fidelity": "approximate",
-      "profile": "warehouse-gear",
+      "profile": "warehouse",
       "sourceKind": "cargo-container",
       "sourceRecord": "Carryable_TBO_FL_1SCU_Commodity_Metal_Lindinium",
-      "fingerprint": "4db843311ce9832b43d0a638592d817a725a9b31a5f9163d4260f69dbd30a847",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "89387fa0657aa366abf066ffb7ef9de8e32d39ef20548ec4c4cdb99353e7b53b",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/layers/metal/steel_rough_01.mtl",
@@ -568,13 +568,13 @@
         "data/textures/layers/noise/noise_speckled_01_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/9ee5ad1fb0469b22bcc1c17e0abc668b99929fbc8963caea7423c8f974e7e02a.webp",
-        "sha256": "9ee5ad1fb0469b22bcc1c17e0abc668b99929fbc8963caea7423c8f974e7e02a",
+        "path": "img/144dd0e189b3e48947ecc1076e2c3a1fc537d5d5212efed3e1f3f591e2e67e41.webp",
+        "sha256": "144dd0e189b3e48947ecc1076e2c3a1fc537d5d5212efed3e1f3f591e2e67e41",
         "size": 512
       },
       "thumb": {
-        "path": "img/0afd8ca8623e553441fced2228117e44a551e33e8b85a889f59c127a8e926aef.webp",
-        "sha256": "0afd8ca8623e553441fced2228117e44a551e33e8b85a889f59c127a8e926aef",
+        "path": "img/98c86a18a5dc9101a0be78f267865734a5b5f9aa6491283e3eb7f9009b5d1b53.webp",
+        "sha256": "98c86a18a5dc9101a0be78f267865734a5b5f9aa6491283e3eb7f9009b5d1b53",
         "size": 128
       }
     },
@@ -582,12 +582,12 @@
       "uuid": "3e5fdc37-cb59-4fd3-8168-e3c538ab9722",
       "name": "Hadanite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Hadanite",
-      "fingerprint": "110b93856058215826ed9add754e6e5e7e4c3b2c313c00a60137932bdfa863d4",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "dcf013fe755b517812fe87d55a31a422b2af158f897647d1aef6d9f6be271bf2",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/glacosite/glacosite_fps.cgf",
@@ -619,13 +619,13 @@
         "data/objects/gameplay/mining/hadanite/hadanite_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/0bbb364896e677d55a62506c00d51938cf2b72f5befc75c60e138778f2da2ecb.webp",
-        "sha256": "0bbb364896e677d55a62506c00d51938cf2b72f5befc75c60e138778f2da2ecb",
+        "path": "img/1117fd7a0ed0d220024ccb74c59832d2e0b53f9d8545db734015ab5b020bd002.webp",
+        "sha256": "1117fd7a0ed0d220024ccb74c59832d2e0b53f9d8545db734015ab5b020bd002",
         "size": 512
       },
       "thumb": {
-        "path": "img/defd1dc03d53c98d486c212e51d4a99608b84582092360c17f851ea6e60932b6.webp",
-        "sha256": "defd1dc03d53c98d486c212e51d4a99608b84582092360c17f851ea6e60932b6",
+        "path": "img/cf9c0b6e2b72c9ce6ef74b4bfc2193c97b05df7c4b67d90e4eeb6bda40ee28e4.webp",
+        "sha256": "cf9c0b6e2b72c9ce6ef74b4bfc2193c97b05df7c4b67d90e4eeb6bda40ee28e4",
         "size": 128
       }
     },
@@ -633,12 +633,12 @@
       "uuid": "4236c16b-c47f-4083-9e26-4313733f2326",
       "name": "Corundum",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Corundum",
-      "fingerprint": "7d4bb7f71d1f0fa0acd320f943eb3f164cc19f16eb2a06cfc824291339d9034c",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "4b0b35ee2fcd370eee954a8cc6ad849c21def1271cb2398d381118edba7e3acd",
+      "renderedOnBuild": null,
       "textureFallbacks": [
         {
           "path": "data/objects/ui/crafting/icons/textures/crystal_ore_1_blend.dds",
@@ -682,13 +682,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_diff.dds.6"
       ],
       "detail": {
-        "path": "img/6adfe571a7e087cd50922bacc1e10dbb47e92bde0ad473611a1651f5ecf55861.webp",
-        "sha256": "6adfe571a7e087cd50922bacc1e10dbb47e92bde0ad473611a1651f5ecf55861",
+        "path": "img/82b08bdebe512ffb83d1df9e96d6769c3aa25656ab5e4b30e18247afee3bc023.webp",
+        "sha256": "82b08bdebe512ffb83d1df9e96d6769c3aa25656ab5e4b30e18247afee3bc023",
         "size": 512
       },
       "thumb": {
-        "path": "img/e5af8433399a923d138815fb754d9cff402fd19055b09126d4c54d8501b9be42.webp",
-        "sha256": "e5af8433399a923d138815fb754d9cff402fd19055b09126d4c54d8501b9be42",
+        "path": "img/211259c170e4cdddb0c903940653231e459b28e3e548ac2c4f88f1cb1b0c09df.webp",
+        "sha256": "211259c170e4cdddb0c903940653231e459b28e3e548ac2c4f88f1cb1b0c09df",
         "size": 128
       }
     },
@@ -696,12 +696,12 @@
       "uuid": "48b9b7ba-cd5e-458b-bb91-9b43eb46c568",
       "name": "Torite (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Torite",
-      "fingerprint": "fa390542870fd86cf1d9e3e50a1438b8c2341627e5b435facb613391c7b2158b",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "e76c3368564d64a195dd5425c540c31693e9c895a8561d913a85ab852fde058c",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -731,13 +731,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/79e872bcd027aafaeaefb3a59930e0e7ea1681cf2975ecf30b6eeeb5f5242862.webp",
-        "sha256": "79e872bcd027aafaeaefb3a59930e0e7ea1681cf2975ecf30b6eeeb5f5242862",
+        "path": "img/42f021595311542b6c7880e5431fcff00886c07b338247ba313858ca2af35599.webp",
+        "sha256": "42f021595311542b6c7880e5431fcff00886c07b338247ba313858ca2af35599",
         "size": 512
       },
       "thumb": {
-        "path": "img/7cacce12986aa53fde9dca740fc1d66c75cb14ad41d6648adfcb41046b05e1b0.webp",
-        "sha256": "7cacce12986aa53fde9dca740fc1d66c75cb14ad41d6648adfcb41046b05e1b0",
+        "path": "img/13f910e6f57d35ce8c6b7a41b673266314c65d5c6679b189dae7faef41d8be11.webp",
+        "sha256": "13f910e6f57d35ce8c6b7a41b673266314c65d5c6679b189dae7faef41d8be11",
         "size": 128
       }
     },
@@ -745,12 +745,12 @@
       "uuid": "48c7080a-bbef-43d2-901a-698321ed4340",
       "name": "Aluminum",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aluminum",
-      "fingerprint": "025eb603c633e25554be80834448b7301b6509abdc80d9184b2528cb32cd542c",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "c63f1fd63bf00ec49513c09e8781ed256d1dfdd37ebca9084d9f8f35e3650d4e",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_porous_07.mtl",
@@ -782,13 +782,13 @@
         "data/textures/planets/layers/geology/rock_porous_07/rock_porous_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/45e62fb0bfe9080fc67e6bed46775de8905ea3c050b77de4a45f5341d14341b2.webp",
-        "sha256": "45e62fb0bfe9080fc67e6bed46775de8905ea3c050b77de4a45f5341d14341b2",
+        "path": "img/dd1c8c3c6df6622f709b8d35654afa033f90ae6dffa3249625e44ff8bafbea6e.webp",
+        "sha256": "dd1c8c3c6df6622f709b8d35654afa033f90ae6dffa3249625e44ff8bafbea6e",
         "size": 512
       },
       "thumb": {
-        "path": "img/79606a001c0ea959113efb6297e5105cae8d97ff102188e306a75c6905506cc7.webp",
-        "sha256": "79606a001c0ea959113efb6297e5105cae8d97ff102188e306a75c6905506cc7",
+        "path": "img/a45b5be5ec6f5fa612917b7dcbfe8b76de28f4f4e80c51f8b95c6e8d574454ea.webp",
+        "sha256": "a45b5be5ec6f5fa612917b7dcbfe8b76de28f4f4e80c51f8b95c6e8d574454ea",
         "size": 128
       }
     },
@@ -796,12 +796,12 @@
       "uuid": "4a47cad8-0271-4048-b19b-d9b52521fc20",
       "name": "Savrilium",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Savrilium",
-      "fingerprint": "f914982d3b843ca0549d2c3e88f952ce18af231882d7c1ea879aff6b070c159f",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "4e17364f0ce53d2a417816cf5e85a9adf3524f508a6e1192101541e2901dfc3c",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -831,13 +831,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/5d0e720b01b74e636fe0c27204fc3fd47394c36242ae90a4b8d1721d7869eb96.webp",
-        "sha256": "5d0e720b01b74e636fe0c27204fc3fd47394c36242ae90a4b8d1721d7869eb96",
+        "path": "img/1bd9fe5cf41ca13459fa90a7bf9dffe65ce513d3dfdf8a2e3ff53e61bf259869.webp",
+        "sha256": "1bd9fe5cf41ca13459fa90a7bf9dffe65ce513d3dfdf8a2e3ff53e61bf259869",
         "size": 512
       },
       "thumb": {
-        "path": "img/abcd593e0c7b4dec380d2d6bd5806fac8e3651e01e18ed517456b9cd48015f1a.webp",
-        "sha256": "abcd593e0c7b4dec380d2d6bd5806fac8e3651e01e18ed517456b9cd48015f1a",
+        "path": "img/53c3f8fa97aed558da79e5a05a4af9e2ba20f4c7eb7048e0db2279bb2b37c4b4.webp",
+        "sha256": "53c3f8fa97aed558da79e5a05a4af9e2ba20f4c7eb7048e0db2279bb2b37c4b4",
         "size": 128
       }
     },
@@ -845,12 +845,12 @@
       "uuid": "4ceb21c5-48f8-418a-8188-0b0196c33505",
       "name": "Corundum (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Corundum",
-      "fingerprint": "7d4bb7f71d1f0fa0acd320f943eb3f164cc19f16eb2a06cfc824291339d9034c",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "4b0b35ee2fcd370eee954a8cc6ad849c21def1271cb2398d381118edba7e3acd",
+      "renderedOnBuild": null,
       "textureFallbacks": [
         {
           "path": "data/objects/ui/crafting/icons/textures/crystal_ore_1_blend.dds",
@@ -894,13 +894,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_diff.dds.6"
       ],
       "detail": {
-        "path": "img/6adfe571a7e087cd50922bacc1e10dbb47e92bde0ad473611a1651f5ecf55861.webp",
-        "sha256": "6adfe571a7e087cd50922bacc1e10dbb47e92bde0ad473611a1651f5ecf55861",
+        "path": "img/82b08bdebe512ffb83d1df9e96d6769c3aa25656ab5e4b30e18247afee3bc023.webp",
+        "sha256": "82b08bdebe512ffb83d1df9e96d6769c3aa25656ab5e4b30e18247afee3bc023",
         "size": 512
       },
       "thumb": {
-        "path": "img/e5af8433399a923d138815fb754d9cff402fd19055b09126d4c54d8501b9be42.webp",
-        "sha256": "e5af8433399a923d138815fb754d9cff402fd19055b09126d4c54d8501b9be42",
+        "path": "img/211259c170e4cdddb0c903940653231e459b28e3e548ac2c4f88f1cb1b0c09df.webp",
+        "sha256": "211259c170e4cdddb0c903940653231e459b28e3e548ac2c4f88f1cb1b0c09df",
         "size": 128
       }
     },
@@ -908,12 +908,12 @@
       "uuid": "501d9b2e-136c-483b-a4d9-282fe6a5d37a",
       "name": "Quantainium (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Quantainium",
-      "fingerprint": "78e45f87dc7a1583968f3d547cd23c8b385b184446cdb857838fe378bb7f7309",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "eebbcaf0819840580d20b8ccbabef060844fb9f66bd96a11024f4d3b7590b974",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -943,13 +943,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/ae1468bd8aea34d4b385fa7b3c2205e21af69ee00f75aa51860d29c85abb5036.webp",
-        "sha256": "ae1468bd8aea34d4b385fa7b3c2205e21af69ee00f75aa51860d29c85abb5036",
+        "path": "img/6f1355a8c451774cd981d5f2254acdfb2d5c95b51fc4abe69611052c9f099abb.webp",
+        "sha256": "6f1355a8c451774cd981d5f2254acdfb2d5c95b51fc4abe69611052c9f099abb",
         "size": 512
       },
       "thumb": {
-        "path": "img/49c5e99d7214972f400f38a74e1a9866fe79e58011ed60cf0cf1c320fd8de2ad.webp",
-        "sha256": "49c5e99d7214972f400f38a74e1a9866fe79e58011ed60cf0cf1c320fd8de2ad",
+        "path": "img/b20cf712053360f6b1e5b85e79c11887f4754bc54e12086f6f56ac5d10cbb7bf.webp",
+        "sha256": "b20cf712053360f6b1e5b85e79c11887f4754bc54e12086f6f56ac5d10cbb7bf",
         "size": 128
       }
     },
@@ -957,12 +957,12 @@
       "uuid": "551cf88d-c09f-46e3-99b3-66c60bb65af1",
       "name": "Tin (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tin",
-      "fingerprint": "e2c909ffdda24196351612d6d07d44b5f05fe7635c23339d5bcfd1b744ea75d4",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "6e47fd6fa131ef650b58fc8c816a9e52269f12bd3e7ea993b0b55214c594b8f9",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -992,13 +992,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/0ac80586e4a195e7a517857e9a65a6b61b3173bd627464568e29be1996609998.webp",
-        "sha256": "0ac80586e4a195e7a517857e9a65a6b61b3173bd627464568e29be1996609998",
+        "path": "img/4a663d6c777a18acc3bc65757fe1a8ae4f5aee4e541f77afb3d507a07237fa8b.webp",
+        "sha256": "4a663d6c777a18acc3bc65757fe1a8ae4f5aee4e541f77afb3d507a07237fa8b",
         "size": 512
       },
       "thumb": {
-        "path": "img/9d8087be198d5e128c52f1e8056ebdee1dfe7c4b92b2b3472c8f2903480ec997.webp",
-        "sha256": "9d8087be198d5e128c52f1e8056ebdee1dfe7c4b92b2b3472c8f2903480ec997",
+        "path": "img/fbf626b5a4fc880434e42f38ab9ed64c38a03d65222fb89d16c71c088bdd84cc.webp",
+        "sha256": "fbf626b5a4fc880434e42f38ab9ed64c38a03d65222fb89d16c71c088bdd84cc",
         "size": 128
       }
     },
@@ -1006,12 +1006,12 @@
       "uuid": "57aba429-cf97-4fdd-8042-94b1d643f5bd",
       "name": "Gold (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Gold",
-      "fingerprint": "5ad92ef73e46b6072ba372ece49b746bb16e1e0365d787370fdade0f1a600db2",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "9a492ef56ec6b6559f2f9b01ee13283cc74d0fde0683f335e7b73d5756b469ce",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -1041,13 +1041,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/6d866131206da7ae2b50f9884aaebb85bac6d634e160571c797bf57e26bd045d.webp",
-        "sha256": "6d866131206da7ae2b50f9884aaebb85bac6d634e160571c797bf57e26bd045d",
+        "path": "img/24cdc5c132b49b14e1af58918f42ba25e6f14a00e89628154d360485bf905c27.webp",
+        "sha256": "24cdc5c132b49b14e1af58918f42ba25e6f14a00e89628154d360485bf905c27",
         "size": 512
       },
       "thumb": {
-        "path": "img/cce764f0e18917ba3bcc43e935791cc6c1fdeca5589aa9e1b07669cd46efe804.webp",
-        "sha256": "cce764f0e18917ba3bcc43e935791cc6c1fdeca5589aa9e1b07669cd46efe804",
+        "path": "img/88a95e77c6b105e9227eb8238e5d50e43ee0c64f042478d3750a20eeceb5ce03.webp",
+        "sha256": "88a95e77c6b105e9227eb8238e5d50e43ee0c64f042478d3750a20eeceb5ce03",
         "size": 128
       }
     },
@@ -1055,12 +1055,12 @@
       "uuid": "5fdfdea8-3d75-4287-85c7-f29a722ee351",
       "name": "Saldynium (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Ore_1H_SaldyniumOre",
-      "fingerprint": "cd12c70e342a42bf38cd0331b1196d976e20e582dec4a9b6927b62b02236aa55",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "f23cc7407dd7a9d2104a1c5b86f0cc94d8459d44192b957e42239d335ef3f62a",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/saldynium/saldynium_fps.cgf",
@@ -1092,13 +1092,13 @@
         "data/objects/gameplay/mining/saldynium/saldynium_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/f0902a8dd133e45b5165c24bfccbd3f7801675cbf3da4953874aa68ba6aa3a76.webp",
-        "sha256": "f0902a8dd133e45b5165c24bfccbd3f7801675cbf3da4953874aa68ba6aa3a76",
+        "path": "img/6051861d88d8c5dbecdb253d2596e29425c628aa3c94b4afb313ef34e771b6bb.webp",
+        "sha256": "6051861d88d8c5dbecdb253d2596e29425c628aa3c94b4afb313ef34e771b6bb",
         "size": 512
       },
       "thumb": {
-        "path": "img/af70de8b7ceb5c2e4ba7dcaf278d71548b1105c54f674dfb578db0d7d2c6e2c7.webp",
-        "sha256": "af70de8b7ceb5c2e4ba7dcaf278d71548b1105c54f674dfb578db0d7d2c6e2c7",
+        "path": "img/498ed46957e61518e4d82c06062c25dccdc2136e2fb3a5fd7842c3d265439381.webp",
+        "sha256": "498ed46957e61518e4d82c06062c25dccdc2136e2fb3a5fd7842c3d265439381",
         "size": 128
       }
     },
@@ -1106,12 +1106,12 @@
       "uuid": "60f116f4-c02a-45b2-9ded-333747795124",
       "name": "Tungsten",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tungsten",
-      "fingerprint": "62c592253e96ebd81f109ac85ff7957cbf69354d089e1413bec9401b9b18aa46",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "fcf4574505eb44d078632b2255faeb6a8f56c6310f2e8005c4f31c77769ac289",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -1141,13 +1141,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/20d76963e106d38d5421b5d14f6d28e748b902955e342b132e523ac9e374de45.webp",
-        "sha256": "20d76963e106d38d5421b5d14f6d28e748b902955e342b132e523ac9e374de45",
+        "path": "img/9fc1f5f56ac96754eb22bbbe76084444f04609f865143f7289e10790d33272e9.webp",
+        "sha256": "9fc1f5f56ac96754eb22bbbe76084444f04609f865143f7289e10790d33272e9",
         "size": 512
       },
       "thumb": {
-        "path": "img/160eb52e1d535701d45e62b353d3f287bf0c5d1685d6d31569e5a726844bd46a.webp",
-        "sha256": "160eb52e1d535701d45e62b353d3f287bf0c5d1685d6d31569e5a726844bd46a",
+        "path": "img/97152a435d14db4b0fba4d5013dc5ee90923697dbd9f85206a31c8de357f97a5.webp",
+        "sha256": "97152a435d14db4b0fba4d5013dc5ee90923697dbd9f85206a31c8de357f97a5",
         "size": 128
       }
     },
@@ -1155,12 +1155,12 @@
       "uuid": "61189578-ed7a-4491-9774-37ae2f82b8b0",
       "name": "Hephaestanite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Hephaestanite",
-      "fingerprint": "bc5d19212bd4c0e881093ba23f9366568623a3175cc371e97d919f771d5eefef",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "009bfb23fe6772e1404d97a0d11fbe1dc4871019618f92ff8ec128d107f35fb8",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -1190,13 +1190,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/d04f6c3cd575882f976296536c70a96851f65ba20d8f1ab3e941a083b4725735.webp",
-        "sha256": "d04f6c3cd575882f976296536c70a96851f65ba20d8f1ab3e941a083b4725735",
+        "path": "img/0194a800568be8c0ec827b997a79a818f5054e0513930987fbbe8370f1adac52.webp",
+        "sha256": "0194a800568be8c0ec827b997a79a818f5054e0513930987fbbe8370f1adac52",
         "size": 512
       },
       "thumb": {
-        "path": "img/129474b1d0e49a578a6ea145a2ac6f73803aa9d6ff9b5db61b4cbd0cf14ea2d7.webp",
-        "sha256": "129474b1d0e49a578a6ea145a2ac6f73803aa9d6ff9b5db61b4cbd0cf14ea2d7",
+        "path": "img/5a018b529a179a3b36e55c2b2b4dbb1c9bf9dfc16dda5e881f9e04e38f54e8d0.webp",
+        "sha256": "5a018b529a179a3b36e55c2b2b4dbb1c9bf9dfc16dda5e881f9e04e38f54e8d0",
         "size": 128
       }
     },
@@ -1204,12 +1204,12 @@
       "uuid": "64978449-1d87-4a16-ba55-4b5f94fee217",
       "name": "Titanium (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Titanium",
-      "fingerprint": "686ed1cb993cbf09e77dcbe9271fa3e1ae12d259a6d27297dbbbda0769159a74",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "11a195b5553166d751f8a716bd61e6cf4590a945a34bf34cfcc5a4c9813f77e8",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -1239,13 +1239,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/e3eaf5dd827032ccec756624c163b0ec0d9ca22f85b480286e51070a87dab5d3.webp",
-        "sha256": "e3eaf5dd827032ccec756624c163b0ec0d9ca22f85b480286e51070a87dab5d3",
+        "path": "img/cc6be2920f272a69d39ea62903a837e913f466a2a06b9c161fb249fb833eb6ea.webp",
+        "sha256": "cc6be2920f272a69d39ea62903a837e913f466a2a06b9c161fb249fb833eb6ea",
         "size": 512
       },
       "thumb": {
-        "path": "img/f1ca8fd7b51a82fae026f30b2a439e72a214289a28ec3d3eb5cdfc6dd34334bc.webp",
-        "sha256": "f1ca8fd7b51a82fae026f30b2a439e72a214289a28ec3d3eb5cdfc6dd34334bc",
+        "path": "img/efad9552b299752cfb6e7132dc5f18e8c94fe11cdb1deb91a57b18985fd82b28.webp",
+        "sha256": "efad9552b299752cfb6e7132dc5f18e8c94fe11cdb1deb91a57b18985fd82b28",
         "size": 128
       }
     },
@@ -1253,12 +1253,12 @@
       "uuid": "728a3d7e-9567-4e1c-87fd-2bd45b458aa6",
       "name": "Borase (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Borase",
-      "fingerprint": "244a7c98748161af43d3902295cce65b6a0519f5ec5f08546d53e5280b52628a",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "315766e0396ef8322c4bb9692d478b6a54940b967f0a04291be815a33e51cb47",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/minables/crystal_aphorite.mtl",
@@ -1274,13 +1274,13 @@
         "data/objects/ui/crafting/icons/ui_ore_raw_1_a.cgfm"
       ],
       "detail": {
-        "path": "img/2d0002ef3a1721befe73626a2575cb6b06a09dd2438d8be4c5eee5cfea2e49f3.webp",
-        "sha256": "2d0002ef3a1721befe73626a2575cb6b06a09dd2438d8be4c5eee5cfea2e49f3",
+        "path": "img/c6c2d5a0cbe9859eeab800b5592c0c80c65b94fefffa64cdcf0a6e08652e8925.webp",
+        "sha256": "c6c2d5a0cbe9859eeab800b5592c0c80c65b94fefffa64cdcf0a6e08652e8925",
         "size": 512
       },
       "thumb": {
-        "path": "img/dc7b2d662272e258d715c76611f73817c6b4a5e9f91e6b0cc3c9e7585eba449c.webp",
-        "sha256": "dc7b2d662272e258d715c76611f73817c6b4a5e9f91e6b0cc3c9e7585eba449c",
+        "path": "img/aa362452da970c8ba48accd0aa4350f580bb2a8bf819286bee2c08c3aa54ea95.webp",
+        "sha256": "aa362452da970c8ba48accd0aa4350f580bb2a8bf819286bee2c08c3aa54ea95",
         "size": 128
       }
     },
@@ -1288,12 +1288,12 @@
       "uuid": "7310c15d-359c-42b4-b61e-7da3d0da3384",
       "name": "Feynmaline",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Feynmaline",
-      "fingerprint": "b3d28e4343381b7ce0a1c5531e1424923b5fd4bee7fb3b7e6c921005bff6eff2",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "d7906d4cc4cd0e0b6cb7d5cc75ad1eaacf885d032787528ba9bb33b119bae2bc",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/feynmaline/feynmaline_fps.cgf",
@@ -1325,13 +1325,13 @@
         "data/objects/gameplay/mining/feynmaline/feynmaline_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/856085a3ba791fc0d294d0e9a1a13f43bfabd3ba8fbd8503a9c3a1f4e32a571f.webp",
-        "sha256": "856085a3ba791fc0d294d0e9a1a13f43bfabd3ba8fbd8503a9c3a1f4e32a571f",
+        "path": "img/58f81219af9b99fb1eb48e58429cb6d96a1224dc83e65ea7344558ab1ea85739.webp",
+        "sha256": "58f81219af9b99fb1eb48e58429cb6d96a1224dc83e65ea7344558ab1ea85739",
         "size": 512
       },
       "thumb": {
-        "path": "img/8b55384c06034c85f03430ca6f32d8a75636f6ee340ebe6b916fdb9790cfeed8.webp",
-        "sha256": "8b55384c06034c85f03430ca6f32d8a75636f6ee340ebe6b916fdb9790cfeed8",
+        "path": "img/3f30c05c9d9842539787670c4af674bacb52a55555fa39c141f8d54f3f81fc20.webp",
+        "sha256": "3f30c05c9d9842539787670c4af674bacb52a55555fa39c141f8d54f3f81fc20",
         "size": 128
       }
     },
@@ -1339,12 +1339,12 @@
       "uuid": "75b37a54-45c9-4f27-ac09-9830f092dd86",
       "name": "Torite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Torite",
-      "fingerprint": "fa390542870fd86cf1d9e3e50a1438b8c2341627e5b435facb613391c7b2158b",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "e76c3368564d64a195dd5425c540c31693e9c895a8561d913a85ab852fde058c",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -1374,13 +1374,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/79e872bcd027aafaeaefb3a59930e0e7ea1681cf2975ecf30b6eeeb5f5242862.webp",
-        "sha256": "79e872bcd027aafaeaefb3a59930e0e7ea1681cf2975ecf30b6eeeb5f5242862",
+        "path": "img/42f021595311542b6c7880e5431fcff00886c07b338247ba313858ca2af35599.webp",
+        "sha256": "42f021595311542b6c7880e5431fcff00886c07b338247ba313858ca2af35599",
         "size": 512
       },
       "thumb": {
-        "path": "img/7cacce12986aa53fde9dca740fc1d66c75cb14ad41d6648adfcb41046b05e1b0.webp",
-        "sha256": "7cacce12986aa53fde9dca740fc1d66c75cb14ad41d6648adfcb41046b05e1b0",
+        "path": "img/13f910e6f57d35ce8c6b7a41b673266314c65d5c6679b189dae7faef41d8be11.webp",
+        "sha256": "13f910e6f57d35ce8c6b7a41b673266314c65d5c6679b189dae7faef41d8be11",
         "size": 128
       }
     },
@@ -1388,12 +1388,12 @@
       "uuid": "7b7178c1-b0f0-4760-89de-9a3e3851e7a8",
       "name": "Laranite (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Laranite",
-      "fingerprint": "9bbf026d3dd48f20f24be66e4c327478b7fb1ea841932670d6108d9d7736b6eb",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "c5459b7c1008b943171a33e4c8d3dad55741977e56a48b42936cfe4d2bfa1f7f",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_rough_06.mtl",
@@ -1421,13 +1421,13 @@
         "data/textures/planets/layers/geology/rock_rough_06/rock_rough_06_diff.dds.6"
       ],
       "detail": {
-        "path": "img/d4b320f0a1375eb262708ff2f336f2104214684b3023acca2fa3b1a01e394678.webp",
-        "sha256": "d4b320f0a1375eb262708ff2f336f2104214684b3023acca2fa3b1a01e394678",
+        "path": "img/83f0119f6cd9f61a54a32cda8163ac251fbed0c884b0a3c38191c8bf9afa87e9.webp",
+        "sha256": "83f0119f6cd9f61a54a32cda8163ac251fbed0c884b0a3c38191c8bf9afa87e9",
         "size": 512
       },
       "thumb": {
-        "path": "img/9e1d0a252403ab3ac4082885a8512ab59ba9d80b680d0d0ede28ae12f2baf697.webp",
-        "sha256": "9e1d0a252403ab3ac4082885a8512ab59ba9d80b680d0d0ede28ae12f2baf697",
+        "path": "img/86c0b10cc2c3d8e50fd3acb6dfba5f685068526e671ee1def0086412c9e08751.webp",
+        "sha256": "86c0b10cc2c3d8e50fd3acb6dfba5f685068526e671ee1def0086412c9e08751",
         "size": 128
       }
     },
@@ -1435,12 +1435,12 @@
       "uuid": "7bbd3197-a6e1-49b3-a495-0b7ef4f8ce40",
       "name": "Silicon",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Silicon",
-      "fingerprint": "14589bb631a8120afae45fde554ea699c44bc6cfc82a40bff8f9719639ab46be",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "60d97db000c99132bad415fee18217a472a37e022c1846e71669b06f43bc7bdb",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -1470,13 +1470,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/abed99d510d0fbf5973ef17ed21d85bb0d22ec40af0feb3a03804f1d32443313.webp",
-        "sha256": "abed99d510d0fbf5973ef17ed21d85bb0d22ec40af0feb3a03804f1d32443313",
+        "path": "img/ecdb3be1a6c56ea551c3de46b205ce3a564440fb301eb271f8ab8999bfa3188b.webp",
+        "sha256": "ecdb3be1a6c56ea551c3de46b205ce3a564440fb301eb271f8ab8999bfa3188b",
         "size": 512
       },
       "thumb": {
-        "path": "img/a740da9a6e7fc43c7a062d1ffd5aab9cde61d3d4f6a04dc045e21c6139b138b5.webp",
-        "sha256": "a740da9a6e7fc43c7a062d1ffd5aab9cde61d3d4f6a04dc045e21c6139b138b5",
+        "path": "img/dc541a6e2d5926c4ece4e609b2250325e7b1327b0cf3a86ca9922525b118c425.webp",
+        "sha256": "dc541a6e2d5926c4ece4e609b2250325e7b1327b0cf3a86ca9922525b118c425",
         "size": 128
       }
     },
@@ -1484,12 +1484,12 @@
       "uuid": "7e86e2f4-6c31-41f8-9438-0fd8ad037426",
       "name": "Dolivine",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Dolivine",
-      "fingerprint": "af2869a670f9f7b813f03c3131ba628473cd78a57f105a66d33ead6bae11892f",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "b05629b6c8ac30736438cccfa9f8712f85ca10134a41a9e9f3994ef7787dcb37",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/dolivine/dolivine_fps.mtl",
@@ -1521,13 +1521,13 @@
         "data/objects/gameplay/mining/jaclium/jaclium_fps.cgfm"
       ],
       "detail": {
-        "path": "img/8c69f0e07bbf32bc915bf633454630466a6391840915f7657efc0b5e0369e842.webp",
-        "sha256": "8c69f0e07bbf32bc915bf633454630466a6391840915f7657efc0b5e0369e842",
+        "path": "img/6e29caef600f6864f140317473a03e92872f376a72d1615e499b1c960f5f332d.webp",
+        "sha256": "6e29caef600f6864f140317473a03e92872f376a72d1615e499b1c960f5f332d",
         "size": 512
       },
       "thumb": {
-        "path": "img/2f7e0633694ed151c31323d7eac0862ecfefcb89c2e5a957c5f949147edd6653.webp",
-        "sha256": "2f7e0633694ed151c31323d7eac0862ecfefcb89c2e5a957c5f949147edd6653",
+        "path": "img/0d846324aa39b351d0b232769f9c28f47f1e91d9c97c78fc6d2610f19c83a1d8.webp",
+        "sha256": "0d846324aa39b351d0b232769f9c28f47f1e91d9c97c78fc6d2610f19c83a1d8",
         "size": 128
       }
     },
@@ -1535,12 +1535,12 @@
       "uuid": "7f4599b0-a2b2-4178-8c7e-13292054ab20",
       "name": "Laranite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Laranite",
-      "fingerprint": "9bbf026d3dd48f20f24be66e4c327478b7fb1ea841932670d6108d9d7736b6eb",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "c5459b7c1008b943171a33e4c8d3dad55741977e56a48b42936cfe4d2bfa1f7f",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_rough_06.mtl",
@@ -1568,13 +1568,13 @@
         "data/textures/planets/layers/geology/rock_rough_06/rock_rough_06_diff.dds.6"
       ],
       "detail": {
-        "path": "img/d4b320f0a1375eb262708ff2f336f2104214684b3023acca2fa3b1a01e394678.webp",
-        "sha256": "d4b320f0a1375eb262708ff2f336f2104214684b3023acca2fa3b1a01e394678",
+        "path": "img/83f0119f6cd9f61a54a32cda8163ac251fbed0c884b0a3c38191c8bf9afa87e9.webp",
+        "sha256": "83f0119f6cd9f61a54a32cda8163ac251fbed0c884b0a3c38191c8bf9afa87e9",
         "size": 512
       },
       "thumb": {
-        "path": "img/9e1d0a252403ab3ac4082885a8512ab59ba9d80b680d0d0ede28ae12f2baf697.webp",
-        "sha256": "9e1d0a252403ab3ac4082885a8512ab59ba9d80b680d0d0ede28ae12f2baf697",
+        "path": "img/86c0b10cc2c3d8e50fd3acb6dfba5f685068526e671ee1def0086412c9e08751.webp",
+        "sha256": "86c0b10cc2c3d8e50fd3acb6dfba5f685068526e671ee1def0086412c9e08751",
         "size": 128
       }
     },
@@ -1582,12 +1582,12 @@
       "uuid": "80dd9dd7-1a4e-41b9-9b3b-4f385b87396c",
       "name": "Carinite (Pure)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_CarinitePure",
-      "fingerprint": "bb514465a4948dae97e8cb0dbba33d410e9dc9fa545d0c6cf55a85d57995db97",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "06cc57fb77b18cdbabc0c99ccdd08f533a3bddfc8c747626835997d9e9a53e0c",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/carinite/carinite_fps.cgf",
@@ -1619,13 +1619,13 @@
         "data/objects/gameplay/mining/carinite/carinite_fps_pure.mtl"
       ],
       "detail": {
-        "path": "img/c173e04fff0184ad2d8289d37aac3ce3533a68420452399593035b8eb3ad2c56.webp",
-        "sha256": "c173e04fff0184ad2d8289d37aac3ce3533a68420452399593035b8eb3ad2c56",
+        "path": "img/bc77003dfc151e46070b4f4ed34ce18a8cbb707d73f680592077cc61ea944972.webp",
+        "sha256": "bc77003dfc151e46070b4f4ed34ce18a8cbb707d73f680592077cc61ea944972",
         "size": 512
       },
       "thumb": {
-        "path": "img/a511821cd31a1b883290ad822541233550b2a9e65e4c91b2fe930b78dd3f714d.webp",
-        "sha256": "a511821cd31a1b883290ad822541233550b2a9e65e4c91b2fe930b78dd3f714d",
+        "path": "img/7d22754bd381b8d4b3726133191b1a94b578b27396931024fdba62662b7f79a4.webp",
+        "sha256": "7d22754bd381b8d4b3726133191b1a94b578b27396931024fdba62662b7f79a4",
         "size": 128
       }
     },
@@ -1633,12 +1633,12 @@
       "uuid": "8569b931-06bb-4d86-9f24-5e303e2ff3ee",
       "name": "Quartz (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Quartz",
-      "fingerprint": "2a8135ec8cc4c7c195b19c1c0298881b7a387b4f3473aa6f3f75818e3b9f1bf7",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "3291e38724e5dab5ec392019f63957c177a6d3f1ccaba3a36abc053d0b538c19",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_rough_06.mtl",
@@ -1666,13 +1666,13 @@
         "data/textures/planets/layers/geology/rock_rough_06/rock_rough_06_diff.dds.6"
       ],
       "detail": {
-        "path": "img/8fd4d0e97112c8cec7b6fb866b61ff9ec90fa5fe4da4fa5e61673c5eacf9da69.webp",
-        "sha256": "8fd4d0e97112c8cec7b6fb866b61ff9ec90fa5fe4da4fa5e61673c5eacf9da69",
+        "path": "img/668adbec63bc6b1e2533335b33e28d935ace5aada698a14c3286e4a9ba9dbf63.webp",
+        "sha256": "668adbec63bc6b1e2533335b33e28d935ace5aada698a14c3286e4a9ba9dbf63",
         "size": 512
       },
       "thumb": {
-        "path": "img/3a167f988a9d2488099f563994351ee5014092f28e797494b6bcca285335d178.webp",
-        "sha256": "3a167f988a9d2488099f563994351ee5014092f28e797494b6bcca285335d178",
+        "path": "img/c9024d20df3fccf6f46c636e1109226b22b300007689399b46c0706586d31445.webp",
+        "sha256": "c9024d20df3fccf6f46c636e1109226b22b300007689399b46c0706586d31445",
         "size": 128
       }
     },
@@ -1680,12 +1680,12 @@
       "uuid": "86d00bd8-08f7-4231-b375-a609803fc46d",
       "name": "Riccite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Riccite",
-      "fingerprint": "dddfb91585b56aa1adf56089b99cd685d489eb41c84310bf08fea9747fcd621d",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "a22b002d4147bdd060330ef2a1fd2bf51e175c67267e9600554da338a80d7434",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -1715,13 +1715,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/1458ffc200afb0cb0d7eb7cd8a3723b59ded2d960dc0610d57269b6fff94433c.webp",
-        "sha256": "1458ffc200afb0cb0d7eb7cd8a3723b59ded2d960dc0610d57269b6fff94433c",
+        "path": "img/5f01946d7646c91e044209b246fa02d7a5bcdb81af99e13a4d40300e41b799f1.webp",
+        "sha256": "5f01946d7646c91e044209b246fa02d7a5bcdb81af99e13a4d40300e41b799f1",
         "size": 512
       },
       "thumb": {
-        "path": "img/bbd8bea0843bcab741ced6efc4b8adb253ffe4b589f8285d4364815d1f7e547e.webp",
-        "sha256": "bbd8bea0843bcab741ced6efc4b8adb253ffe4b589f8285d4364815d1f7e547e",
+        "path": "img/90e85fc54b1db472700bdeeeb2b05599801e07fad8d58051ae5c5b28e6abc0a6.webp",
+        "sha256": "90e85fc54b1db472700bdeeeb2b05599801e07fad8d58051ae5c5b28e6abc0a6",
         "size": 128
       }
     },
@@ -1730,11 +1730,11 @@
       "name": "Lindinium (Ore)",
       "category": "resource-cargo",
       "fidelity": "approximate",
-      "profile": "warehouse-gear",
+      "profile": "warehouse",
       "sourceKind": "cargo-container",
       "sourceRecord": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Lindinium",
-      "fingerprint": "524ce135bd9d480394bccb58ac7a13b241b8dbe0d7edf04256b0ff2738ceb153",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "29594a4c1cb1aed2280cab3f1fc961756e1c4991b07e4ac57f6ae2292790b7a1",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/layers/metal/steel_rough_01.mtl",
@@ -1815,13 +1815,13 @@
         "data/textures/layers/noise/noise_speckled_01_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/9ee5ad1fb0469b22bcc1c17e0abc668b99929fbc8963caea7423c8f974e7e02a.webp",
-        "sha256": "9ee5ad1fb0469b22bcc1c17e0abc668b99929fbc8963caea7423c8f974e7e02a",
+        "path": "img/144dd0e189b3e48947ecc1076e2c3a1fc537d5d5212efed3e1f3f591e2e67e41.webp",
+        "sha256": "144dd0e189b3e48947ecc1076e2c3a1fc537d5d5212efed3e1f3f591e2e67e41",
         "size": 512
       },
       "thumb": {
-        "path": "img/0afd8ca8623e553441fced2228117e44a551e33e8b85a889f59c127a8e926aef.webp",
-        "sha256": "0afd8ca8623e553441fced2228117e44a551e33e8b85a889f59c127a8e926aef",
+        "path": "img/98c86a18a5dc9101a0be78f267865734a5b5f9aa6491283e3eb7f9009b5d1b53.webp",
+        "sha256": "98c86a18a5dc9101a0be78f267865734a5b5f9aa6491283e3eb7f9009b5d1b53",
         "size": 128
       }
     },
@@ -1829,12 +1829,12 @@
       "uuid": "8cd317a3-df9b-4315-8ac3-0f1fca42dfd4",
       "name": "Stileron",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Stileron",
-      "fingerprint": "42507e9b70765e531e6300eb2af5a37015e9a13c54eb90540004a3582455fc62",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "bc926fe34dc1f54845934c0a6f4335ff3f1f5b14ece33b7f40317e41c6a09367",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -1864,13 +1864,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/ef5c8c3b6daedf6b51250ed4eb02792bfd919a14ee6a0bae1c625a67ce54c2a4.webp",
-        "sha256": "ef5c8c3b6daedf6b51250ed4eb02792bfd919a14ee6a0bae1c625a67ce54c2a4",
+        "path": "img/5aebc8f407afdcb65745d724d472915c698754788c7757934c320e3f617d9d83.webp",
+        "sha256": "5aebc8f407afdcb65745d724d472915c698754788c7757934c320e3f617d9d83",
         "size": 512
       },
       "thumb": {
-        "path": "img/deca088b65b744017172287c3aafa6ba85a6dc1f383feeb706d8ad7602252070.webp",
-        "sha256": "deca088b65b744017172287c3aafa6ba85a6dc1f383feeb706d8ad7602252070",
+        "path": "img/50991c637720df0ef287e04b8dd089469aec1a0f57a6857aadd21faeff68279b.webp",
+        "sha256": "50991c637720df0ef287e04b8dd089469aec1a0f57a6857aadd21faeff68279b",
         "size": 128
       }
     },
@@ -1878,12 +1878,12 @@
       "uuid": "93c8b7df-d6ac-4b4f-a115-b0e3afc238b8",
       "name": "Beryl",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Beryl",
-      "fingerprint": "9bb9c8a7687be6834cc0b640248b051fc2e0a23f8a4bff5a34fd5961bc3a1f34",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "742f79af4892580b81825f8a98ca8b00207de68689c9a6b4b8d3a490b3d2b5aa",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_porous_06.mtl",
@@ -1911,13 +1911,13 @@
         "data/textures/planets/layers/geology/rock_porous_06/rock_porous_06_diff.dds.6"
       ],
       "detail": {
-        "path": "img/e77a5428a4c2fc895f8e596c2e2bfb63719b2b1098019a13adbe78537c401203.webp",
-        "sha256": "e77a5428a4c2fc895f8e596c2e2bfb63719b2b1098019a13adbe78537c401203",
+        "path": "img/b1e7d89d89f38d34aab740e4eea45da66d21b7cb68e1df0782d693d8401bf870.webp",
+        "sha256": "b1e7d89d89f38d34aab740e4eea45da66d21b7cb68e1df0782d693d8401bf870",
         "size": 512
       },
       "thumb": {
-        "path": "img/71651bb0882d1e9b30f57f45f7181048c8910cc2e9e15446a4032cbf95e58178.webp",
-        "sha256": "71651bb0882d1e9b30f57f45f7181048c8910cc2e9e15446a4032cbf95e58178",
+        "path": "img/7269d8ef60faab01a5426a658db1cd31a10320d342c508b63b5fa31d03753d08.webp",
+        "sha256": "7269d8ef60faab01a5426a658db1cd31a10320d342c508b63b5fa31d03753d08",
         "size": 128
       }
     },
@@ -1925,12 +1925,12 @@
       "uuid": "93feeedc-6d17-4b86-b8ae-8e0f4ba56cbf",
       "name": "Sadaryx",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Sadaryx",
-      "fingerprint": "8fb3e4228eb2244392b27d76538b23ca862e50d46bf434847251fabf0ede4bd4",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "cc7842c2b138d5ea894e6fc2eee439e702d23f1e558a9715d51125cf2a642aae",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/glacosite/glacosite_fps.cgf",
@@ -1959,13 +1959,13 @@
         "data/objects/gameplay/mining/sadaryx/sadaryx_fps.mtl"
       ],
       "detail": {
-        "path": "img/fe99d64905c39eceab0a0451ead892ace5376fb090fce92357671202cad4d8e7.webp",
-        "sha256": "fe99d64905c39eceab0a0451ead892ace5376fb090fce92357671202cad4d8e7",
+        "path": "img/7cd085dfd72bc413379563e886a94bf17d8d6e67a3b8b3b850e7f8de7d8d98e9.webp",
+        "sha256": "7cd085dfd72bc413379563e886a94bf17d8d6e67a3b8b3b850e7f8de7d8d98e9",
         "size": 512
       },
       "thumb": {
-        "path": "img/9613b3dd040e8bb38236dc282aeae3be93893f2b51322961df0cc67216c7252e.webp",
-        "sha256": "9613b3dd040e8bb38236dc282aeae3be93893f2b51322961df0cc67216c7252e",
+        "path": "img/3520c6dac90ca36d44719a7fbe54a8971c2b7f35de2115efe32674c2b8c63aa0.webp",
+        "sha256": "3520c6dac90ca36d44719a7fbe54a8971c2b7f35de2115efe32674c2b8c63aa0",
         "size": 128
       }
     },
@@ -1973,12 +1973,12 @@
       "uuid": "960eda23-d77c-425e-8cbd-89d94ca6e2aa",
       "name": "Glacosite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Glacosite",
-      "fingerprint": "5a056c42d1d5a03ce1e232b199d3a2d0a073ec02a23e09ce172feb5f0a1a095b",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "1b6ec2b9710584807afc856ca6960ee080e0a1a6c652ef856a7510ec7a39f274",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/glacosite/glacosite_fps.cgf",
@@ -2007,13 +2007,13 @@
         "data/objects/gameplay/mining/glacosite/glacosite_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/bf0589057654bb2860c02d3eb3c0a12b59218e82362cf956a965c44e66cd0f88.webp",
-        "sha256": "bf0589057654bb2860c02d3eb3c0a12b59218e82362cf956a965c44e66cd0f88",
+        "path": "img/ccf0088067066ce5c0bed250da6cb36cb317dc133f3b0a7a21d9037a8af025d5.webp",
+        "sha256": "ccf0088067066ce5c0bed250da6cb36cb317dc133f3b0a7a21d9037a8af025d5",
         "size": 512
       },
       "thumb": {
-        "path": "img/e839c5c979626f46f951f2aed42377129745677a161a037b1266d01ce9ad2081.webp",
-        "sha256": "e839c5c979626f46f951f2aed42377129745677a161a037b1266d01ce9ad2081",
+        "path": "img/0f91ebaeebd793eaf2649a56dc3ba9406dd7f89e72d0908328d7ce288d071090.webp",
+        "sha256": "0f91ebaeebd793eaf2649a56dc3ba9406dd7f89e72d0908328d7ce288d071090",
         "size": 128
       }
     },
@@ -2021,12 +2021,12 @@
       "uuid": "989f9b73-f636-4f35-a81d-579dcbe3f0ab",
       "name": "Ouratite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Ouratite",
-      "fingerprint": "6b4e154cccfa74adf8fbf02782811aaa3cf1bd0a9db211a904d0b5ddb2941c3e",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "09fb0fc445a9e6a9438388aa89085b6421920fddd2f323e703bccb12a56013bd",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/crystal_molten_01.mtl",
@@ -2056,13 +2056,13 @@
         "data/textures/planets/layers/geology/crystal_molten_01/crystal_molten_01_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/02124b0765a73e25d79f5229bdd0ab97500be7aead4df9ce624c6f40ffb2f5ad.webp",
-        "sha256": "02124b0765a73e25d79f5229bdd0ab97500be7aead4df9ce624c6f40ffb2f5ad",
+        "path": "img/b79944ec4da37cf55ab0310af0885548b994fd2066eca5806e9415a0b3e866d8.webp",
+        "sha256": "b79944ec4da37cf55ab0310af0885548b994fd2066eca5806e9415a0b3e866d8",
         "size": 512
       },
       "thumb": {
-        "path": "img/8bb2ed2c39262962d7704078ecbe8d2b2e6dc0c501f4f3d2ec03cb8cd5dd28d8.webp",
-        "sha256": "8bb2ed2c39262962d7704078ecbe8d2b2e6dc0c501f4f3d2ec03cb8cd5dd28d8",
+        "path": "img/31f5c16e9beb26fdccc1f621123f96865dbccbe909a584f21d874abbea3fc9cc.webp",
+        "sha256": "31f5c16e9beb26fdccc1f621123f96865dbccbe909a584f21d874abbea3fc9cc",
         "size": 128
       }
     },
@@ -2070,12 +2070,12 @@
       "uuid": "999e3149-fd10-49ac-914f-8911e61c6122",
       "name": "Bexalite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Bexalite",
-      "fingerprint": "014055d3421596bf950131db9828e0acd0077281cbe29ec608f026e5cbec6f4c",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "3a0ec61d9d2370d824dc728ad2ea84a5cec358761669198cd4a1d5a5465bdcf4",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -2105,13 +2105,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/4643e166d6343dadaf2aabf52cea334c4a850e74233d963d319e40b57ed8be43.webp",
-        "sha256": "4643e166d6343dadaf2aabf52cea334c4a850e74233d963d319e40b57ed8be43",
+        "path": "img/76e77a5bb980d6460f8471addd96fed3fdd6e37154f30ecac5fd785d1a1859dd.webp",
+        "sha256": "76e77a5bb980d6460f8471addd96fed3fdd6e37154f30ecac5fd785d1a1859dd",
         "size": 512
       },
       "thumb": {
-        "path": "img/ebec2e4fd46395d6925a0c48ef15090397b77ccab3e8ff744c81875b4a2d94ba.webp",
-        "sha256": "ebec2e4fd46395d6925a0c48ef15090397b77ccab3e8ff744c81875b4a2d94ba",
+        "path": "img/cfc75920be966f60b096d00c29e4c1bf0357e78337740b602884bedc6d3147bb.webp",
+        "sha256": "cfc75920be966f60b096d00c29e4c1bf0357e78337740b602884bedc6d3147bb",
         "size": 128
       }
     },
@@ -2119,12 +2119,12 @@
       "uuid": "9b47bacf-8efa-42e2-8d84-dee64983a00a",
       "name": "Aphorite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Aphorite",
-      "fingerprint": "c2a1750bb0eb030950123f9e8914a1a5d910ab6fe65f2e58dfe08d9e88ed6e23",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "d166feccb7c6ef8044820efb23485e14d38eb82a0e756b876de747ec4704c09e",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/aphorite/aphorite_fps.mtl",
@@ -2156,13 +2156,13 @@
         "data/objects/gameplay/mining/carinite/carinite_fps.cgfm"
       ],
       "detail": {
-        "path": "img/bc3320e54ac42636f32cbb819c87aa88b9ddadf6e41e8c43ebeff18101989843.webp",
-        "sha256": "bc3320e54ac42636f32cbb819c87aa88b9ddadf6e41e8c43ebeff18101989843",
+        "path": "img/98bf2cf5ce47340b0f9e5d35849d3532c7bee3b6932be21c2d30e7d1b6bd4486.webp",
+        "sha256": "98bf2cf5ce47340b0f9e5d35849d3532c7bee3b6932be21c2d30e7d1b6bd4486",
         "size": 512
       },
       "thumb": {
-        "path": "img/fc07f1fe32eeb586fab2a99ac83d6674beb0eb162d2c54757b96f09c799ea49a.webp",
-        "sha256": "fc07f1fe32eeb586fab2a99ac83d6674beb0eb162d2c54757b96f09c799ea49a",
+        "path": "img/e356234e9e912dc56a641390cedd5c90355a852f8813ec11eb10a1a60a7b4f83.webp",
+        "sha256": "e356234e9e912dc56a641390cedd5c90355a852f8813ec11eb10a1a60a7b4f83",
         "size": 128
       }
     },
@@ -2170,12 +2170,12 @@
       "uuid": "a789f57a-e12b-4bcd-8132-e0c03d84fc89",
       "name": "Copper",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Copper",
-      "fingerprint": "f7d0b9ea57bdca545e5083cef3fb8e96ac520aa52ef1c4c9a0fb30dc0cfd36ef",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "aef73b19d97cde8a571c688b27bd8527abaad3e43f5ca49947d442bcabc5f735",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2205,13 +2205,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/384807cc6db107f4651545ed842bef4740ff539f14762bf716e31804fc6d7c54.webp",
-        "sha256": "384807cc6db107f4651545ed842bef4740ff539f14762bf716e31804fc6d7c54",
+        "path": "img/48ecad8a62dde08847be3e8ce47a3ef478d02119298262b8187b71482683ddaf.webp",
+        "sha256": "48ecad8a62dde08847be3e8ce47a3ef478d02119298262b8187b71482683ddaf",
         "size": 512
       },
       "thumb": {
-        "path": "img/5b055d6bd016a75a013cea2979c76869b219cb8cbc83dd4bd5ce354319b979bd.webp",
-        "sha256": "5b055d6bd016a75a013cea2979c76869b219cb8cbc83dd4bd5ce354319b979bd",
+        "path": "img/b9c256a8e05a862fb087fdd1eddd8e4499c23ae2bf29801115a9e85d4f0cda96.webp",
+        "sha256": "b9c256a8e05a862fb087fdd1eddd8e4499c23ae2bf29801115a9e85d4f0cda96",
         "size": 128
       }
     },
@@ -2219,12 +2219,12 @@
       "uuid": "addc9aa4-5d2d-4c0d-b01b-ad2b2e50a5d6",
       "name": "Tungsten (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Tungsten",
-      "fingerprint": "62c592253e96ebd81f109ac85ff7957cbf69354d089e1413bec9401b9b18aa46",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "fcf4574505eb44d078632b2255faeb6a8f56c6310f2e8005c4f31c77769ac289",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2254,13 +2254,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/20d76963e106d38d5421b5d14f6d28e748b902955e342b132e523ac9e374de45.webp",
-        "sha256": "20d76963e106d38d5421b5d14f6d28e748b902955e342b132e523ac9e374de45",
+        "path": "img/9fc1f5f56ac96754eb22bbbe76084444f04609f865143f7289e10790d33272e9.webp",
+        "sha256": "9fc1f5f56ac96754eb22bbbe76084444f04609f865143f7289e10790d33272e9",
         "size": 512
       },
       "thumb": {
-        "path": "img/160eb52e1d535701d45e62b353d3f287bf0c5d1685d6d31569e5a726844bd46a.webp",
-        "sha256": "160eb52e1d535701d45e62b353d3f287bf0c5d1685d6d31569e5a726844bd46a",
+        "path": "img/97152a435d14db4b0fba4d5013dc5ee90923697dbd9f85206a31c8de357f97a5.webp",
+        "sha256": "97152a435d14db4b0fba4d5013dc5ee90923697dbd9f85206a31c8de357f97a5",
         "size": 128
       }
     },
@@ -2268,12 +2268,12 @@
       "uuid": "b6175879-fc61-4600-b4a9-1e15f2c2ddd5",
       "name": "Taranite (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Taranite",
-      "fingerprint": "5cf786a871ce2f9cd886729bf0627faa8cf5cd88ba9a2c9b8370529b640c0217",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "49064090059cb89b79844b8b539fa29f64ab6e0d77881901e7d85b4d33786a14",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -2303,13 +2303,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/274bc6e05b7b1b13fd420b31f6670a6ae7009e2a5e919a8a2e00ab4e14524762.webp",
-        "sha256": "274bc6e05b7b1b13fd420b31f6670a6ae7009e2a5e919a8a2e00ab4e14524762",
+        "path": "img/f44d3675e54a298c036ee2d364c1a5fd7d7b5bc73e68447d5463ee370daa33b5.webp",
+        "sha256": "f44d3675e54a298c036ee2d364c1a5fd7d7b5bc73e68447d5463ee370daa33b5",
         "size": 512
       },
       "thumb": {
-        "path": "img/d08ac548c31b5adc300dd2f7d1d410d4002656906b183b738f7b7625790843e6.webp",
-        "sha256": "d08ac548c31b5adc300dd2f7d1d410d4002656906b183b738f7b7625790843e6",
+        "path": "img/26079c64b95b8d875fdaee9c7b5581642f932e744a06b560fb2e3f4333ef56f4.webp",
+        "sha256": "26079c64b95b8d875fdaee9c7b5581642f932e744a06b560fb2e3f4333ef56f4",
         "size": 128
       }
     },
@@ -2317,12 +2317,12 @@
       "uuid": "bde5a2c8-2ef4-46ac-9403-2fcb79e4016c",
       "name": "Quantainium",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Quantainium",
-      "fingerprint": "78e45f87dc7a1583968f3d547cd23c8b385b184446cdb857838fe378bb7f7309",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "eebbcaf0819840580d20b8ccbabef060844fb9f66bd96a11024f4d3b7590b974",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2352,13 +2352,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/ae1468bd8aea34d4b385fa7b3c2205e21af69ee00f75aa51860d29c85abb5036.webp",
-        "sha256": "ae1468bd8aea34d4b385fa7b3c2205e21af69ee00f75aa51860d29c85abb5036",
+        "path": "img/6f1355a8c451774cd981d5f2254acdfb2d5c95b51fc4abe69611052c9f099abb.webp",
+        "sha256": "6f1355a8c451774cd981d5f2254acdfb2d5c95b51fc4abe69611052c9f099abb",
         "size": 512
       },
       "thumb": {
-        "path": "img/49c5e99d7214972f400f38a74e1a9866fe79e58011ed60cf0cf1c320fd8de2ad.webp",
-        "sha256": "49c5e99d7214972f400f38a74e1a9866fe79e58011ed60cf0cf1c320fd8de2ad",
+        "path": "img/b20cf712053360f6b1e5b85e79c11887f4754bc54e12086f6f56ac5d10cbb7bf.webp",
+        "sha256": "b20cf712053360f6b1e5b85e79c11887f4754bc54e12086f6f56ac5d10cbb7bf",
         "size": 128
       }
     },
@@ -2366,12 +2366,12 @@
       "uuid": "c339897c-d682-48ad-a16f-daf145bc0f4d",
       "name": "Beradom",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Beradom",
-      "fingerprint": "e923678d4bdf0c9a85f93800ebc91b142ffd0ab20fb23e0261e1f474b800eb99",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "c21122f0e6fcad00523d9291d578ac7ae76714955182f7705a80661a5c986c0f",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/beradom/beradom_fps.cgf",
@@ -2400,13 +2400,13 @@
         "data/objects/gameplay/mining/beradom/beradom_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/efe524fd82dbdf5a42c050804cc3e9236cd0e2a69d7469abf2142776d6998e95.webp",
-        "sha256": "efe524fd82dbdf5a42c050804cc3e9236cd0e2a69d7469abf2142776d6998e95",
+        "path": "img/853dea1c3906f61bda9ffc40ab7299d7fb3d544fd9d7fdca4e746e91f6049ce3.webp",
+        "sha256": "853dea1c3906f61bda9ffc40ab7299d7fb3d544fd9d7fdca4e746e91f6049ce3",
         "size": 512
       },
       "thumb": {
-        "path": "img/3bc91f4626bd896d5979463cd392b0b511d822119a7eeb3cf4fc4a1f35179ce0.webp",
-        "sha256": "3bc91f4626bd896d5979463cd392b0b511d822119a7eeb3cf4fc4a1f35179ce0",
+        "path": "img/17017f6405fe572b1775d8fa42a82287c6ddb669bf108e24b27841fef9f60b3a.webp",
+        "sha256": "17017f6405fe572b1775d8fa42a82287c6ddb669bf108e24b27841fef9f60b3a",
         "size": 128
       }
     },
@@ -2414,12 +2414,12 @@
       "uuid": "c3697191-8ad0-43a9-af7a-29c0ad58de34",
       "name": "Riccite (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Riccite",
-      "fingerprint": "dddfb91585b56aa1adf56089b99cd685d489eb41c84310bf08fea9747fcd621d",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "a22b002d4147bdd060330ef2a1fd2bf51e175c67267e9600554da338a80d7434",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2449,13 +2449,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/1458ffc200afb0cb0d7eb7cd8a3723b59ded2d960dc0610d57269b6fff94433c.webp",
-        "sha256": "1458ffc200afb0cb0d7eb7cd8a3723b59ded2d960dc0610d57269b6fff94433c",
+        "path": "img/5f01946d7646c91e044209b246fa02d7a5bcdb81af99e13a4d40300e41b799f1.webp",
+        "sha256": "5f01946d7646c91e044209b246fa02d7a5bcdb81af99e13a4d40300e41b799f1",
         "size": 512
       },
       "thumb": {
-        "path": "img/bbd8bea0843bcab741ced6efc4b8adb253ffe4b589f8285d4364815d1f7e547e.webp",
-        "sha256": "bbd8bea0843bcab741ced6efc4b8adb253ffe4b589f8285d4364815d1f7e547e",
+        "path": "img/90e85fc54b1db472700bdeeeb2b05599801e07fad8d58051ae5c5b28e6abc0a6.webp",
+        "sha256": "90e85fc54b1db472700bdeeeb2b05599801e07fad8d58051ae5c5b28e6abc0a6",
         "size": 128
       }
     },
@@ -2463,12 +2463,12 @@
       "uuid": "ca3ae4c1-3483-4985-ba61-50412994dc83",
       "name": "Raw Ouratite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Ouratite",
-      "fingerprint": "6b4e154cccfa74adf8fbf02782811aaa3cf1bd0a9db211a904d0b5ddb2941c3e",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "09fb0fc445a9e6a9438388aa89085b6421920fddd2f323e703bccb12a56013bd",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/crystal_molten_01.mtl",
@@ -2498,13 +2498,13 @@
         "data/textures/planets/layers/geology/crystal_molten_01/crystal_molten_01_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/02124b0765a73e25d79f5229bdd0ab97500be7aead4df9ce624c6f40ffb2f5ad.webp",
-        "sha256": "02124b0765a73e25d79f5229bdd0ab97500be7aead4df9ce624c6f40ffb2f5ad",
+        "path": "img/b79944ec4da37cf55ab0310af0885548b994fd2066eca5806e9415a0b3e866d8.webp",
+        "sha256": "b79944ec4da37cf55ab0310af0885548b994fd2066eca5806e9415a0b3e866d8",
         "size": 512
       },
       "thumb": {
-        "path": "img/8bb2ed2c39262962d7704078ecbe8d2b2e6dc0c501f4f3d2ec03cb8cd5dd28d8.webp",
-        "sha256": "8bb2ed2c39262962d7704078ecbe8d2b2e6dc0c501f4f3d2ec03cb8cd5dd28d8",
+        "path": "img/31f5c16e9beb26fdccc1f621123f96865dbccbe909a584f21d874abbea3fc9cc.webp",
+        "sha256": "31f5c16e9beb26fdccc1f621123f96865dbccbe909a584f21d874abbea3fc9cc",
         "size": 128
       }
     },
@@ -2512,12 +2512,12 @@
       "uuid": "cad319d9-e0e5-420d-bbfd-dd62a0362d05",
       "name": "Hephaestanite (R)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Hephaestanite",
-      "fingerprint": "bc5d19212bd4c0e881093ba23f9366568623a3175cc371e97d919f771d5eefef",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "009bfb23fe6772e1404d97a0d11fbe1dc4871019618f92ff8ec128d107f35fb8",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -2547,13 +2547,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/d04f6c3cd575882f976296536c70a96851f65ba20d8f1ab3e941a083b4725735.webp",
-        "sha256": "d04f6c3cd575882f976296536c70a96851f65ba20d8f1ab3e941a083b4725735",
+        "path": "img/0194a800568be8c0ec827b997a79a818f5054e0513930987fbbe8370f1adac52.webp",
+        "sha256": "0194a800568be8c0ec827b997a79a818f5054e0513930987fbbe8370f1adac52",
         "size": 512
       },
       "thumb": {
-        "path": "img/129474b1d0e49a578a6ea145a2ac6f73803aa9d6ff9b5db61b4cbd0cf14ea2d7.webp",
-        "sha256": "129474b1d0e49a578a6ea145a2ac6f73803aa9d6ff9b5db61b4cbd0cf14ea2d7",
+        "path": "img/5a018b529a179a3b36e55c2b2b4dbb1c9bf9dfc16dda5e881f9e04e38f54e8d0.webp",
+        "sha256": "5a018b529a179a3b36e55c2b2b4dbb1c9bf9dfc16dda5e881f9e04e38f54e8d0",
         "size": 128
       }
     },
@@ -2561,12 +2561,12 @@
       "uuid": "d137b905-b3bc-4721-a790-830499263c0c",
       "name": "Raw Silicon",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Silicon",
-      "fingerprint": "14589bb631a8120afae45fde554ea699c44bc6cfc82a40bff8f9719639ab46be",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "60d97db000c99132bad415fee18217a472a37e022c1846e71669b06f43bc7bdb",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -2596,13 +2596,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/abed99d510d0fbf5973ef17ed21d85bb0d22ec40af0feb3a03804f1d32443313.webp",
-        "sha256": "abed99d510d0fbf5973ef17ed21d85bb0d22ec40af0feb3a03804f1d32443313",
+        "path": "img/ecdb3be1a6c56ea551c3de46b205ce3a564440fb301eb271f8ab8999bfa3188b.webp",
+        "sha256": "ecdb3be1a6c56ea551c3de46b205ce3a564440fb301eb271f8ab8999bfa3188b",
         "size": 512
       },
       "thumb": {
-        "path": "img/a740da9a6e7fc43c7a062d1ffd5aab9cde61d3d4f6a04dc045e21c6139b138b5.webp",
-        "sha256": "a740da9a6e7fc43c7a062d1ffd5aab9cde61d3d4f6a04dc045e21c6139b138b5",
+        "path": "img/dc541a6e2d5926c4ece4e609b2250325e7b1327b0cf3a86ca9922525b118c425.webp",
+        "sha256": "dc541a6e2d5926c4ece4e609b2250325e7b1327b0cf3a86ca9922525b118c425",
         "size": 128
       }
     },
@@ -2610,12 +2610,12 @@
       "uuid": "d4ba4af8-80f1-4a8a-b8cd-5ba7e37c005c",
       "name": "Copper (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Copper",
-      "fingerprint": "f7d0b9ea57bdca545e5083cef3fb8e96ac520aa52ef1c4c9a0fb30dc0cfd36ef",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "aef73b19d97cde8a571c688b27bd8527abaad3e43f5ca49947d442bcabc5f735",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2645,13 +2645,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/384807cc6db107f4651545ed842bef4740ff539f14762bf716e31804fc6d7c54.webp",
-        "sha256": "384807cc6db107f4651545ed842bef4740ff539f14762bf716e31804fc6d7c54",
+        "path": "img/48ecad8a62dde08847be3e8ce47a3ef478d02119298262b8187b71482683ddaf.webp",
+        "sha256": "48ecad8a62dde08847be3e8ce47a3ef478d02119298262b8187b71482683ddaf",
         "size": 512
       },
       "thumb": {
-        "path": "img/5b055d6bd016a75a013cea2979c76869b219cb8cbc83dd4bd5ce354319b979bd.webp",
-        "sha256": "5b055d6bd016a75a013cea2979c76869b219cb8cbc83dd4bd5ce354319b979bd",
+        "path": "img/b9c256a8e05a862fb087fdd1eddd8e4499c23ae2bf29801115a9e85d4f0cda96.webp",
+        "sha256": "b9c256a8e05a862fb087fdd1eddd8e4499c23ae2bf29801115a9e85d4f0cda96",
         "size": 128
       }
     },
@@ -2659,12 +2659,12 @@
       "uuid": "d76ea7ef-5116-488c-93d3-71e02bada13d",
       "name": "Savrilium (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Savrilium",
-      "fingerprint": "f914982d3b843ca0549d2c3e88f952ce18af231882d7c1ea879aff6b070c159f",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "4e17364f0ce53d2a417816cf5e85a9adf3524f508a6e1192101541e2901dfc3c",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2694,13 +2694,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/5d0e720b01b74e636fe0c27204fc3fd47394c36242ae90a4b8d1721d7869eb96.webp",
-        "sha256": "5d0e720b01b74e636fe0c27204fc3fd47394c36242ae90a4b8d1721d7869eb96",
+        "path": "img/1bd9fe5cf41ca13459fa90a7bf9dffe65ce513d3dfdf8a2e3ff53e61bf259869.webp",
+        "sha256": "1bd9fe5cf41ca13459fa90a7bf9dffe65ce513d3dfdf8a2e3ff53e61bf259869",
         "size": 512
       },
       "thumb": {
-        "path": "img/abcd593e0c7b4dec380d2d6bd5806fac8e3651e01e18ed517456b9cd48015f1a.webp",
-        "sha256": "abcd593e0c7b4dec380d2d6bd5806fac8e3651e01e18ed517456b9cd48015f1a",
+        "path": "img/53c3f8fa97aed558da79e5a05a4af9e2ba20f4c7eb7048e0db2279bb2b37c4b4.webp",
+        "sha256": "53c3f8fa97aed558da79e5a05a4af9e2ba20f4c7eb7048e0db2279bb2b37c4b4",
         "size": 128
       }
     },
@@ -2708,12 +2708,12 @@
       "uuid": "d7d39082-ba27-470c-bc9a-d9e82ce838ae",
       "name": "Carinite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Carinite",
-      "fingerprint": "3b170f28afc4ed52b66021e457951809ea7eae89a76262d830e5f28a7939ce02",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "b666f2ed1ac15c3056e0b6d4db4fa1dc650e82dfd477eec7b7948a5127804106",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/carinite/carinite_fps.cgf",
@@ -2745,13 +2745,13 @@
         "data/objects/gameplay/mining/carinite/carinite_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/4ecc7cf701461f26da575f72306315e6d269d7ec9cddd2a9b2db3aa92c9851ae.webp",
-        "sha256": "4ecc7cf701461f26da575f72306315e6d269d7ec9cddd2a9b2db3aa92c9851ae",
+        "path": "img/56e80c507435aa0a9734e3fb8b466caf7b901941cb65ba5c636bc1221232dd4c.webp",
+        "sha256": "56e80c507435aa0a9734e3fb8b466caf7b901941cb65ba5c636bc1221232dd4c",
         "size": 512
       },
       "thumb": {
-        "path": "img/9ad810efa4eb1f2b057cdfb7d3750c6dd90db703205f3e279886884b29ec9130.webp",
-        "sha256": "9ad810efa4eb1f2b057cdfb7d3750c6dd90db703205f3e279886884b29ec9130",
+        "path": "img/4399eefaca0649d26dd16b0963f948cbc0e8a290d14afa2de4c39b7a856a4bbd.webp",
+        "sha256": "4399eefaca0649d26dd16b0963f948cbc0e8a290d14afa2de4c39b7a856a4bbd",
         "size": 128
       }
     },
@@ -2759,12 +2759,12 @@
       "uuid": "d9653427-af7f-4fea-bbd6-ae89393524b7",
       "name": "Raw Ice",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "refined-thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_RawIce",
-      "fingerprint": "0e09420e9ed401ae80a8b4a88b0e8cc8433a34db75a6feff0312500fb9754e63",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "3ce4c49574ff1aabcc9d5480c13a7c62977b905ba0142fa15d9354feb74500f4",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/minables/crystal_janalite.mtl",
@@ -2780,13 +2780,13 @@
         "data/objects/ui/crafting/icons/ui_raw_ice_1_a.mtl"
       ],
       "detail": {
-        "path": "img/506e74187d58f8804a2e92d81a394e55ce9628056f2aa56fc6266591376afbda.webp",
-        "sha256": "506e74187d58f8804a2e92d81a394e55ce9628056f2aa56fc6266591376afbda",
+        "path": "img/bc15dedd3eade1e1f465c9ae3b5b74e9d5ca8dbdb105b92619f5085d9bb53285.webp",
+        "sha256": "bc15dedd3eade1e1f465c9ae3b5b74e9d5ca8dbdb105b92619f5085d9bb53285",
         "size": 512
       },
       "thumb": {
-        "path": "img/2fb33b2c3e891e78654e273b77fc88755a7e480f0567881321a9402d236bfa9f.webp",
-        "sha256": "2fb33b2c3e891e78654e273b77fc88755a7e480f0567881321a9402d236bfa9f",
+        "path": "img/d65a023e3b0441a4156bd732b8aff5a59a1bbff6aef11f1c7354d2a621137502.webp",
+        "sha256": "d65a023e3b0441a4156bd732b8aff5a59a1bbff6aef11f1c7354d2a621137502",
         "size": 128
       }
     },
@@ -2794,12 +2794,12 @@
       "uuid": "dc6fbcbb-5990-4ed5-82ee-93152dab7845",
       "name": "Agricium",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Agricium",
-      "fingerprint": "a6d046c26bd3bcdda2358f0aa5e77827148a3f8d7cb7ebaee77a7ddcb52829d7",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "a578433f3d1d56cdd0b9fc9df3b0b0f7c3c5d98b0cb9b6ecdc92af581c753f62",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2829,13 +2829,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/9c2940c653a2c440bc6d67515d0ee6e2f710585cff84e2861c0bb34737177773.webp",
-        "sha256": "9c2940c653a2c440bc6d67515d0ee6e2f710585cff84e2861c0bb34737177773",
+        "path": "img/f931ce36f1a2604a816d90383cbcefb190a468de4c3dc786962c631a4e27a0f6.webp",
+        "sha256": "f931ce36f1a2604a816d90383cbcefb190a468de4c3dc786962c631a4e27a0f6",
         "size": 512
       },
       "thumb": {
-        "path": "img/7f88d7570743abc26015fbed4d08e2f3f0f871b72055fb6b155e7eeccfeda3c7.webp",
-        "sha256": "7f88d7570743abc26015fbed4d08e2f3f0f871b72055fb6b155e7eeccfeda3c7",
+        "path": "img/445e1c52365d71eea48843735cfcd1a9ba24f8a87326b42e48930d5fde95939e.webp",
+        "sha256": "445e1c52365d71eea48843735cfcd1a9ba24f8a87326b42e48930d5fde95939e",
         "size": 128
       }
     },
@@ -2843,12 +2843,12 @@
       "uuid": "e30bdd32-8fd5-44b8-9994-5fd253a16c37",
       "name": "Aluminum (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aluminum",
-      "fingerprint": "025eb603c633e25554be80834448b7301b6509abdc80d9184b2528cb32cd542c",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "c63f1fd63bf00ec49513c09e8781ed256d1dfdd37ebca9084d9f8f35e3650d4e",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_porous_07.mtl",
@@ -2880,13 +2880,13 @@
         "data/textures/planets/layers/geology/rock_porous_07/rock_porous_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/45e62fb0bfe9080fc67e6bed46775de8905ea3c050b77de4a45f5341d14341b2.webp",
-        "sha256": "45e62fb0bfe9080fc67e6bed46775de8905ea3c050b77de4a45f5341d14341b2",
+        "path": "img/dd1c8c3c6df6622f709b8d35654afa033f90ae6dffa3249625e44ff8bafbea6e.webp",
+        "sha256": "dd1c8c3c6df6622f709b8d35654afa033f90ae6dffa3249625e44ff8bafbea6e",
         "size": 512
       },
       "thumb": {
-        "path": "img/79606a001c0ea959113efb6297e5105cae8d97ff102188e306a75c6905506cc7.webp",
-        "sha256": "79606a001c0ea959113efb6297e5105cae8d97ff102188e306a75c6905506cc7",
+        "path": "img/a45b5be5ec6f5fa612917b7dcbfe8b76de28f4f4e80c51f8b95c6e8d574454ea.webp",
+        "sha256": "a45b5be5ec6f5fa612917b7dcbfe8b76de28f4f4e80c51f8b95c6e8d574454ea",
         "size": 128
       }
     },
@@ -2894,12 +2894,12 @@
       "uuid": "eb503701-389a-48a1-af28-eb7374009d5d",
       "name": "Beryl (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Crystal_Beryl",
-      "fingerprint": "9bb9c8a7687be6834cc0b640248b051fc2e0a23f8a4bff5a34fd5961bc3a1f34",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "742f79af4892580b81825f8a98ca8b00207de68689c9a6b4b8d3a490b3d2b5aa",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/rock_porous_06.mtl",
@@ -2927,13 +2927,13 @@
         "data/textures/planets/layers/geology/rock_porous_06/rock_porous_06_diff.dds.6"
       ],
       "detail": {
-        "path": "img/e77a5428a4c2fc895f8e596c2e2bfb63719b2b1098019a13adbe78537c401203.webp",
-        "sha256": "e77a5428a4c2fc895f8e596c2e2bfb63719b2b1098019a13adbe78537c401203",
+        "path": "img/b1e7d89d89f38d34aab740e4eea45da66d21b7cb68e1df0782d693d8401bf870.webp",
+        "sha256": "b1e7d89d89f38d34aab740e4eea45da66d21b7cb68e1df0782d693d8401bf870",
         "size": 512
       },
       "thumb": {
-        "path": "img/71651bb0882d1e9b30f57f45f7181048c8910cc2e9e15446a4032cbf95e58178.webp",
-        "sha256": "71651bb0882d1e9b30f57f45f7181048c8910cc2e9e15446a4032cbf95e58178",
+        "path": "img/7269d8ef60faab01a5426a658db1cd31a10320d342c508b63b5fa31d03753d08.webp",
+        "sha256": "7269d8ef60faab01a5426a658db1cd31a10320d342c508b63b5fa31d03753d08",
         "size": 128
       }
     },
@@ -2941,12 +2941,12 @@
       "uuid": "f0c1f30b-001c-4a80-ac20-27df27183056",
       "name": "Aslarite (Raw)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aslarite",
-      "fingerprint": "d8762a47a656ecd505158b2125301ecdc0d13c53850da693495fa3e41977af26",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "55790bf89ebd9cc5b44d76272c3585df07fee75ade5eb45fef01f7f02e86e7d6",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -2976,13 +2976,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/7dbd63d24265522094eb5bb862c08e84500456c8898a058a5126e8c130622d97.webp",
-        "sha256": "7dbd63d24265522094eb5bb862c08e84500456c8898a058a5126e8c130622d97",
+        "path": "img/a8ef300e5ceeb51af8ebcddb80f01508a67b278f45d10b3dead45b679e360e61.webp",
+        "sha256": "a8ef300e5ceeb51af8ebcddb80f01508a67b278f45d10b3dead45b679e360e61",
         "size": 512
       },
       "thumb": {
-        "path": "img/1cf1fe564d53e68d056a0bde70da19aef4ab78d3614702652a2ad93d21943125.webp",
-        "sha256": "1cf1fe564d53e68d056a0bde70da19aef4ab78d3614702652a2ad93d21943125",
+        "path": "img/7e5ccaf546dc0490b38a63dd2b5e8fabb3828762aa3e2453b9c0c15f99de5db8.webp",
+        "sha256": "7e5ccaf546dc0490b38a63dd2b5e8fabb3828762aa3e2453b9c0c15f99de5db8",
         "size": 128
       }
     },
@@ -2990,12 +2990,12 @@
       "uuid": "f3379bda-0520-4c75-920a-c29a50eb6b50",
       "name": "Janalite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "resource-entity",
       "sourceRecord": "Harvestable_Mineral_1H_Janalite",
-      "fingerprint": "2505103b46bfa372c6c932fa65e557472f80503a819f6cdcee6dca46f73f80a5",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "b38a6362a379ae6961393a8412192f2b0c65c74125aa3360f7bd50ae7f86c3b9",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/gameplay/mining/feynmaline/feynmaline_fps.cgf",
@@ -3027,13 +3027,13 @@
         "data/objects/gameplay/mining/janalite/janalite_fps_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/0941b784d2593f8aa7cbbcd5c082d0ca7fa62221c14c779f29cc1f3456b7d3c0.webp",
-        "sha256": "0941b784d2593f8aa7cbbcd5c082d0ca7fa62221c14c779f29cc1f3456b7d3c0",
+        "path": "img/f10a3ddcfeaf4deb4ac24ffc4909ef15f9b0ccec8de8b8910515cc680f29364a.webp",
+        "sha256": "f10a3ddcfeaf4deb4ac24ffc4909ef15f9b0ccec8de8b8910515cc680f29364a",
         "size": 512
       },
       "thumb": {
-        "path": "img/8c67977d3222f62750e836de8c17b694aabc4cfc8be4911ffb2587c1dc2cb145.webp",
-        "sha256": "8c67977d3222f62750e836de8c17b694aabc4cfc8be4911ffb2587c1dc2cb145",
+        "path": "img/08338c17b38d98d1472b413a20106610ee7183e5c0ac641007c982ef94d3bbb7.webp",
+        "sha256": "08338c17b38d98d1472b413a20106610ee7183e5c0ac641007c982ef94d3bbb7",
         "size": 128
       }
     },
@@ -3041,12 +3041,12 @@
       "uuid": "f386a33c-ac9a-400a-a7b8-fe1fc7c8d270",
       "name": "Iron",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Iron",
-      "fingerprint": "0c5dd941437aa119621249af39e7e74fce47a7efb3cd99a72785a78471d971c6",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "5fe54a2384776975108e20a6e18b09dfef3a4f32367a31e294e1b2d31014c22b",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_smooth_01.mtl",
@@ -3076,13 +3076,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/7c63ac0c693922b96f66cc5a55dcc7de7be6d4ef668600b1614bb16832e51d26.webp",
-        "sha256": "7c63ac0c693922b96f66cc5a55dcc7de7be6d4ef668600b1614bb16832e51d26",
+        "path": "img/daf1931bb3da4005bc2721d1c7eed3d12eee8a0d426b7f36de6715f0d99070b8.webp",
+        "sha256": "daf1931bb3da4005bc2721d1c7eed3d12eee8a0d426b7f36de6715f0d99070b8",
         "size": 512
       },
       "thumb": {
-        "path": "img/3db8b0eb7e05fe09b8be98ef95e6676af75c87162b8760f11fe6c281d1bbcc3c.webp",
-        "sha256": "3db8b0eb7e05fe09b8be98ef95e6676af75c87162b8760f11fe6c281d1bbcc3c",
+        "path": "img/da7526686396a5cf3d8029b8ec5a9b7c4db9f4acc9338d507c5b624287a85889.webp",
+        "sha256": "da7526686396a5cf3d8029b8ec5a9b7c4db9f4acc9338d507c5b624287a85889",
         "size": 128
       }
     },
@@ -3090,12 +3090,12 @@
       "uuid": "f9f3251a-8e48-408a-b957-f1e3d5d3e213",
       "name": "Pressurized Ice",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_RawIce",
-      "fingerprint": "f811ef04dace2e74e2eff5c8596e7b15d51dd9a54e0613e5dd12513ce520dfb2",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "4c5f9234c78cc9d2ac8a72ff7e660734e9100e77a224d0233806265f27b023dc",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/materials/planets/layers/geology/minables/crystal_janalite.mtl",
@@ -3111,13 +3111,13 @@
         "data/objects/ui/crafting/icons/ui_raw_ice_1_a.mtl"
       ],
       "detail": {
-        "path": "img/506e74187d58f8804a2e92d81a394e55ce9628056f2aa56fc6266591376afbda.webp",
-        "sha256": "506e74187d58f8804a2e92d81a394e55ce9628056f2aa56fc6266591376afbda",
+        "path": "img/bc15dedd3eade1e1f465c9ae3b5b74e9d5ca8dbdb105b92619f5085d9bb53285.webp",
+        "sha256": "bc15dedd3eade1e1f465c9ae3b5b74e9d5ca8dbdb105b92619f5085d9bb53285",
         "size": 512
       },
       "thumb": {
-        "path": "img/2fb33b2c3e891e78654e273b77fc88755a7e480f0567881321a9402d236bfa9f.webp",
-        "sha256": "2fb33b2c3e891e78654e273b77fc88755a7e480f0567881321a9402d236bfa9f",
+        "path": "img/d65a023e3b0441a4156bd732b8aff5a59a1bbff6aef11f1c7354d2a621137502.webp",
+        "sha256": "d65a023e3b0441a4156bd732b8aff5a59a1bbff6aef11f1c7354d2a621137502",
         "size": 128
       }
     },
@@ -3125,12 +3125,12 @@
       "uuid": "fc1ec740-3047-48d8-81f0-396f4c9a90ef",
       "name": "Agricium (Ore)",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Agricium",
-      "fingerprint": "a6d046c26bd3bcdda2358f0aa5e77827148a3f8d7cb7ebaee77a7ddcb52829d7",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "a578433f3d1d56cdd0b9fc9df3b0b0f7c3c5d98b0cb9b6ecdc92af581c753f62",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -3160,13 +3160,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/9c2940c653a2c440bc6d67515d0ee6e2f710585cff84e2861c0bb34737177773.webp",
-        "sha256": "9c2940c653a2c440bc6d67515d0ee6e2f710585cff84e2861c0bb34737177773",
+        "path": "img/f931ce36f1a2604a816d90383cbcefb190a468de4c3dc786962c631a4e27a0f6.webp",
+        "sha256": "f931ce36f1a2604a816d90383cbcefb190a468de4c3dc786962c631a4e27a0f6",
         "size": 512
       },
       "thumb": {
-        "path": "img/7f88d7570743abc26015fbed4d08e2f3f0f871b72055fb6b155e7eeccfeda3c7.webp",
-        "sha256": "7f88d7570743abc26015fbed4d08e2f3f0f871b72055fb6b155e7eeccfeda3c7",
+        "path": "img/445e1c52365d71eea48843735cfcd1a9ba24f8a87326b42e48930d5fde95939e.webp",
+        "sha256": "445e1c52365d71eea48843735cfcd1a9ba24f8a87326b42e48930d5fde95939e",
         "size": 128
       }
     },
@@ -3174,12 +3174,12 @@
       "uuid": "fde0cd65-8827-4b23-804d-cc8845dfa7ac",
       "name": "Aslarite",
       "category": "ores",
-      "fidelity": "approximate",
-      "profile": "warehouse-ore",
+      "fidelity": "native",
+      "profile": "warehouse",
       "sourceKind": "thumbnail-entity",
       "sourceRecord": "ThumbnailEntity_Resource_Rock_Aslarite",
-      "fingerprint": "d8762a47a656ecd505158b2125301ecdc0d13c53850da693495fa3e41977af26",
-      "renderedOnBuild": "4.10.3",
+      "fingerprint": "55790bf89ebd9cc5b44d76272c3585df07fee75ade5eb45fef01f7f02e86e7d6",
+      "renderedOnBuild": null,
       "textureFallbacks": [],
       "exportFiles": [
         "data/objects/ui/crafting/icons/materials/layers/ore/ui_ore_rock_metallic_01.mtl",
@@ -3209,13 +3209,13 @@
         "data/textures/planets/layers/geology/rock_smooth_07/rock_smooth_07_ddna.dds.a"
       ],
       "detail": {
-        "path": "img/7dbd63d24265522094eb5bb862c08e84500456c8898a058a5126e8c130622d97.webp",
-        "sha256": "7dbd63d24265522094eb5bb862c08e84500456c8898a058a5126e8c130622d97",
+        "path": "img/a8ef300e5ceeb51af8ebcddb80f01508a67b278f45d10b3dead45b679e360e61.webp",
+        "sha256": "a8ef300e5ceeb51af8ebcddb80f01508a67b278f45d10b3dead45b679e360e61",
         "size": 512
       },
       "thumb": {
-        "path": "img/1cf1fe564d53e68d056a0bde70da19aef4ab78d3614702652a2ad93d21943125.webp",
-        "sha256": "1cf1fe564d53e68d056a0bde70da19aef4ab78d3614702652a2ad93d21943125",
+        "path": "img/7e5ccaf546dc0490b38a63dd2b5e8fabb3828762aa3e2453b9c0c15f99de5db8.webp",
+        "sha256": "7e5ccaf546dc0490b38a63dd2b5e8fabb3828762aa3e2453b9c0c15f99de5db8",
         "size": 128
       }
     }
