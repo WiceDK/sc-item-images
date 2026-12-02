@@ -1,27 +1,88 @@
 {
-  "totalItems": 64,
+  "totalItems": 2557,
   "categories": {
+    "armor": {
+      "candidates": 2493,
+      "resolved": 2476,
+      "unresolved": 17,
+      "unresolvedReasons": {
+        "the model this armor record names is a storage crate (crate_armor_undersuit_1_005x005x005.cgf), never shown": 4,
+        "the model this armor record names is a storage crate (crate_armor_core_1_005x005x005.cgf), never shown": 3,
+        "entity has no main geometry path": 1,
+        "game data cannot be drawn as authored": 8,
+        "12 referenced file(s) not in the archive": 1
+      },
+      "rendered": 0,
+      "reused": 2476,
+      "failed": 0,
+      "notRendered": 0,
+      "failures": [],
+      "noImage": [
+        {
+          "uuid": "29b03c7a-8dbf-4411-8f2c-226266b94a31",
+          "name": "Defiance Helmet (Modified)",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\Objects\\Characters\\Human\\male_v7\\armor\\slaver\\mtl_var\\m_slaver_heavy_armor_helmet_01_01_01\\m_slaver_heavy_armor_helmet_01_01_tint.mtl does not have (game data; client behaviour not researched)"
+        },
+        {
+          "uuid": "6fa313c5-6259-4b6f-9a09-a8e84e9ab109",
+          "name": "Defiance Helmet Charcoal",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\objects\\characters\\human\\male_v7\\armor\\slaver\\m_slaver_heavy_armor_helmet_01_01_01.mtl does not have (game data; client behaviour not researched)"
+        },
+        {
+          "uuid": "ad476d90-3130-4d50-9d46-e64fadcd6f6e",
+          "name": "Defiance Helmet Ultimatum",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\objects\\characters\\human\\male_v7\\armor\\slaver\\m_slaver_heavy_armor_helmet_01_01_01.mtl does not have (game data; client behaviour not researched)"
+        },
+        {
+          "uuid": "ca3c32d9-9575-482a-914d-17f5200de89b",
+          "name": "Defiance Helmet Tactical",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\objects\\characters\\human\\male_v7\\armor\\slaver\\m_slaver_heavy_armor_helmet_01_01_01.mtl does not have (game data; client behaviour not researched)"
+        },
+        {
+          "uuid": "ee2a6fca-ceb9-4b4b-80ab-560a1a1f4e8d",
+          "name": "Defiance Helmet Desert",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\objects\\characters\\human\\male_v7\\armor\\slaver\\m_slaver_heavy_armor_helmet_01_01_02.mtl does not have (game data; client behaviour not researched)"
+        },
+        {
+          "uuid": "fb61c814-8033-469a-899e-63bd585b1336",
+          "name": "Defiance Helmet Hailstorm",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\objects\\characters\\human\\male_v7\\armor\\slaver\\m_slaver_heavy_armor_helmet_01_01_01.mtl does not have (game data; client behaviour not researched)"
+        },
+        {
+          "uuid": "fdd7ea9e-e6d4-42e0-b56e-8758dd440ea5",
+          "name": "Defiance Helmet Firestarter",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\Objects\\Characters\\Human\\male_v7\\armor\\slaver\\mtl_var\\m_slaver_heavy_armor_helmet_01_01_01\\m_slaver_heavy_armor_helmet_01_01_13.mtl does not have (game data; client behaviour not researched)"
+        },
+        {
+          "uuid": "fe8b684e-e215-444c-89eb-91414a2604c0",
+          "name": "Defiance Helmet Sunchaser",
+          "reason": "a mesh part uses sub-material slot 6 that Data\\objects\\characters\\human\\male_v7\\armor\\slaver\\m_slaver_heavy_armor_helmet_01_01_01.mtl does not have (game data; client behaviour not researched)"
+        }
+      ]
+    },
     "ores": {
       "candidates": 62,
       "resolved": 62,
       "unresolved": 0,
       "unresolvedReasons": {},
-      "rendered": 62,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 62,
       "failed": 0,
       "notRendered": 0,
-      "failures": []
+      "failures": [],
+      "noImage": []
     },
     "resource-cargo": {
       "candidates": 2,
       "resolved": 2,
       "unresolved": 0,
       "unresolvedReasons": {},
-      "rendered": 2,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 2,
       "failed": 0,
       "notRendered": 0,
-      "failures": []
+      "failures": [],
+      "noImage": []
     }
   }
 }
