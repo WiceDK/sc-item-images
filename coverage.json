@@ -14,16 +14,12 @@
         "stockPlaceholder: armor with no world model": 10,
         "stockPlaceholder: developer leftover name": 2
       },
-      "rendered": 2474,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 2474,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": [],
-      "fidelity": {
-        "native": 996,
-        "approximate": 1478
-      }
+      "noImage": []
     },
     "clothing": {
       "candidates": 1904,
@@ -86,16 +82,12 @@
       "unresolvedReasons": {},
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 93,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 93,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": [],
-      "fidelity": {
-        "native": 64,
-        "approximate": 29
-      }
+      "noImage": []
     },
     "paints": {
       "candidates": 1042,
@@ -122,8 +114,8 @@
       },
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 609,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 609,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
@@ -138,10 +130,7 @@
           "name": "EE16 (16x Telescopic)",
           "reason": "nothing of the model is drawn in this view: its only parts are scope_pbr:ScopePBR (not drawn here) and NoDraw"
         }
-      ],
-      "fidelity": {
-        "approximate": 609
-      }
+      ]
     },
     "resource-cargo": {
       "candidates": 100,
@@ -150,15 +139,12 @@
       "unresolvedReasons": {},
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 100,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 100,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": [],
-      "fidelity": {
-        "approximate": 100
-      }
+      "noImage": []
     },
     "ship-components": {
       "candidates": 742,
@@ -176,15 +162,12 @@
         "shipIntegral: every installed ToolArm sits in a locked port (24 locked, 0 changeable)": 15,
         "stockPlaceholder: game name key @ui_Mining_Consumables": 1
       },
-      "rendered": 694,
-      "reused": 0,
+      "rendered": 0,
+      "reused": 694,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": [],
-      "fidelity": {
-        "approximate": 694
-      }
+      "noImage": []
     },
     "ship-other-parts": {
       "candidates": 1777,
