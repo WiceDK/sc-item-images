@@ -1,73 +1,289 @@
 {
-  "totalItems": 3844,
+  "totalItems": 11251,
   "categories": {
     "armor": {
-      "candidates": 2474,
+      "candidates": 2493,
       "resolved": 2474,
-      "unresolved": 0,
-      "unresolvedReasons": {},
+      "unresolved": 1,
+      "unresolvedReasons": {
+        "12 referenced file(s) not in the archive": 1
+      },
+      "hiddenInCatalog": 18,
+      "hiddenRules": {
+        "stockPlaceholder: stored as a storage crate": 6,
+        "stockPlaceholder: armor with no world model": 10,
+        "stockPlaceholder: developer leftover name": 2
+      },
+      "rendered": 2474,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 0,
+      "failures": [],
+      "noImage": [],
+      "fidelity": {
+        "native": 996,
+        "approximate": 1478
+      }
+    },
+    "clothing": {
+      "candidates": 1904,
+      "resolved": 1880,
+      "unresolved": 4,
+      "unresolvedReasons": {
+        "1 referenced file(s) not in the archive": 2,
+        "entity has no SGeometryResourceParams component": 2
+      },
+      "hiddenInCatalog": 20,
+      "hiddenRules": {
+        "stockPlaceholder: developer leftover name": 19,
+        "stockPlaceholder: game name key @itemport_body_itemport": 1
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 1880,
+      "failures": [],
+      "noImage": []
+    },
+    "countermeasures": {
+      "candidates": 178,
+      "resolved": 174,
+      "unresolved": 4,
+      "unresolvedReasons": {
+        "1 referenced file(s) not in the archive": 4
+      },
       "hiddenInCatalog": 0,
       "hiddenRules": {},
       "rendered": 0,
-      "reused": 2474,
+      "reused": 0,
       "failed": 0,
-      "notRendered": 0,
+      "notRendered": 174,
+      "failures": [],
+      "noImage": []
+    },
+    "decorations": {
+      "candidates": 98,
+      "resolved": 75,
+      "unresolved": 17,
+      "unresolvedReasons": {
+        "entity has no SGeometryResourceParams component": 17
+      },
+      "hiddenInCatalog": 6,
+      "hiddenRules": {
+        "stockPlaceholder: game name key @item_displayType_drinkMaker_coffee": 6
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 75,
       "failures": [],
       "noImage": []
     },
     "ores": {
-      "candidates": 62,
-      "resolved": 62,
+      "candidates": 93,
+      "resolved": 93,
+      "unresolved": 0,
+      "unresolvedReasons": {},
+      "hiddenInCatalog": 0,
+      "hiddenRules": {},
+      "rendered": 93,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 0,
+      "failures": [],
+      "noImage": [],
+      "fidelity": {
+        "native": 64,
+        "approximate": 29
+      }
+    },
+    "paints": {
+      "candidates": 1042,
+      "resolved": 1042,
       "unresolved": 0,
       "unresolvedReasons": {},
       "hiddenInCatalog": 0,
       "hiddenRules": {},
       "rendered": 0,
-      "reused": 62,
+      "reused": 0,
       "failed": 0,
-      "notRendered": 0,
+      "notRendered": 1042,
       "failures": [],
       "noImage": []
     },
     "personal-weapons": {
-      "candidates": 609,
+      "candidates": 617,
       "resolved": 609,
-      "unresolved": 0,
-      "unresolvedReasons": {},
+      "unresolved": 8,
+      "unresolvedReasons": {
+        "1 referenced file(s) not in the archive": 1,
+        "entity has no main geometry path": 5,
+        "game data cannot be drawn as authored": 2
+      },
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 0,
-      "reused": 609,
+      "rendered": 609,
+      "reused": 0,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": []
+      "noImage": [
+        {
+          "uuid": "49d638ae-c9ca-4391-b0c7-2043d9ab4f42",
+          "name": "EE16 (16x Telescopic)",
+          "reason": "nothing of the model is drawn in this view: its only parts are scope_pbr:ScopePBR (not drawn here) and NoDraw"
+        },
+        {
+          "uuid": "7b3e9ad7-45f2-4ee5-b17a-8b8b8bb0112c",
+          "name": "EE16 (16x Telescopic)",
+          "reason": "nothing of the model is drawn in this view: its only parts are scope_pbr:ScopePBR (not drawn here) and NoDraw"
+        }
+      ],
+      "fidelity": {
+        "approximate": 609
+      }
     },
     "resource-cargo": {
-      "candidates": 2,
-      "resolved": 2,
+      "candidates": 100,
+      "resolved": 100,
       "unresolved": 0,
       "unresolvedReasons": {},
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 0,
-      "reused": 2,
+      "rendered": 100,
+      "reused": 0,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": []
+      "noImage": [],
+      "fidelity": {
+        "approximate": 100
+      }
     },
     "ship-components": {
-      "candidates": 697,
-      "resolved": 697,
-      "unresolved": 0,
-      "unresolvedReasons": {},
+      "candidates": 742,
+      "resolved": 694,
+      "unresolved": 27,
+      "unresolvedReasons": {
+        "1 referenced file(s) not in the archive": 17,
+        "entity has no main geometry path": 6,
+        "model is a game template placeholder": 3,
+        "entity has no SGeometryResourceParams component": 1
+      },
+      "hiddenInCatalog": 21,
+      "hiddenRules": {
+        "shipIntegral: every installed QuantumInterdictionGenerator sits in a locked port (6 locked, 0 changeable)": 5,
+        "shipIntegral: every installed ToolArm sits in a locked port (24 locked, 0 changeable)": 15,
+        "stockPlaceholder: game name key @ui_Mining_Consumables": 1
+      },
+      "rendered": 694,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 0,
+      "failures": [],
+      "noImage": [],
+      "fidelity": {
+        "approximate": 694
+      }
+    },
+    "ship-other-parts": {
+      "candidates": 1777,
+      "resolved": 41,
+      "unresolved": 15,
+      "unresolvedReasons": {
+        "entity has no main geometry path": 15
+      },
+      "hiddenInCatalog": 1721,
+      "hiddenRules": {
+        "shipIntegral: every installed MainThruster sits in a locked port (965 locked, 0 changeable)": 429,
+        "shipIntegral: every installed ManneuverThruster sits in a locked port (4283 locked, 0 changeable)": 949,
+        "shipIntegral: every installed QuantumFuelTank sits in a locked port (236 locked, 0 changeable)": 156,
+        "shipIntegral: every installed FuelTank sits in a locked port (396 locked, 0 changeable)": 183,
+        "shipIntegral: every installed FuelIntake sits in a locked port (4 locked, 0 changeable)": 4
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 41,
+      "failures": [],
+      "noImage": []
+    },
+    "tools-consumables": {
+      "candidates": 984,
+      "resolved": 837,
+      "unresolved": 24,
+      "unresolvedReasons": {
+        "entity has no main geometry path": 11,
+        "entity has no SGeometryResourceParams component": 7,
+        "2 referenced file(s) not in the archive": 1,
+        "1 referenced file(s) not in the archive": 5
+      },
+      "hiddenInCatalog": 123,
+      "hiddenRules": {
+        "stockPlaceholder: game name key @item_displayType_seat_generic": 58,
+        "stockPlaceholder: game name key @item_Name_WeaponRack_Generic": 46,
+        "stockPlaceholder: game name key @Frontend_LabelCurrentQuantity": 5,
+        "stockPlaceholder: game name key @item_TypeContainer": 4,
+        "stockPlaceholder: game name key @item_TypeGadget": 2,
+        "stockPlaceholder: game name key @items_commodities_type_processedGoods": 3,
+        "stockPlaceholder: developer leftover name": 3,
+        "stockPlaceholder: game name key @ui_ItemsAvailable": 2
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 836,
+      "failures": [],
+      "noImage": []
+    },
+    "turrets-racks": {
+      "candidates": 585,
+      "resolved": 554,
+      "unresolved": 31,
+      "unresolvedReasons": {
+        "1 referenced file(s) not in the archive": 27,
+        "entity has no main geometry path": 4
+      },
       "hiddenInCatalog": 0,
       "hiddenRules": {},
       "rendered": 0,
-      "reused": 697,
+      "reused": 0,
       "failed": 0,
-      "notRendered": 0,
+      "notRendered": 554,
+      "failures": [],
+      "noImage": []
+    },
+    "unassigned": {
+      "candidates": 638,
+      "resolved": 136,
+      "unresolved": 14,
+      "unresolvedReasons": {
+        "no 3D model: no rttThumbnailEntityClass on the resource or its refinedVersion, no Misc/Harvestable item in Game2.dcb holds it, and no 1 SCU cargo container": 9,
+        "entity has no SGeometryResourceParams component": 4,
+        "resource is held by 7 Misc/Harvestable items: Harvestable_Trophy_1H_vlkAdultFang_irradiated, Harvestable_Trophy_1H_vlkJuvenileFang, Harvestable_Trophy_1H_vlkJuvenileFang_irradiated, Harvestable_Trophy_1H_vlkAdultFang, Carryable_TBO_Creature_Trophy_yormandi_tongue, Carryable_TBO_Creature_Trophy_vlkApexFang, Carryable_TBO_Creature_Trophy_vlkApexFang_irradiated": 1
+      },
+      "hiddenInCatalog": 488,
+      "hiddenRules": {
+        "stockPlaceholder: game name key @item_Name_FLGT_BL_Controller": 164,
+        "shipIntegral: every installed ShieldController sits in a locked port (279 locked, 0 changeable)": 146,
+        "stockPlaceholder: game name key @item_Name_WheeledController": 14,
+        "shipIntegral: every installed Armor sits in a locked port (120 locked, 0 changeable)": 98,
+        "stockPlaceholder: game name key @item_Name_WeaponRack_Generic": 17,
+        "stockPlaceholder: game name key @item_Name_LIGHT_Controller": 1,
+        "stockPlaceholder: game name key @item_displayType_openable_screen": 2,
+        "stockPlaceholder: game name key @item_Name_WEAP_Controller": 10,
+        "stockPlaceholder: game name key @item_Name_MISL_Controller": 16,
+        "stockPlaceholder: game name key @item_displayType_kioskScreen_generic": 14,
+        "stockPlaceholder: game name key @ui_ShipSelector_Info_Refueling": 1,
+        "stockPlaceholder: game name key @item_Name_DOOR_Controller": 2,
+        "stockPlaceholder: game name key @item_Name_COMS_Controller": 1,
+        "stockPlaceholder: game name key @item_Name_COOL_Controller": 1,
+        "stockPlaceholder: game name key @item_displayType_console_generic": 1
+      },
+      "rendered": 0,
+      "reused": 0,
+      "failed": 0,
+      "notRendered": 136,
       "failures": [],
       "noImage": []
     }
