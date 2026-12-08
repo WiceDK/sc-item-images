@@ -3,23 +3,25 @@
   "categories": {
     "armor": {
       "candidates": 2493,
-      "resolved": 2474,
-      "unresolved": 1,
-      "unresolvedReasons": {
-        "12 referenced file(s) not in the archive": 1
-      },
+      "resolved": 2475,
+      "unresolved": 0,
+      "unresolvedReasons": {},
       "hiddenInCatalog": 18,
       "hiddenRules": {
         "stockPlaceholder: stored as a storage crate": 6,
         "stockPlaceholder: armor with no world model": 10,
         "stockPlaceholder: developer leftover name": 2
       },
-      "rendered": 0,
-      "reused": 2474,
+      "rendered": 2475,
+      "reused": 0,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": []
+      "noImage": [],
+      "fidelity": {
+        "native": 997,
+        "approximate": 1478
+      }
     },
     "clothing": {
       "candidates": 1904,
@@ -43,17 +45,17 @@
     },
     "countermeasures": {
       "candidates": 178,
-      "resolved": 174,
-      "unresolved": 4,
-      "unresolvedReasons": {
-        "1 referenced file(s) not in the archive": 4
+      "resolved": 0,
+      "unresolved": 0,
+      "unresolvedReasons": {},
+      "hiddenInCatalog": 178,
+      "hiddenRules": {
+        "shipIntegral: countermeasure launchers are never changed or bought by a player (owner decision 2026-12-08)": 178
       },
-      "hiddenInCatalog": 0,
-      "hiddenRules": {},
       "rendered": 0,
       "reused": 0,
       "failed": 0,
-      "notRendered": 174,
+      "notRendered": 0,
       "failures": [],
       "noImage": []
     },
@@ -82,12 +84,16 @@
       "unresolvedReasons": {},
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 0,
-      "reused": 93,
+      "rendered": 93,
+      "reused": 0,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": []
+      "noImage": [],
+      "fidelity": {
+        "native": 64,
+        "approximate": 29
+      }
     },
     "paints": {
       "candidates": 1042,
@@ -114,8 +120,8 @@
       },
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 0,
-      "reused": 609,
+      "rendered": 609,
+      "reused": 0,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
@@ -130,7 +136,10 @@
           "name": "EE16 (16x Telescopic)",
           "reason": "nothing of the model is drawn in this view: its only parts are scope_pbr:ScopePBR (not drawn here) and NoDraw"
         }
-      ]
+      ],
+      "fidelity": {
+        "approximate": 609
+      }
     },
     "resource-cargo": {
       "candidates": 100,
@@ -139,19 +148,22 @@
       "unresolvedReasons": {},
       "hiddenInCatalog": 0,
       "hiddenRules": {},
-      "rendered": 0,
-      "reused": 100,
+      "rendered": 100,
+      "reused": 0,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": []
+      "noImage": [],
+      "fidelity": {
+        "approximate": 100
+      }
     },
     "ship-components": {
       "candidates": 742,
-      "resolved": 694,
-      "unresolved": 27,
+      "resolved": 703,
+      "unresolved": 18,
       "unresolvedReasons": {
-        "1 referenced file(s) not in the archive": 17,
+        "1 referenced file(s) not in the archive": 8,
         "entity has no main geometry path": 6,
         "model is a game template placeholder": 3,
         "entity has no SGeometryResourceParams component": 1
@@ -162,12 +174,15 @@
         "shipIntegral: every installed ToolArm sits in a locked port (24 locked, 0 changeable)": 15,
         "stockPlaceholder: game name key @ui_Mining_Consumables": 1
       },
-      "rendered": 0,
-      "reused": 694,
+      "rendered": 703,
+      "reused": 0,
       "failed": 0,
       "notRendered": 0,
       "failures": [],
-      "noImage": []
+      "noImage": [],
+      "fidelity": {
+        "approximate": 703
+      }
     },
     "ship-other-parts": {
       "candidates": 1777,
